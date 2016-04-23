@@ -11,6 +11,8 @@
 
 ## Releases
 
+![](https://raw.github.com/crazy-max/neard/master/core/resources/wiki/star-20151214.png) : Default bundle on Neard.
+
 ### r2
 
 * Date: 2016/04/17
