@@ -1,8 +1,12 @@
 **Binaries** are the main factor of Neard.<br />
 Some require to be run as a service like Apache and others are used on demand like Node.js.
 
-> {name} : Name of the binary (apache, php, ...)<br />
-> {version} : Version of the binary (2.2.22, 5.3.13, ...)
+* [[Apache]], the world's most used web server software.
+* [[Filezilla]], a FTP server application.
+* [[MariaDB]], a community-developed fork of the MySQL relational database management system intended to remain free under the GNU GPL.
+* [[MySQL]], an open-source relational database management system.
+* [[Node.js]], an open-source, cross-platform runtime environment for developing server-side web applications.
+* [[PHP]], a server-side scripting language designed for web development including PEAR and extra extensions.
 
 ## Typical installation
 
