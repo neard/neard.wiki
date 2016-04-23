@@ -1,10 +1,10 @@
 **Binaries** are the main factor of Neard.<br />
 Some require to be run as a service like Apache and others are used on demand like Node.js.
 
-## Installation of a binary
-
 > {name} : Name of the binary (apache, php, ...)<br />
 > {version} : Version of the binary (2.2.22, 5.3.13, ...)
+
+## Typical installation
 
 To install a new version of a binary you have to :
 
@@ -27,3 +27,22 @@ To install a new version of a binary you have to :
 [[img/reload-20160424.png]]
 
 * Switch your binary to the downloaded version (Left click > {name} > Versions)
+
+## Contribute
+
+If you want to contribute to a binary bundle and create new bundles, you have to download [neard-dev](https://github.com/crazy-max/neard-dev) in the parent folder of the bundle.
+
+```
+[-] neard-dev
+ | [-] build
+ |  |  | build-commons.xml 
+[-] neard-bin-{name}
+ |  | build.xml
+```
+
+To create a new bundle :
+* Do not forget to increment the `build.release` in the `build.properties` file.
+* If you want you can change the `build.path` (default `C:\neard-build`).
+* Open a command prompt in your bundle folder and call the Ant target `release` : `ant release`.
+* Upload your release on a file hosting system like [Sendspace](https://www.sendspace.com/).
+* Create an [issue on Neard repository](https://github.com/crazy-max/neard/issues) to integrate your release.
