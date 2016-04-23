@@ -1,27 +1,27 @@
 #### [[Binaries]]
 
 * [[Apache]]
-* Filezilla
-* MariaDB
-* MySQL
-* Node.js
-* PHP
+* [[Filezilla]]
+* [[MariaDB]]
+* [[MySQL]]
+* [[Node.js]]
+* [[PHP]]
 
-#### Tools
+#### [[Tools]]
 
-* Composer
-* Console + TCC/LE
-* Git
-* HostsEditor
-* ImageMagick
-* Notepad2
-* SVN
-* XDebugClient
+* [[Composer]]
+* [[Console + TCC/LE]]
+* [[Git]]
+* [[HostsEditor]]
+* [[ImageMagick]]
+* [[Notepad2]]
+* [[SVN]]
+* [[XDebugClient]]
 
-#### Applications
+#### [[Applications]]
 
-* Adminer
-* Gitlist
-* phpMyAdmin
-* Webgrind
-* WebSVN
+* [[Adminer]]
+* [[Gitlist]]
+* [[phpMyAdmin]]
+* [[Webgrind]]
+* [[WebSVN]]
