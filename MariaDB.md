@@ -23,7 +23,7 @@ Repository : https://github.com/crazy-max/neard-bin-mariadb
 
 | Version     | Release date | Neard compatibility | Download |
 | ----------- |:------------:|:-------------------:|:--------:|
-| **5.5.34** [[img/star-20151214.png]] | 2013/11/21 | Neard 1.0.13 | [neard-mariadb-5.5.34-r1.zip](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r1/neard-mariadb-5.5.34-r1.zip) |
+| **5.5.34** [[img/star-20151214.png]] | 2013/11/21 | >= 1.0.13 | [neard-mariadb-5.5.34-r1.zip](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r1/neard-mariadb-5.5.34-r1.zip) |
 | **5.5.43**  | 2015/05/01 | >= 1.0.13 | [neard-mariadb-5.5.43-r1.zip](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r1/neard-mariadb-5.5.43-r1.zip) |
 | **5.5.46**  | 2015/10/12 | >= 1.0.13 | [neard-mariadb-5.5.46-r1.zip](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r1/neard-mariadb-5.5.46-r1.zip) |
 | **10.0.6**  | 2013/11/18 | >= 1.0.13 | [neard-mariadb-10.0.6-r1.zip](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r1/neard-mariadb-10.0.6-r1.zip) |
