@@ -10,7 +10,7 @@ Repository : https://github.com/crazy-max/neard-tool-console
 | ------------ |:-------------:|:------------:|:-------------------:|:--------:|
 | **2.00.148** | N/A | 2011/10/03 | <= 1.0.16 | [neard-console-2.00.148-r1.zip](https://github.com/crazy-max/neard-tool-console/releases/download/r3/neard-console-2.00.148-r1.zip) |
 | **p1**       | Console 2.00.148<br />TCC/LE 14.0.0.6 | 2011/10/03<br />2015/09/01 | >= 1.0.19 | [neard-console-p1-r3.7z](https://github.com/crazy-max/neard-tool-console/releases/download/r3/neard-console-p1-r3.7z) |
-| **p2** [[img/star-20151214.png]] | Console 2.00.148<br />TCC/LE 14.0.0.9 | 2011/10/03<br />2016/02/05 | >= 1.0.19 | [neard-console-p2-r3.7z](https://github.com/crazy-max/neard-tool-console/releases/download/r3/neard-console-p2-r3.7z) |
+| **p2**       | Console 2.00.148<br />TCC/LE 14.0.0.9 | 2011/10/03<br />2016/02/05 | >= 1.0.19 | [neard-console-p2-r3.7z](https://github.com/crazy-max/neard-tool-console/releases/download/r3/neard-console-p2-r3.7z) |
 
 ### r3
 
