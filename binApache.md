@@ -1,25 +1,50 @@
 Repository : https://github.com/crazy-max/neard-bin-apache
 
+## Installation
+
+* Download and install [Neard](https://github.com/crazy-max/neard).
+* If you already have started Neard, stop it.
+* Download [an Apache bundle](#latest).
+* Use a file archiver that supports [7z format](http://www.7-zip.org/7z.html) like [7zip](http://www.7-zip.org/) and extract the archive in `neard\bin\apache\`.
+
+Directory structure example :
+```
+[-] neard
+ | [-] bin
+ |  | [-] apache
+ |  |  | [-] apache2.2.22
+ |  |     | neard.conf
+ |  |  | [-] apache2.4.4
+ |  |     | neard.conf
+ ```
+
+* Start Neard.
+* Switch to the Apache version you have extracted on Neard (check [compatibility table](#compatibility-table) first) :
+
+![](img/binApache-switchVersion-20151214.png)
+
+* If you have the warning icon on your Apache version, **you will have to switch the PHP version first**.
+
 ## Compatibility table
 
-|               | Apache 2.2.x  | Apache 2.4.x |
-| ------------- |:-------------:|:------------:|
-| **PHP 5.2.x** | [[img/ok-20151214.png]] | [[img/ko-20151214.png]] |
-| **PHP 5.3.x** | [[img/ok-20151214.png]] | [[img/ok-20151214.png]] |
-| **PHP 5.4.x** | [[img/ok-20151214.png]] | [[img/ok-20151214.png]] |
-| **PHP 5.5.x** | [[img/ko-20151214.png]] | [[img/ok-20151214.png]] |
-| **PHP 5.6.x** | [[img/ko-20151214.png]] | [[img/ok-20151214.png]] |
-| **PHP 7.0.x** | [[img/ko-20151214.png]] | [[img/ok-20151214.png]] |
+|               | Apache 2.2.x                | Apache 2.4.x                |
+| ------------- |:---------------------------:|:---------------------------:|
+| **PHP 5.2.x** | ![OK](img/ok-20151214.png)  | ![NOK](img/ko-20151214.png) |
+| **PHP 5.3.x** | ![OK](img/ok-20151214.png)  | ![OK](img/ok-20151214.png)  |
+| **PHP 5.4.x** | ![OK](img/ok-20151214.png)  | ![OK](img/ok-20151214.png)  |
+| **PHP 5.5.x** | ![NOK](img/ko-20151214.png) | ![OK](img/ok-20151214.png)  |
+| **PHP 5.6.x** | ![NOK](img/ko-20151214.png) | ![OK](img/ok-20151214.png)  |
+| **PHP 7.0.x** | ![NOK](img/ko-20151214.png) | ![OK](img/ok-20151214.png)  |
 
 ## Releases
 
-[[img/star-20151214.png]] : Default bundle on Neard.
+![*](img/star-20151214.png) : Default bundle on Neard.
 
 ### Latest
 
 | Version    | Release date | Neard compatibility | Download |
 | ---------- |:------------:|:-------------------:|:--------:|
-| **2.2.22** [[img/star-20151214.png]] | 2012/01/31 | >= 1.0.13 | [neard-apache-2.2.22-r1.zip](https://github.com/crazy-max/neard-bin-apache/releases/download/r1/neard-apache-2.2.22-r1.zip) |
+| **2.2.22** ![*](img/star-20151214.png) | 2012/01/31 | >= 1.0.13 | [neard-apache-2.2.22-r1.zip](https://github.com/crazy-max/neard-bin-apache/releases/download/r1/neard-apache-2.2.22-r1.zip) |
 | **2.2.27** | 2014/03/18 | >= 1.0.13 | [neard-apache-2.2.27-r1.zip](https://github.com/crazy-max/neard-bin-apache/releases/download/r1/neard-apache-2.2.27-r1.zip) |
 | **2.2.29** | 2014/09/01 | >= 1.0.13 | [neard-apache-2.2.29-r1.zip](https://github.com/crazy-max/neard-bin-apache/releases/download/r1/neard-apache-2.2.29-r1.zip) |
 | **2.2.31** | 2015/07/16 | >= 1.0.13 | [neard-apache-2.2.31-r1.zip](https://github.com/crazy-max/neard-bin-apache/releases/download/r1/neard-apache-2.2.31-r1.zip) |
@@ -44,7 +69,7 @@ Repository : https://github.com/crazy-max/neard-bin-apache
 
 | Version    | Release date | Neard compatibility | Download |
 | ---------- |:------------:|:-------------------:|:--------:|
-| **2.2.22** [[img/star-20151214.png]] | 2012/01/31 | >= 1.0.13 | [neard-apache-2.2.22-r1.zip](https://github.com/crazy-max/neard-bin-apache/releases/download/r1/neard-apache-2.2.22-r1.zip) |
+| **2.2.22** ![*](img/star-20151214.png) | 2012/01/31 | >= 1.0.13 | [neard-apache-2.2.22-r1.zip](https://github.com/crazy-max/neard-bin-apache/releases/download/r1/neard-apache-2.2.22-r1.zip) |
 | **2.2.27** | 2014/03/18 | >= 1.0.13 | [neard-apache-2.2.27-r1.zip](https://github.com/crazy-max/neard-bin-apache/releases/download/r1/neard-apache-2.2.27-r1.zip) |
 | **2.2.29** | 2014/09/01 | >= 1.0.13 | [neard-apache-2.2.29-r1.zip](https://github.com/crazy-max/neard-bin-apache/releases/download/r1/neard-apache-2.2.29-r1.zip) |
 | **2.2.31** | 2015/07/16 | >= 1.0.13 | [neard-apache-2.2.31-r1.zip](https://github.com/crazy-max/neard-bin-apache/releases/download/r1/neard-apache-2.2.31-r1.zip) |
