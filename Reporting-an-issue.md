@@ -1,0 +1,11 @@
+Please search for existing issues first and make sure to include all relevant information.
+Before [reporting an issue](https://github.com/crazy-max/neard/issues), please :
+* Tell me what is your operating system and platform (eg. Windows 7 64-bits).
+* Tell me your Neard version (eg. 1.0.0).
+* Close Neard.
+* Change the `logsVerbose` variable to this value `2` in the `neard.conf` file.
+* Launch Neard and reproduce your problem.
+* Close Neard.
+* Zip the `logs` folder, the `core/tmp` folder and a screenshot of your issue.
+* Upload the zip file on a file hosting system like [Sendspace](https://www.sendspace.com/).
+* Add the link of the uploaded file to the issue.
