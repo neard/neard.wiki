@@ -15,7 +15,7 @@
 #### [[Tools]]
 
 * [[Composer]]
-* [[Console + TCC/LE]]
+* [[Console]]
 * [[Git]]
 * [[HostsEditor]]
 * [[ImageMagick]]

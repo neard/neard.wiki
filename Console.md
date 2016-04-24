@@ -1,0 +1,43 @@
+Repository : https://github.com/crazy-max/neard-tool-console
+
+## Releases
+
+[[img/star-20151214.png]] : Default bundle on Neard.
+
+### Latest
+
+| Version      | Pack releases | Release date | Neard compatibility | Download |
+| ------------ |:-------------:|:------------:|:-------------------:|:--------:|
+| **2.00.148** | N/A | 2011/10/03 | <= 1.0.16 | [neard-console-2.00.148-r1.zip](https://github.com/crazy-max/neard-tool-console/releases/download/r3/neard-console-2.00.148-r1.zip) |
+| **p1**       | Console 2.00.148<br />TCC/LE 14.0.0.6 | 2011/10/03<br />2015/09/01 | >= 1.0.19 | [neard-console-p1-r3.7z](https://github.com/crazy-max/neard-tool-console/releases/download/r3/neard-console-p1-r3.7z) |
+| **p2** [[img/star-20160403.png]] | Console 2.00.148<br />TCC/LE 14.0.0.9 | 2011/10/03<br />2016/02/05 | >= 1.0.19 | [neard-console-p2-r3.7z](https://github.com/crazy-max/neard-tool-console/releases/download/r3/neard-console-p2-r3.7z) |
+
+### r3
+
+* Date: 2016/04/23
+* Link: https://github.com/crazy-max/neard-tool-console/releases/tag/r3
+
+| Version      | Pack releases | Release date | Neard compatibility | Download |
+| ------------ |:-------------:|:------------:|:-------------------:|:--------:|
+| **p1**       | Console 2.00.148<br />TCC/LE 14.0.0.6 | 2011/10/03<br />2015/09/01 | >= 1.0.19 | [neard-console-p1-r3.7z](https://github.com/crazy-max/neard-tool-console/releases/download/r3/neard-console-p1-r3.7z) |
+| **p2** [[img/star-20160403.png]] | Console 2.00.148<br />TCC/LE 14.0.0.9 | 2011/10/03<br />2016/02/05 | >= 1.0.19 | [neard-console-p2-r3.7z](https://github.com/crazy-max/neard-tool-console/releases/download/r3/neard-console-p2-r3.7z) |
+
+
+### r2
+
+* Date: 2016/04/10
+* Link: https://github.com/crazy-max/neard-tool-console/releases/tag/r2
+
+| Version      | Pack releases | Release date | Neard compatibility | Download |
+| ------------ |:-------------:|:------------:|:-------------------:|:--------:|
+| **p1**       | Console 2.00.148<br />TCC/LE 14.0.0.6 | 2011/10/03<br />2015/09/01 | >= 1.0.17 | [neard-console-p1-r2.zip](https://github.com/crazy-max/neard-tool-console/releases/download/r2/neard-console-p1-r2.zip) |
+| **p2** [[img/star-20160403.png]] | Console 2.00.148<br />TCC/LE 14.0.0.9 | 2011/10/03<br />2016/02/05 | >= 1.0.17 | [neard-console-p2-r2.zip](https://github.com/crazy-max/neard-tool-console/releases/download/r2/neard-console-p2-r2.zip) |
+
+### r1
+
+* Date: 2016/04/10
+* Link: https://github.com/crazy-max/neard-tool-console/releases/tag/r1
+
+| Version      | Pack releases | Release date | Neard compatibility | Download |
+| ------------ |:-------------:|:------------:|:-------------------:|:--------:|
+| **2.00.148** | N/A | 2011/10/03 | <= 1.0.16 | [neard-console-2.00.148-r1.zip](https://github.com/crazy-max/neard-tool-console/releases/download/r3/neard-console-2.00.148-r1.zip) |
