@@ -25,8 +25,8 @@
 
 #### [[Applications]]
 
-* [[Adminer|toolAdminer]]
-* [[Gitlist|toolGitlist]]
-* [[phpMyAdmin|toolPhpMyAdmin]]
-* [[Webgrind|toolWebgrind]]
-* [[WebSVN|toolWebSVN]]
+* [[Adminer|appAdminer]]
+* [[Gitlist|appGitlist]]
+* [[phpMyAdmin|appPhpMyAdmin]]
+* [[Webgrind|appWebgrind]]
+* [[WebSVN|appWebSVN]]
