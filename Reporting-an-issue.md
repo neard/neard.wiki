@@ -1,5 +1,8 @@
-Please search for existing issues first and make sure to include all relevant information.
-Before [reporting an issue](https://github.com/crazy-max/neard/issues), please :
+Please first :
+* Read the [[FAQ]].
+* Search for [existing issues](https://github.com/crazy-max/neard/issues).
+
+Then before [reporting an issue](https://github.com/crazy-max/neard/issues/new), make sure to include all relevant information :
 * Tell me what is your operating system and platform (eg. Windows 7 64-bits).
 * Tell me your Neard version (eg. 1.0.0).
 * Close Neard.

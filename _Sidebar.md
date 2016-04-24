@@ -1,6 +1,7 @@
 #### [[Home]]
 
 * [[FAQ]]
+* [[Reporting-an-issue]]
 * [[Screenshots]]
 
 #### [[Binaries]]
