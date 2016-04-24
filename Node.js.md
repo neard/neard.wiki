@@ -1,0 +1,52 @@
+Repository : https://github.com/crazy-max/neard-bin-nodejs
+
+## Releases
+
+[[img/star-20151214.png]] : Default bundle on Neard.
+
+### r3
+
+* Date: 2016/04/17
+* Link: https://github.com/crazy-max/neard-bin-nodejs/releases/tag/r3
+
+| Version     | Release date | Neard compatibility | Download |
+| ----------- |:------------:|:-------------------:|:--------:|
+| **0.12.13** | 2016/04/01 | >= 1.0.13 | [neard-nodejs-0.12.13-r3.7z](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r3/neard-nodejs-0.12.13-r3.7z) |
+| **4.4.3**   | 2016/04/12 | >= 1.0.13 | [neard-nodejs-4.4.3-r3.7z](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r3/neard-nodejs-4.4.3-r3.7z) |
+| **5.10.1**  | 2016/04/05 | >= 1.0.13 | [neard-nodejs-5.10.1-r3.7z](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r3/neard-nodejs-5.10.1-r3.7z) |
+
+### r2
+
+* Date: 2016/01/30
+* Link: https://github.com/crazy-max/neard-bin-nodejs/releases/tag/r2
+
+| Version     | Release date | Neard compatibility | Download |
+| ----------- |:------------:|:-------------------:|:--------:|
+| **0.10.22** | 2013/12/02 | >= 1.0.13 | [neard-nodejs-0.10.22-r2.zip](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r2/neard-nodejs-0.10.22-r2.zip) |
+| **0.10.38** | 2015/03/23 | >= 1.0.13 | [neard-nodejs-0.10.38-r2.zip](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r2/neard-nodejs-0.10.38-r2.zip) |
+| **0.10.41** | 2015/12/03 | >= 1.0.13 | [neard-nodejs-0.10.41-r2.zip](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r2/neard-nodejs-0.10.41-r2.zip) |
+| **0.11.9**  | 2013/12/02 | >= 1.0.13 | [neard-nodejs-0.11.9-r2.zip](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r2/neard-nodejs-0.11.9-r2.zip) |
+| **0.11.16** | 2015/01/30 | >= 1.0.13 | [neard-nodejs-0.11.16-r2.zip](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r2/neard-nodejs-0.11.16-r2.zip) |
+| **0.12.4**  | 2015/05/23 | >= 1.0.13 | [neard-nodejs-0.12.4-r2.zip](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r2/neard-nodejs-0.12.4-r2.zip) |
+| **0.12.9** [[img/star-20151214.png]] | 2015/12/03 | >= 1.0.13 | [neard-nodejs-0.12.9-r2.zip](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r2/neard-nodejs-0.12.9-r2.zip) |
+| **4.2.3**   | 2015/12/03 | >= 1.0.13 | [neard-nodejs-4.2.3-r2.zip](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r2/neard-nodejs-4.2.3-r2.zip) |
+| **4.2.6**   | 2016/01/21 | >= 1.0.13 | [neard-nodejs-4.2.6-r2.zip](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r2/neard-nodejs-4.2.6-r2.zip) |
+| **5.1.1**   | 2015/12/03 | >= 1.0.13 | [neard-nodejs-5.1.1-r2.zip](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r2/neard-nodejs-5.1.1-r2.zip) |
+| **5.5.0**   | 2016/01/21 | >= 1.0.13 | [neard-nodejs-5.5.0-r2.zip](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r2/neard-nodejs-5.5.0-r2.zip) |
+
+### r1
+
+* Date: 2015/12/07
+* Link: https://github.com/crazy-max/neard-bin-nodejs/releases/tag/r1
+
+| Version     | Release date | Neard compatibility | Download |
+| ----------- |:------------:|:-------------------:|:--------:|
+| **0.10.22** | 2013/12/02 | >= 1.0.13 | [neard-nodejs-0.10.22-r1.zip](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r1/neard-nodejs-0.10.22-r1.zip) |
+| **0.10.38** | 2015/03/23 | >= 1.0.13 | [neard-nodejs-0.10.38-r1.zip](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r1/neard-nodejs-0.10.38-r1.zip) |
+| **0.10.41** | 2015/12/03 | >= 1.0.13 | [neard-nodejs-0.10.41-r1.zip](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r1/neard-nodejs-0.10.41-r1.zip) |
+| **0.11.9**  | 2013/12/02 | >= 1.0.13 | [neard-nodejs-0.11.9-r1.zip](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r1/neard-nodejs-0.11.9-r1.zip) |
+| **0.11.16** | 2015/01/30 | >= 1.0.13 | [neard-nodejs-0.11.16-r1.zip](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r1/neard-nodejs-0.11.16-r1.zip) |
+| **0.12.4**  | 2015/05/23 | >= 1.0.13 | [neard-nodejs-0.12.4-r1.zip](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r1/neard-nodejs-0.12.4-r1.zip) |
+| **0.12.9**  | 2015/12/03 | >= 1.0.13 | [neard-nodejs-0.12.9-r1.zip](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r1/neard-nodejs-0.12.9-r1.zip) |
+| **4.2.3**   | 2015/12/03 | >= 1.0.13 | [neard-nodejs-4.2.3-r1.zip](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r1/neard-nodejs-4.2.3-r1.zip) |
+| **5.1.1**   | 2015/12/03 | >= 1.0.13 | [neard-nodejs-5.1.1-r1.zip](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r1/neard-nodejs-5.1.1-r1.zip) |

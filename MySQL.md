@@ -1,0 +1,38 @@
+Repository : https://github.com/crazy-max/neard-bin-mysql
+
+## Releases
+
+[[img/star-20151214.png]] : Default bundle on Neard.
+
+### r3
+
+* Date: 2016/04/19
+* Link: https://github.com/crazy-max/neard-bin-mysql/releases/tag/r3
+
+| Version    | Release date | Neard compatibility | Download |
+| ---------- |:------------:|:-------------------:|:--------:|
+| **5.7.12** | 2016/04/11 | >= 1.0.18 |[neard-mysql-5.7.12-r3.7z](https://github.com/crazy-max/neard-bin-mysql/releases/download/r3/neard-mysql-5.7.12-r3.7z) |
+
+### r2
+
+* Date: 2016/04/17
+* Link: https://github.com/crazy-max/neard-bin-mysql/releases/tag/r2
+
+| Version    | Release date | Neard compatibility | Download |
+| ---------- |:------------:|:-------------------:|:--------:|
+| **5.5.49** | 2016/04/11 | >= 1.0.13 |[neard-mysql-5.5.49-r2.7z](https://github.com/crazy-max/neard-bin-mysql/releases/download/r2/neard-mysql-5.5.49-r2.7z) |
+| **5.6.30** | 2016/04/11 | >= 1.0.13 |[neard-mysql-5.6.30-r2.7z](https://github.com/crazy-max/neard-bin-mysql/releases/download/r2/neard-mysql-5.6.30-r2.7z) |
+
+### r1
+
+* Date: 2015/12/06
+* Link: https://github.com/crazy-max/neard-bin-mysql/releases/tag/r1
+
+| Version    | Release date | Neard compatibility | Download |
+| ---------- |:------------:|:-------------------:|:--------:|
+| **5.5.24** [[img/star-20151214.png]] | 2012/05/07 | >= 1.0.13 | [neard-mysql-5.5.24-r1.zip](https://github.com/crazy-max/neard-bin-mysql/releases/download/r1/neard-mysql-5.5.24-r1.zip) |
+| **5.5.44** | 2015/05/29 | >= 1.0.13 |[neard-mysql-5.5.44-r1.zip](https://github.com/crazy-max/neard-bin-mysql/releases/download/r1/neard-mysql-5.5.44-r1.zip) |
+| **5.5.46** | 2015/09/30 | >= 1.0.13 |[neard-mysql-5.5.46-r1.zip](https://github.com/crazy-max/neard-bin-mysql/releases/download/r1/neard-mysql-5.5.46-r1.zip) |
+| **5.6.12** | 2013/06/03 | >= 1.0.13 |[neard-mysql-5.6.12-r1.zip](https://github.com/crazy-max/neard-bin-mysql/releases/download/r1/neard-mysql-5.6.12-r1.zip) |
+| **5.6.25** | 2015/05/29 | >= 1.0.13 |[neard-mysql-5.6.25-r1.zip](https://github.com/crazy-max/neard-bin-mysql/releases/download/r1/neard-mysql-5.6.25-r1.zip) |
+| **5.6.27** | 2015/09/30 | >= 1.0.13 |[neard-mysql-5.6.27-r1.zip](https://github.com/crazy-max/neard-bin-mysql/releases/download/r1/neard-mysql-5.6.27-r1.zip) |

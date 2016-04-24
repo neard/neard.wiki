@@ -20,8 +20,8 @@ Repository : https://github.com/crazy-max/neard-bin-apache
 * Date: 2016/04/17
 * Link: https://github.com/crazy-max/neard-bin-apache/releases/tag/r2
 
-| Apache version | Apache release date | Neard compatibility | Download |
-| -------------- |:-------------------:|:-------------------:|:--------:|
+| Version    | Release date | Neard compatibility | Download |
+| ---------- |:------------:|:-------------------:|:--------:|
 | **2.4.20** | 2016/04/11 | >= 1.0.13 | [neard-apache-2.4.20-r2.7z](https://github.com/crazy-max/neard-bin-apache/releases/download/r2/neard-apache-2.4.20-r2.7z) |
 
 ### r1
@@ -29,8 +29,8 @@ Repository : https://github.com/crazy-max/neard-bin-apache
 * Date: 2015/12/06
 * Link: https://github.com/crazy-max/neard-bin-apache/releases/tag/r1
 
-| Apache version | Apache release date | Neard compatibility | Download |
-| -------------- |:-------------------:|:-------------------:|:--------:|
+| Version    | Release date | Neard compatibility | Download |
+| ---------- |:------------:|:-------------------:|:--------:|
 | **2.2.22** [[img/star-20151214.png]] | 2012/01/31 | >= 1.0.13 | [neard-apache-2.2.22-r1.zip](https://github.com/crazy-max/neard-bin-apache/releases/download/r1/neard-apache-2.2.22-r1.zip) |
 | **2.2.27** | 2014/03/18 | >= 1.0.13 | [neard-apache-2.2.27-r1.zip](https://github.com/crazy-max/neard-bin-apache/releases/download/r1/neard-apache-2.2.27-r1.zip) |
 | **2.2.29** | 2014/09/01 | >= 1.0.13 | [neard-apache-2.2.29-r1.zip](https://github.com/crazy-max/neard-bin-apache/releases/download/r1/neard-apache-2.2.29-r1.zip) |
