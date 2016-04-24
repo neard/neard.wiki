@@ -1,5 +1,4 @@
-**Tools** are useful utilities to make Neard better.<br />
-Some tools are required like ImageMagick because PHP binaries included Imagick extension.
+**Tools** are useful utilities to make Neard better. Some tools are required like ImageMagick because PHP binaries included Imagick extension.
 
 * [[Composer|toolComposer]], Dependency Manager for PHP.
 * [[Console|toolConsole]], a multi command prompt with TCC/LE including PEAR, MySQL / MariaDB, Git, SVN, Node.js and Composer views.

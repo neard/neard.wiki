@@ -1,5 +1,4 @@
-**Binaries** are the main factor of Neard.<br />
-Some require to be run as a service like Apache and others are used on demand like Node.js.
+**Binaries** are the main factor of Neard. Some require to be run as a service like Apache and others are used on demand like Node.js.
 
 * [[Apache|binApache]], the world's most used web server software.
 * [[Filezilla|binFilezilla]], a FTP server application.

@@ -1,5 +1,4 @@
-**Applications** are third-party utilities used by some binaries like phpMyAdmin used by PHP and MySQL / MariaDB.<br />
-Each application has is own Apache alias (see `neard\alias` folder).
+**Applications** are third-party utilities used by some binaries like phpMyAdmin used by PHP and MySQL / MariaDB. Each application has is own Apache alias (see `neard\alias` folder).
 
 * [[Adminer|appAdminer]] (formerly phpMinAdmin) is a full-featured database management tool written in PHP.
 * [[GitList|appGitlist]], an elegant and modern git repository viewer.
