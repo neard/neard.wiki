@@ -3,16 +3,16 @@
 * [[FAQ]]
 * [[Screenshots]]
 
-#### [[pages/Binaries]]
+#### [[Binaries]]
 
-* [[pages/bins/Apache]]
-* [[pages/bins/Filezilla]]
-* [[pages/bins/MariaDB]]
-* [[pages/bins/MySQL]]
-* [[pages/bins/Node.js]]
-* [[pages/bins/PHP]]
+* [[Apache|binApache]]
+* [[Filezilla|binFilezilla]]
+* [[MariaDB|binMariaDB]]
+* [[MySQL|binMySQL]]
+* [[Node.js|binNode.js]]
+* [[PHP|binPHP]]
 
-#### [[pages/Tools]]
+#### [[Tools]]
 
 * [[pages/tools/Composer]]
 * [[pages/tools/Console]]
@@ -23,7 +23,7 @@
 * [[pages/tools/SVN]]
 * [[pages/tools/XDebugClient]]
 
-#### [[pages/Applications]]
+#### [[Applications]]
 
 * [[pages/apps/Adminer]]
 * [[pages/apps/Gitlist]]
