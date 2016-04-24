@@ -5,6 +5,7 @@
 * **Git**, a widely used version control system for software development.
 * **HostsEditor**, a small application for editing windows Hosts file.
 * **ImageMagick**, a free and open-source software suite for displaying, converting, and editing raster image and vector image files.
+* **Notepad2**, a fast and light-weight Notepad-like text editor with syntax highlighting.
 * **SVN**, a software versioning and revision control system.
 * **XDebugClient**, a simple frontend for XDebug.
 
