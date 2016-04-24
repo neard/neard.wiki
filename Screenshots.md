@@ -5,7 +5,7 @@
 [[screenshots/neard-menu1-20140814.png]]  [[screenshots/neard-menu2-20140814.png]]
 
 ### Homepage
-![]([[screenshots/neard-homepage-20160422.png]])
+![](screenshots/neard-homepage-20160422.png)
 
 ### Console
 [[screenshots/neard-console-20160421.png]]
