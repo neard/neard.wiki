@@ -1,7 +1,9 @@
 #### [[Home]]
 
 * [[FAQ]]
-* [[Reporting-an-issue]]
+* [[Requirements]]
+* [[Reporting an issue|Reporting-an-issue]]
+* [[Translations]]
 * [[Screenshots]]
 
 #### [[Binaries]]
