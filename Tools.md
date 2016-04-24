@@ -1,4 +1,5 @@
 **Tools** are useful utilities to make Neard better.<br />
+Some tools are required like ImageMagick because PHP binaries included Imagick extension.
 
 * [[Composer|toolComposer]], Dependency Manager for PHP.
 * [[Console|toolConsole]], a multi command prompt with TCC/LE including PEAR, MySQL / MariaDB, Git, SVN, Node.js and Composer views.
@@ -14,9 +15,9 @@
 To install a new version of a tool you have to :
 
 * Download and install [Neard](https://github.com/crazy-max/neard).
-* If you already have installed Neard, stop it.
+* If you already have started Neard, stop it.
 * Download a bundle of the tool of your choice (download links in the tool wiki page of your choice like [Composer](https://github.com/crazy-max/neard/wiki/Composer)).
-* Use a file archiver that supports [7z format](http://www.7-zip.org/7z.html) like [7zip](http://www.7-zip.org/) and extract the archive in `neard\tool\{name}\` :
+* Use a file archiver that supports [7z format](http://www.7-zip.org/7z.html) like [7zip](http://www.7-zip.org/) and extract the archive in `neard\tools\{name}\` :
 ```
 [-] neard
  | [-] tools
