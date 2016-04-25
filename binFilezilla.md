@@ -1,12 +1,35 @@
 Repository : https://github.com/crazy-max/neard-bin-filezilla
 
+## Installation
+
+* Download and install [Neard](https://github.com/crazy-max/neard).
+* If you already have installed Neard, stop it.
+* Download [a Filezilla Server bundle](#latest).
+* Use a file archiver that supports [7z format](http://www.7-zip.org/7z.html) like [7zip](http://www.7-zip.org/) and extract the archive in `neard\bin\filezilla\`.
+
+Directory structure example :
+```
+[-] neard
+ | [-] bin
+ |  | [-] filezilla 
+ |  |  | [-] filezilla0.9.47
+ |  |     | neard.conf
+ |  |  | [-] filezilla0.9.54
+ |  |     | neard.conf
+ ```
+
+* Start Neard.
+* Switch to the Filezilla Server version you have extracted on Neard :
+
+![](img/binFilezilla-switchVersion-20151214.png)
+
 ## Notes
 
 * Filezilla drops Windows XP support since 0.9.43 version.
 
 ## Releases
 
-[[img/star-20151214.png]] : Default bundle on Neard.
+![*](img/star-20151214.png) : Default bundle on Neard.
 
 ### Latest
 
@@ -14,7 +37,7 @@ Repository : https://github.com/crazy-max/neard-bin-filezilla
 | ------------ |:------------:|:-------------------:|:--------:|
 | **0.9.42**   | 2013/12/16 | >= 1.0.13 | [neard-filezilla-0.9.42-r1.zip](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r1/neard-filezilla-0.9.42-r1.zip) |
 | **0.9.46**   | 2014/08/03 | >= 1.0.13 | [neard-filezilla-0.9.46-r1.zip](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r1/neard-filezilla-0.9.46-r1.zip) |
-| **0.9.47** [[img/star-20151214.png]] | 2014/09/19 | >= 1.0.13 | [neard-filezilla-0.9.47-r1.zip](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r1/neard-filezilla-0.9.47-r1.zip) |
+| **0.9.47** ![*](img/star-20151214.png) | 2014/09/19 | >= 1.0.13 | [neard-filezilla-0.9.47-r1.zip](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r1/neard-filezilla-0.9.47-r1.zip) |
 | **0.9.52.1** | 2015/06/01 | >= 1.0.13 | [neard-filezilla-0.9.52.1-r1.zip](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r1/neard-filezilla-0.9.52.1-r1.zip) |
 | **0.9.54**   | 2015/11/30 | >= 1.0.13 | [neard-filezilla-0.9.54-r1.zip](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r1/neard-filezilla-0.9.54-r1.zip) |
 | **0.9.56.1** | 2016/03/16 | >= 1.0.13 | [neard-filezilla-0.9.56.1-r2.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r2/neard-filezilla-0.9.56.1-r2.7z) |
@@ -37,6 +60,6 @@ Repository : https://github.com/crazy-max/neard-bin-filezilla
 | ------------ |:------------:|:-------------------:|:--------:|
 | **0.9.42**   | 2013/12/16 | >= 1.0.13 | [neard-filezilla-0.9.42-r1.zip](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r1/neard-filezilla-0.9.42-r1.zip) |
 | **0.9.46**   | 2014/08/03 | >= 1.0.13 | [neard-filezilla-0.9.46-r1.zip](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r1/neard-filezilla-0.9.46-r1.zip) |
-| **0.9.47** [[img/star-20151214.png]] | 2014/09/19 | >= 1.0.13 | [neard-filezilla-0.9.47-r1.zip](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r1/neard-filezilla-0.9.47-r1.zip) |
+| **0.9.47** ![*](img/star-20151214.png) | 2014/09/19 | >= 1.0.13 | [neard-filezilla-0.9.47-r1.zip](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r1/neard-filezilla-0.9.47-r1.zip) |
 | **0.9.52.1** | 2015/06/01 | >= 1.0.13 | [neard-filezilla-0.9.52.1-r1.zip](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r1/neard-filezilla-0.9.52.1-r1.zip) |
 | **0.9.54**   | 2015/11/30 | >= 1.0.13 | [neard-filezilla-0.9.54-r1.zip](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r1/neard-filezilla-0.9.54-r1.zip) |

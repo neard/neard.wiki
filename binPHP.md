@@ -1,5 +1,30 @@
 Repository : https://github.com/crazy-max/neard-bin-php
 
+## Installation
+
+* Download and install [Neard](https://github.com/crazy-max/neard).
+* If you already have installed Neard, stop it.
+* Download [a PHP bundle](#latest).
+* Use a file archiver that supports [7z format](http://www.7-zip.org/7z.html) like [7zip](http://www.7-zip.org/) and extract the archive in `neard\bin\php\`.
+
+Directory structure example :
+```
+[-] neard
+ | [-] bin
+ |  | [-] php
+ |  |  | [-] php5.3.13
+ |  |     | neard.conf
+ |  |  | [-] php5.6.14
+ |  |     | neard.conf
+ ```
+
+* Start Neard.
+* Switch to the PHP version you have extracted on Neard (check [compatibility table](#compatibility-table) first) :
+
+![](img/binPhp-switchVersion-20151214.png)
+
+* If you have the [[warning icon|FAQ#warning-icon-in-apache--php-versions-menu-]] on your PHP version, **you will have to switch the Apache version first**.
+
 ## Compatibility table
 
 |               | Apache 2.2.x  | Apache 2.4.x |

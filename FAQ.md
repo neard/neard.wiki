@@ -2,6 +2,9 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 
+- [Where is the source code of neard.exe ?](#where-is-the-source-code-of-neardexe-)
+- [Warning icon in Apache / PHP versions menu ?](#warning-icon-in-apache--php-versions-menu-)
+- [How to use MySQL and MariaDB simultaneously with PHP ?](#how-to-use-mysql-and-mariadb-simultaneously-with-php-)
 - [Could not execute menu item (internal error)](#could-not-execute-menu-item-internal-error)
 - [http.exe missing MSVCR100.dll](#httpexe-missing-msvcr100dll)
 - [Apache error 41d](#apache-error-41d)
@@ -9,14 +12,41 @@
 - [Neard has encountered a problem](#neard-has-encountered-a-problem)
 - [FileZilla Server.exe is not a valid Win32 application](#filezilla-serverexe-is-not-a-valid-win32-application)
 - [php.exe - Entry point not found](#phpexe---entry-point-not-found)
-- [Where is the source code of neard.exe ?](#where-is-the-source-code-of-neardexe-)
-- [How to use MySQL and MariaDB simultaneously ?](#how-to-use-mysql-and-mariadb-simultaneously-)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+### Where is the source code of neard.exe ?
+
+`neard.exe` is based on [Aestan Tray Menu 1.6.2](http://obroekma.home.xs4all.nl/aetraymenu/).<br />
+You can download the source code here : [aetraymenu_src.zip](http://obroekma.home.xs4all.nl/aetraymenu/aetraymenu_src.zip)<br />
+Neard uses the exe and the ini file to generate the tray menu.
+
+### Warning icon in Apache / PHP versions menu ?
+
+![](warning-icon-switch-version-20160425.png)<br />
+![](apache-not-compatible-php-20160425.png)
+> Apache 2.4.20 does not seem to be compatible with PHP 5.2.17
+
+The error message explains himself why you have a warning icon when you want to switch version.<br />
+Please read [[Apache compatibility table Wiki page|binApache#compatibility-table]].
+
+### How to use MySQL and MariaDB simultaneously with PHP ?
+
+By default MySQL is started on port 3306 and MariaDB on port 3307.<br />
+Here is an example using PDO to access a database named `wordpress` installed on MySQL and MariaDB :
+```php
+$mysql = new PDO('mysql:host=127.0.0.1;port=3306;dbname=wordpress', 'root', '');
+$mysqlStmt = $mysql->query("SELECT * FROM wp_comments");
+var_dump($mysqlStmt->fetchAll(PDO::FETCH_ASSOC));
+
+$mariadb = new PDO('mysql:host=127.0.0.1;port=3307;dbname=wordpress', 'root', '');
+$mariadbStmt = $mariadb->query("SELECT * FROM wp_comments");
+var_dump($mariadbStmt->fetchAll(PDO::FETCH_ASSOC));
+```
+
 ### Could not execute menu item (internal error)
 
-[[img/aestan-could-not-execute-20160424.png]]
+![](img/aestan-could-not-execute-20160424.png)
 > Could not execute menu item (internal error)<br />
 > [EAccessViolation] Access violation at address XXXXXXXX in module 'neard.exe'. Read of address XXXXXXXX
 
@@ -31,14 +61,14 @@ For the last case you will have to [create an issue](https://github.com/crazy-ma
 
 ### http.exe missing MSVCR100.dll
 
-[[img/http-msvcr100-dll-20160424.png]]
+![](img/http-msvcr100-dll-20160424.png)
 > The program can't start because MSVCR100.dll is missing from your computer. Try reinstalling the program to fix this problem.
 
 This error occurs because you probably have not installed the latests [Neard Visual C++ Redistributables Package](https://github.com/crazy-max/neard-misc#visual-c-redistributables-package).
 
 ### Apache error 41d
 
-[[img/apache-error-41d-20160424.png]]
+![](img/apache-error-41d-20160424.png)
 > Apache x.x.x (neardapache) service cannot be installed :<br />
 > \- Cannot start the service : Error 41d (1053 : )<br />
 > \- Conf errors detected :
@@ -47,14 +77,14 @@ See [http.exe missing MSVCR100.dll](#httpexe-missing-msvcr100dll)
 
 ### Unable to load dynamic library php_imagick.dll
 
-[[img/unable-to-load-php-imagick-20160424.png]]
+![](img/unable-to-load-php-imagick-20160424.png)
 > PHP Startup: Unable to load the dynamic library php_imagick.dll
 
 See [http.exe missing MSVCR100.dll](#httpexe-missing-msvcr100dll)
 
 ### Neard has encountered a problem
 
-[[img/neard-has-encountered-a-problem-20160424.png]]
+![](img/neard-has-encountered-a-problem-20160424.png)
 > Neard has encountered a problem and needs to close. We are sorry for the inconvenience.
 
 This problem could appear on Windows XP.<br />
@@ -62,7 +92,7 @@ You have to install the latests [Neard Visual C++ Redistributables Package](http
 
 ### FileZilla Server.exe is not a valid Win32 application
 
-[[img/filezilla-server-not-valid-win32-20160424.png]]
+![](img/filezilla-server-not-valid-win32-20160424.png)
 > FileZilla Server.exe is not a valid Win32 application.
 
 This problem could appear on Windows XP.<br />
@@ -71,28 +101,8 @@ You have to download the 0.9.42 version. See [[Filezilla page|binFilezilla]].
 
 ### php.exe - Entry point not found
 
-[[img/php-releasesrwlockexclusive-kernel32-20160424.png]]
+![](img/php-releasesrwlockexclusive-kernel32-20160424.png)
 > The procedure entry point ReleaseSRWLockExclusive could not be located in the dynamic link library KERNEL32.dll
 
 Most often reason to happen such error is you trying to set not tread safe extension in your PHP installation.<br />
 On Neard **PHP is installed as Thread Safe**.
-
-### Where is the source code of neard.exe ?
-
-`neard.exe` is based on [Aestan Tray Menu 1.6.2](http://obroekma.home.xs4all.nl/aetraymenu/).<br />
-You can download the source code here : [aetraymenu_src.zip](http://obroekma.home.xs4all.nl/aetraymenu/aetraymenu_src.zip)<br />
-Neard uses the exe and the ini file to generate the tray menu.
-
-### How to use MySQL and MariaDB simultaneously ?
-
-By default MySQL is started on port 3306 and MariaDB on port 3307.<br />
-Here is an example using PDO to access a database named `wordpress` installed on MySQL and MariaDB :
-```php
-$mysql = new PDO('mysql:host=127.0.0.1;port=3306;dbname=wordpress', 'root', '');
-$mysqlStmt = $mysql->query("SELECT * FROM wp_comments");
-var_dump($mysqlStmt->fetchAll(PDO::FETCH_ASSOC));
-
-$mariadb = new PDO('mysql:host=127.0.0.1;port=3307;dbname=wordpress', 'root', '');
-$mariadbStmt = $mariadb->query("SELECT * FROM wp_comments");
-var_dump($mariadbStmt->fetchAll(PDO::FETCH_ASSOC));
-```

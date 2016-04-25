@@ -1,5 +1,28 @@
 Repository : https://github.com/crazy-max/neard-bin-nodejs
 
+## Installation
+
+* Download and install [Neard](https://github.com/crazy-max/neard).
+* If you already have installed Neard, stop it.
+* Download [a Node.js bundle](#latest).
+* Use a file archiver that supports [7z format](http://www.7-zip.org/7z.html) like [7zip](http://www.7-zip.org/) and extract the archive in `neard\bin\nodejs\`.
+
+Directory structure example :
+```
+[-] neard
+ | [-] bin
+ |  | [-] nodejs
+ |  |  | [-] nodejs0.12.9
+ |  |     | neard.conf
+ |  |  | [-] nodejs5.1.1
+ |  |     | neard.conf
+ ```
+
+* Start Neard.
+* Switch to the Node.js version you have extracted on Neard :
+
+![](img/binNodejs-switchVersion-20151214.png)
+
 ## Releases
 
 [[img/star-20151214.png]] : Default bundle on Neard.
