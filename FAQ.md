@@ -23,8 +23,8 @@ Neard uses the exe and the ini file to generate the tray menu.
 
 ### Warning icon in Apache / PHP versions menu ?
 
-![](warning-icon-switch-version-20160425.png)<br />
-![](apache-not-compatible-php-20160425.png)
+![](img/warning-icon-switch-version-20160425.png)<br />
+![](img/apache-not-compatible-php-20160425.png)
 > Apache 2.4.20 does not seem to be compatible with PHP 5.2.17
 
 The error message explains himself why you have a warning icon when you want to switch version.<br />

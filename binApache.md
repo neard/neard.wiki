@@ -23,7 +23,7 @@ Directory structure example :
 
 ![](img/binApache-switchVersion-20151214.png)
 
-* If you have the warning icon on your Apache version, **you will have to switch the PHP version first**.
+* If you have the [[warning icon|FAQ#warning-icon-in-apache--php-versions-menu-]] on your Apache version, **you will have to switch the PHP version first**.
 
 ## Compatibility table
 
