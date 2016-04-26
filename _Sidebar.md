@@ -1,10 +1,10 @@
 #### [[Home]]
 
 * [[FAQ]]
-* [[Requirements]]
 * [[Reporting an issue|Reporting-an-issue]]
-* [[Translations]]
+* [[Requirements]]
 * [[Screenshots]]
+* [[Translations]]
 
 #### [[Binaries]]
 
