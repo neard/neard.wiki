@@ -1,15 +1,35 @@
 Repository : https://github.com/crazy-max/neard-app-webgrind
 
+## Installation
+
+* Download and install [Neard](https://github.com/crazy-max/neard).
+* If you already have installed Neard, stop it.
+* Download [a Webgrind bundle](#latest).
+* Extract archive in `neard\apps\webgrind\`. Directory structure example :
+
+```
+[-] neard
+ | [-] apps
+ |  | [-] webgrind 
+ |  |  | [-] webgrind1.0
+ |  |     | neard.conf
+ |  |  | [-] webgrind1.1
+ |  |     | neard.conf
+```
+
+* Edit the `neard.conf` file and replace the key `webgrindVersion` with the correct version.
+* Start Neard.
+
 ## Releases
 
-[[img/star-20151214.png]] : Default bundle on Neard.
+![*](img/star-20151214.png) : Default bundle on Neard.
 
 ### Latest
 
 | Version | Release date | Neard compatibility | Download |
 | ------- |:------------:|:-------------------:|:--------:|
 | **1.0** | 2009/02/20 | >= 1.0.0 | [neard-webgrind-1.0-r1.zip](https://github.com/crazy-max/neard-app-webgrind/releases/download/r1/neard-webgrind-1.0-r1.zip) |
-| **1.1** [[img/star-20151214.png]] | 2015/03/23 | >= 1.0.0 | [neard-webgrind-1.1-r2.zip](https://github.com/crazy-max/neard-app-webgrind/releases/download/r2/neard-webgrind-1.1-r2.zip) |
+| **1.1** ![*](img/star-20151214.png) | 2015/03/23 | >= 1.0.0 | [neard-webgrind-1.1-r2.zip](https://github.com/crazy-max/neard-app-webgrind/releases/download/r2/neard-webgrind-1.1-r2.zip) |
 
 ### r2
 
@@ -18,7 +38,7 @@ Repository : https://github.com/crazy-max/neard-app-webgrind
 
 | Version | Release date | Neard compatibility | Download |
 | ------- |:------------:|:-------------------:|:--------:|
-| **1.1** [[img/star-20151214.png]] | 2015/03/23 | >= 1.0.0 | [neard-webgrind-1.1-r2.zip](https://github.com/crazy-max/neard-app-webgrind/releases/download/r2/neard-webgrind-1.1-r2.zip) |
+| **1.1** ![*](img/star-20151214.png) | 2015/03/23 | >= 1.0.0 | [neard-webgrind-1.1-r2.zip](https://github.com/crazy-max/neard-app-webgrind/releases/download/r2/neard-webgrind-1.1-r2.zip) |
 
 ### r1
 

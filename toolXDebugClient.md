@@ -1,15 +1,36 @@
 Repository : https://github.com/crazy-max/neard-tool-xdc
 
+## Installation
+
+* Download and install [Neard](https://github.com/crazy-max/neard).
+* If you already have installed Neard, stop it.
+* Download [a XDebugClient bundle](#latest).
+* Use a file archiver that supports [7z format](http://www.7-zip.org/7z.html) like [7zip](http://www.7-zip.org/) and extract the archive in `neard\tools\git\`.
+
+Directory structure example :
+```
+[-] neard
+ | [-] tools
+ |  | [-] xdc 
+ |  |  | [-] xdc1.0b3
+ |  |     | neard.conf
+ |  |  | [-] xdc1.0b5
+ |  |     | neard.conf
+```
+
+* Edit the `neard.conf` file and replace the key `xdcVersion` with the correct version.
+* Start Neard.
+
 ## Releases
 
-[[img/star-20151214.png]] : Default bundle on Neard.
+![*](img/star-20151214.png) : Default bundle on Neard.
 
 ### Latest
 
 | Version   | Release date | Neard compatibility | Download |
 | --------- |:------------:|:-------------------:|:--------:|
 | **1.0b3** | 2007/04/30 | >= 1.0.0 | [neard-xdc-1.0b3-r1.7z](https://github.com/crazy-max/neard-tool-xdc/releases/download/r1/neard-xdc-1.0b3-r1.7z) |
-| **1.0b5** [[img/star-20151214.png]] | 2009/04/24 | >= 1.0.0 | [neard-xdc-1.0b5-r2.7z](https://github.com/crazy-max/neard-tool-xdc/releases/download/r2/neard-xdc-1.0b5-r2.7z) |
+| **1.0b5** ![*](img/star-20151214.png) | 2009/04/24 | >= 1.0.0 | [neard-xdc-1.0b5-r2.7z](https://github.com/crazy-max/neard-tool-xdc/releases/download/r2/neard-xdc-1.0b5-r2.7z) |
 
 ### r2
 
@@ -18,7 +39,7 @@ Repository : https://github.com/crazy-max/neard-tool-xdc
 
 | Version   | Release date | Neard compatibility | Download |
 | --------- |:------------:|:-------------------:|:--------:|
-| **1.0b5** [[img/star-20151214.png]] | 2009/04/24 | >= 1.0.0 | [neard-xdc-1.0b5-r2.7z](https://github.com/crazy-max/neard-tool-xdc/releases/download/r2/neard-xdc-1.0b5-r2.7z) |
+| **1.0b5** ![*](img/star-20151214.png) | 2009/04/24 | >= 1.0.0 | [neard-xdc-1.0b5-r2.7z](https://github.com/crazy-max/neard-tool-xdc/releases/download/r2/neard-xdc-1.0b5-r2.7z) |
 
 ### r1
 

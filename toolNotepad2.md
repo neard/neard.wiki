@@ -1,14 +1,33 @@
 Repository : https://github.com/crazy-max/neard-tool-notepad2
 
+## Installation
+
+* Download and install [Neard](https://github.com/crazy-max/neard).
+* If you already have installed Neard, stop it.
+* Download [a Notepad2 bundle](#latest).
+* Use a file archiver that supports [7z format](http://www.7-zip.org/7z.html) like [7zip](http://www.7-zip.org/) and extract the archive in `neard\tools\git\`.
+
+Directory structure example :
+```
+[-] neard
+ | [-] tools
+ |  | [-] notepad2 
+ |  |  | [-] notepad24.2.25
+ |  |     | neard.conf
+```
+
+* Edit the `neard.conf` file and replace the key `notepad2Version` with the correct version.
+* Start Neard.
+
 ## Releases
 
-[[img/star-20151214.png]] : Default bundle on Neard.
+![*](img/star-20151214.png) : Default bundle on Neard.
 
 ### Latest
 
 | Version    | Release date | Neard compatibility | Download |
 | ---------- |:------------:|:-------------------:|:--------:|
-| **4.2.25** [[img/star-20151214.png]] | 2011/05/06 | >= 1.0.18 | [neard-notepad2-4.2.25-r2.7z](https://github.com/crazy-max/neard-tool-notepad2/releases/download/r2/neard-notepad2-4.2.25-r2.7z) |
+| **4.2.25** ![*](img/star-20151214.png) | 2011/05/06 | >= 1.0.18 | [neard-notepad2-4.2.25-r2.7z](https://github.com/crazy-max/neard-tool-notepad2/releases/download/r2/neard-notepad2-4.2.25-r2.7z) |
 
 ### r2
 
@@ -17,7 +36,7 @@ Repository : https://github.com/crazy-max/neard-tool-notepad2
 
 | Version    | Release date | Neard compatibility | Download |
 | ---------- |:------------:|:-------------------:|:--------:|
-| **4.2.25** [[img/star-20151214.png]] | 2011/05/06 | >= 1.0.18 | [neard-notepad2-4.2.25-r2.7z](https://github.com/crazy-max/neard-tool-notepad2/releases/download/r2/neard-notepad2-4.2.25-r2.7z) |
+| **4.2.25** ![*](img/star-20151214.png) | 2011/05/06 | >= 1.0.18 | [neard-notepad2-4.2.25-r2.7z](https://github.com/crazy-max/neard-tool-notepad2/releases/download/r2/neard-notepad2-4.2.25-r2.7z) |
 
 ### r1
 

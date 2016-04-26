@@ -1,14 +1,32 @@
 Repository : https://github.com/crazy-max/neard-app-websvn
 
+## Installation
+
+* Download and install [Neard](https://github.com/crazy-max/neard).
+* If you already have installed Neard, stop it.
+* Download [a WebSVN bundle](#latest).
+* Extract archive in `neard\apps\websvn\`. Directory structure example :
+
+```
+[-] neard
+ | [-] apps
+ |  | [-] websvn 
+ |  |  | [-] websvn2.3.3
+ |  |     | neard.conf
+```
+
+* Edit the `neard.conf` file and replace the key `websvnVersion` with the correct version.
+* Start Neard.
+
 ## Releases
 
-[[img/star-20151214.png]] : Default bundle on Neard.
+![*](img/star-20151214.png) : Default bundle on Neard.
 
 ### Latest
 
 | Version   | Release date | Neard compatibility | Download |
 | --------- |:------------:|:-------------------:|:--------:|
-| **2.3.3** [[img/star-20151214.png]] | 2011/06/27 | >= 1.0.0 | [neard-websvn-2.3.3-r1.zip](https://github.com/crazy-max/neard-app-websvn/releases/download/r1/neard-websvn-2.3.3-r1.zip) |
+| **2.3.3** ![*](img/star-20151214.png) | 2011/06/27 | >= 1.0.0 | [neard-websvn-2.3.3-r1.zip](https://github.com/crazy-max/neard-app-websvn/releases/download/r1/neard-websvn-2.3.3-r1.zip) |
 
 ### r1
 
@@ -17,4 +35,4 @@ Repository : https://github.com/crazy-max/neard-app-websvn
 
 | Version   | Release date | Neard compatibility | Download |
 | --------- |:------------:|:-------------------:|:--------:|
-| **2.3.3** [[img/star-20151214.png]] | 2011/06/27 | >= 1.0.0 | [neard-websvn-2.3.3-r1.zip](https://github.com/crazy-max/neard-app-websvn/releases/download/r1/neard-websvn-2.3.3-r1.zip) |
+| **2.3.3** ![*](img/star-20151214.png) | 2011/06/27 | >= 1.0.0 | [neard-websvn-2.3.3-r1.zip](https://github.com/crazy-max/neard-app-websvn/releases/download/r1/neard-websvn-2.3.3-r1.zip) |

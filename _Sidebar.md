@@ -23,6 +23,7 @@
 * [[HostsEditor|toolHostsEditor]]
 * [[ImageMagick|toolImageMagick]]
 * [[Notepad2|toolNotepad2]]
+* [[PHPUnit|toolPHPUnit]]
 * [[SVN|toolSVN]]
 * [[XDebugClient|toolXDebugClient]]
 

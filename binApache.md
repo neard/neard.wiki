@@ -4,7 +4,7 @@ Repository : https://github.com/crazy-max/neard-bin-apache
 
 * Download and install [Neard](https://github.com/crazy-max/neard).
 * If you already have started Neard, stop it.
-* Download [an Apache bundle](#latest).
+* Download [an Apache bundle](#latest) (check [compatibility table](#compatibility-table) first).
 * Use a file archiver that supports [7z format](http://www.7-zip.org/7z.html) like [7zip](http://www.7-zip.org/) and extract the archive in `neard\bin\apache\`.
 
 Directory structure example :
@@ -19,7 +19,7 @@ Directory structure example :
  ```
 
 * Start Neard.
-* Switch to the Apache version you have extracted on Neard (check [compatibility table](#compatibility-table) first) :
+* Switch to the Apache version you have extracted on Neard :
 
 ![](img/binApache-switchVersion-20151214.png)
 

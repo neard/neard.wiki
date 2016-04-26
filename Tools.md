@@ -6,6 +6,7 @@
 * [[HostsEditor|toolHostsEditor]], a small application for editing windows Hosts file.
 * [[ImageMagick|toolImageMagick]], a free and open-source software suite for displaying, converting, and editing raster image and vector image files.
 * [[Notepad2|toolNotepad2]], a fast and light-weight Notepad-like text editor with syntax highlighting.
+* [[PHPUnit|toolPHPUnit]], a programmer-oriented testing framework for PHP. It is an instance of the xUnit architecture for unit testing frameworks.
 * [[SVN|toolSVN]], a software versioning and revision control system.
 * [[XDebugClient|toolXDebugClient]], a simple frontend for XDebug.
 

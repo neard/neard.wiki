@@ -1,15 +1,36 @@
 Repository : https://github.com/crazy-max/neard-tool-imagemagick
 
+## Installation
+
+* Download and install [Neard](https://github.com/crazy-max/neard).
+* If you already have installed Neard, stop it.
+* Download [a ImageMagick bundle](#latest).
+* Use a file archiver that supports [7z format](http://www.7-zip.org/7z.html) like [7zip](http://www.7-zip.org/) and extract the archive in `neard\tools\git\`.
+
+Directory structure example :
+```
+[-] neard
+ | [-] tools
+ |  | [-] imagemagick 
+ |  |  | [-] imagemagick6.8.9-7
+ |  |     | neard.conf
+ |  |  | [-] imagemagick6.9.3-8
+ |  |     | neard.conf
+```
+
+* Edit the `neard.conf` file and replace the key `imagemagickVersion` with the correct version.
+* Start Neard.
+
 ## Releases
 
-[[img/star-20151214.png]] : Default bundle on Neard.
+![*](img/star-20151214.png) : Default bundle on Neard.
 
 ### Latest
 
 | Version     | Release date | Neard compatibility | Download |
 | ----------- |:------------:|:-------------------:|:--------:|
 | **6.8.9-7** | 2014/08/16 | >= 1.0.12 | [neard-imagemagick-6.8.9-7-r1.7z](https://github.com/crazy-max/neard-tool-imagemagick/releases/download/r1/neard-imagemagick-6.8.9-7-r1.7z) |
-| **6.9.3-8** [[img/star-20151214.png]] | 2016/04/11 | >= 1.0.12 | [neard-imagemagick-6.9.3-8-r2.7z](https://github.com/crazy-max/neard-tool-imagemagick/releases/download/r2/neard-imagemagick-6.9.3-8-r2.7z) |
+| **6.9.3-8** ![*](img/star-20151214.png) | 2016/04/11 | >= 1.0.12 | [neard-imagemagick-6.9.3-8-r2.7z](https://github.com/crazy-max/neard-tool-imagemagick/releases/download/r2/neard-imagemagick-6.9.3-8-r2.7z) |
 
 ### r2
 
@@ -18,7 +39,7 @@ Repository : https://github.com/crazy-max/neard-tool-imagemagick
 
 | Version     | Release date | Neard compatibility | Download |
 | ----------- |:------------:|:-------------------:|:--------:|
-| **6.9.3-8** [[img/star-20151214.png]] | 2016/04/11 | >= 1.0.12 | [neard-imagemagick-6.9.3-8-r2.7z](https://github.com/crazy-max/neard-tool-imagemagick/releases/download/r2/neard-imagemagick-6.9.3-8-r2.7z) |
+| **6.9.3-8** ![*](img/star-20151214.png) | 2016/04/11 | >= 1.0.12 | [neard-imagemagick-6.9.3-8-r2.7z](https://github.com/crazy-max/neard-tool-imagemagick/releases/download/r2/neard-imagemagick-6.9.3-8-r2.7z) |
 
 ### r1
 

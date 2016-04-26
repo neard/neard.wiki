@@ -4,7 +4,7 @@ Repository : https://github.com/crazy-max/neard-bin-php
 
 * Download and install [Neard](https://github.com/crazy-max/neard).
 * If you already have installed Neard, stop it.
-* Download [a PHP bundle](#latest).
+* Download [a PHP bundle](#latest) (check [compatibility table](#compatibility-table) first).
 * Use a file archiver that supports [7z format](http://www.7-zip.org/7z.html) like [7zip](http://www.7-zip.org/) and extract the archive in `neard\bin\php\`.
 
 Directory structure example :
@@ -19,7 +19,7 @@ Directory structure example :
  ```
 
 * Start Neard.
-* Switch to the PHP version you have extracted on Neard (check [compatibility table](#compatibility-table) first) :
+* Switch to the PHP version you have extracted on Neard :
 
 ![](img/binPhp-switchVersion-20151214.png)
 
@@ -27,25 +27,25 @@ Directory structure example :
 
 ## Compatibility table
 
-|               | Apache 2.2.x  | Apache 2.4.x |
-| ------------- |:-------------:|:------------:|
-| **5.2.x** | [[img/ok-20151214.png]] | [[img/ko-20151214.png]] |
-| **5.3.x** | [[img/ok-20151214.png]] | [[img/ok-20151214.png]] |
-| **5.4.x** | [[img/ok-20151214.png]] | [[img/ok-20151214.png]] |
-| **5.5.x** | [[img/ko-20151214.png]] | [[img/ok-20151214.png]] |
-| **5.6.x** | [[img/ko-20151214.png]] | [[img/ok-20151214.png]] |
-| **7.0.x** | [[img/ko-20151214.png]] | [[img/ok-20151214.png]] |
+|               | Apache 2.2.x                | Apache 2.4.x                |
+| ------------- |:---------------------------:|:---------------------------:|
+| **PHP 5.2.x** | ![OK](img/ok-20151214.png)  | ![NOK](img/ko-20151214.png) |
+| **PHP 5.3.x** | ![OK](img/ok-20151214.png)  | ![OK](img/ok-20151214.png)  |
+| **PHP 5.4.x** | ![OK](img/ok-20151214.png)  | ![OK](img/ok-20151214.png)  |
+| **PHP 5.5.x** | ![NOK](img/ko-20151214.png) | ![OK](img/ok-20151214.png)  |
+| **PHP 5.6.x** | ![NOK](img/ko-20151214.png) | ![OK](img/ok-20151214.png)  |
+| **PHP 7.0.x** | ![NOK](img/ko-20151214.png) | ![OK](img/ok-20151214.png)  |
 
 ## Releases
 
-[[img/star-20151214.png]] : Default bundle on Neard.
+![*](img/star-20151214.png) : Default bundle on Neard.
 
 ### Latest
 
 | Version    | Release date | Neard compatibility | Download |
 | ---------- |:------------:|:-------------------:|:--------:|
 | **5.2.17** | 2011/01/06 | >= 1.0.16 | [neard-php-5.2.17-r6.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r6/neard-php-5.2.17-r6.7z) |
-| **5.3.13** [[img/star-20151214.png]] | 2012/05/08 | >= 1.0.16 | [neard-php-5.3.13-r4.zip](https://github.com/crazy-max/neard-bin-php/releases/download/r4/neard-php-5.3.13-r4.zip) |
+| **5.3.13** ![*](img/star-20151214.png) | 2012/05/08 | >= 1.0.16 | [neard-php-5.3.13-r4.zip](https://github.com/crazy-max/neard-bin-php/releases/download/r4/neard-php-5.3.13-r4.zip) |
 | **5.3.28** | 2013/12/12 | >= 1.0.16 | [neard-php-5.3.28-r4.zip](https://github.com/crazy-max/neard-bin-php/releases/download/r4/neard-php-5.3.28-r4.zip) |
 | **5.3.29** | 2014/08/14 | >= 1.0.16 | [neard-php-5.3.29-r4.zip](https://github.com/crazy-max/neard-bin-php/releases/download/r4/neard-php-5.3.29-r4.zip) |
 | **5.4.16** | 2013/06/06 | >= 1.0.16 | [neard-php-5.4.16-r4.zip](https://github.com/crazy-max/neard-bin-php/releases/download/r4/neard-php-5.4.16-r4.zip) |
@@ -108,7 +108,7 @@ Directory structure example :
 | Version    | Release date | Neard compatibility | Download |
 | ---------- |:------------:|:-------------------:|:--------:|
 | **5.2.17** | 2011/01/06 | >= 1.0.16 | [neard-php-5.2.17-r4.zip](https://github.com/crazy-max/neard-bin-php/releases/download/r4/neard-php-5.2.17-r4.zip) |
-| **5.3.13** [[img/star-20151214.png]] | 2012/05/08 | >= 1.0.16 | [neard-php-5.3.13-r4.zip](https://github.com/crazy-max/neard-bin-php/releases/download/r4/neard-php-5.3.13-r4.zip) |
+| **5.3.13** ![*](img/star-20151214.png) | 2012/05/08 | >= 1.0.16 | [neard-php-5.3.13-r4.zip](https://github.com/crazy-max/neard-bin-php/releases/download/r4/neard-php-5.3.13-r4.zip) |
 | **5.3.28** | 2013/12/12 | >= 1.0.16 | [neard-php-5.3.28-r4.zip](https://github.com/crazy-max/neard-bin-php/releases/download/r4/neard-php-5.3.28-r4.zip) |
 | **5.3.29** | 2014/08/14 | >= 1.0.16 | [neard-php-5.3.29-r4.zip](https://github.com/crazy-max/neard-bin-php/releases/download/r4/neard-php-5.3.29-r4.zip) |
 | **5.4.16** | 2013/06/06 | >= 1.0.16 | [neard-php-5.4.16-r4.zip](https://github.com/crazy-max/neard-bin-php/releases/download/r4/neard-php-5.4.16-r4.zip) |

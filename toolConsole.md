@@ -1,8 +1,28 @@
 Repository : https://github.com/crazy-max/neard-tool-console
 
+## Installation
+
+* Download and install [Neard](https://github.com/crazy-max/neard).
+* If you already have installed Neard, stop it.
+* Download [a Console bundle](#latest).
+* Extract archive in `neard\tools\console\`. Directory structure example :
+
+```
+[-] neard
+ | [-] tools
+ |  | [-] console 
+ |  |  | [-] console2.00.148
+ |  |     | neard.conf
+ |  |  | [-] consolep1
+ |  |     | neard.conf
+```
+
+* Edit the `neard.conf` file and replace the key `consoleVersion` with the correct version.
+* Start Neard.
+
 ## Releases
 
-[[img/star-20151214.png]] : Default bundle on Neard.
+![*](img/star-20151214.png) : Default bundle on Neard.
 
 ### Latest
 
@@ -31,7 +51,7 @@ Repository : https://github.com/crazy-max/neard-tool-console
 | Version      | Pack releases | Release date | Neard compatibility | Download |
 | ------------ |:-------------:|:------------:|:-------------------:|:--------:|
 | **p1**       | Console 2.00.148<br />TCC/LE 14.0.0.6 | 2011/10/03<br />2015/09/01 | >= 1.0.17 | [neard-console-p1-r2.zip](https://github.com/crazy-max/neard-tool-console/releases/download/r2/neard-console-p1-r2.zip) |
-| **p2** [[img/star-20151214.png]] | Console 2.00.148<br />TCC/LE 14.0.0.9 | 2011/10/03<br />2016/02/05 | >= 1.0.17 | [neard-console-p2-r2.zip](https://github.com/crazy-max/neard-tool-console/releases/download/r2/neard-console-p2-r2.zip) |
+| **p2** ![*](img/star-20151214.png) | Console 2.00.148<br />TCC/LE 14.0.0.9 | 2011/10/03<br />2016/02/05 | >= 1.0.17 | [neard-console-p2-r2.zip](https://github.com/crazy-max/neard-tool-console/releases/download/r2/neard-console-p2-r2.zip) |
 
 ### r1
 
