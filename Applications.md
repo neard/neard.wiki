@@ -4,7 +4,7 @@
 * [[GitList|appGitlist]], an elegant and modern git repository viewer.
 * [[phpMyAdmin|appPhpMyAdmin]] to handle the administration of MySQL and MariaDB over the Web.
 * [[Webgrind|appWebgrind]], the Xdebug Profiling Web Frontend in PHP.
-* [[WebSVN|appWebSVN]], an Online subversion repository browser.
+* [[WebSVN|appWebSVN]], an online subversion repository browser.
 
 ## Typical installation
 
@@ -35,7 +35,7 @@ If you want to contribute to a application bundle and create new bundles, you ha
 [-] neard-dev
  | [-] build
  |  |  | build-commons.xml 
-[-] neard-application-{name}
+[-] neard-app-{name}
  |  | build.xml
 ```
 

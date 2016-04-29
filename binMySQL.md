@@ -1,5 +1,20 @@
 Repository : https://github.com/crazy-max/neard-bin-mysql
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [About](#about)
+- [Installation](#installation)
+- [Releases](#releases)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+## About
+
+**MySQL** is an open-source relational database management system.
+
+* https://dev.mysql.com/
+
 ## Installation
 
 * Download and install [Neard](https://github.com/crazy-max/neard).
@@ -21,7 +36,7 @@ Directory structure example :
 * Start Neard.
 * Switch to the MySQL version you have extracted on Neard :
 
-![](img/binMysql-switchVersion-20151214.png)
+![](img/bins/mysql/switchVersion-20151214.png)
 
 ## Releases
 

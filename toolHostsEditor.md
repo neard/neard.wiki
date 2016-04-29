@@ -1,5 +1,20 @@
 Repository : https://github.com/crazy-max/neard-tool-hostseditor
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [About](#about)
+- [Installation](#installation)
+- [Releases](#releases)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+## About
+
+**HostsEditor** is a small application for editing windows Hosts file.
+
+* https://hostseditor.codeplex.com/
+
 ## Installation
 
 * Download and install [Neard](https://github.com/crazy-max/neard).

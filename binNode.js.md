@@ -1,5 +1,20 @@
 Repository : https://github.com/crazy-max/neard-bin-nodejs
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [About](#about)
+- [Installation](#installation)
+- [Releases](#releases)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+## About
+
+**Node.js** is an open-source, cross-platform runtime environment for developing server-side web applications.
+
+* https://nodejs.org/
+
 ## Installation
 
 * Download and install [Neard](https://github.com/crazy-max/neard).
@@ -21,7 +36,7 @@ Directory structure example :
 * Start Neard.
 * Switch to the Node.js version you have extracted on Neard :
 
-![](img/binNodejs-switchVersion-20151214.png)
+![](img/bins/nodejs/switchVersion-20151214.png)
 
 ## Releases
 

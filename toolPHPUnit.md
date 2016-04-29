@@ -1,5 +1,21 @@
 Repository : https://github.com/crazy-max/neard-tool-phpunit
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [About](#about)
+- [Installation](#installation)
+- [Compatibility table](#compatibility table)
+- [Releases](#releases)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+## About
+
+**PHPUnit** is a programmer-oriented testing framework for PHP. It is an instance of the xUnit architecture for unit testing frameworks.
+
+* https://phpunit.de/
+
 ## Installation
 
 * Download and install [Neard](https://github.com/crazy-max/neard).

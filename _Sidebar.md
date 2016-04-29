@@ -19,6 +19,7 @@
 
 * [[Composer|toolComposer]]
 * [[Console|toolConsole]]
+* [[Drush|toolDrush]]
 * [[Git|toolGit]]
 * [[HostsEditor|toolHostsEditor]]
 * [[ImageMagick|toolImageMagick]]

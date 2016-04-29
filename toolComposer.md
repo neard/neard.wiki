@@ -1,5 +1,21 @@
 Repository : https://github.com/crazy-max/neard-tool-composer
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [About](#about)
+- [Installation](#installation)
+- [Releases](#releases)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+## About
+
+**Composer** is a dependency Manager for PHP.
+
+* https://getcomposer.org
+* http://github.com/composer/composer
+
 ## Installation
 
 * Download and install [Neard](https://github.com/crazy-max/neard).

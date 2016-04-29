@@ -1,5 +1,18 @@
 Repository : https://github.com/crazy-max/neard-app-websvn
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [About](#about)
+- [Installation](#installation)
+- [Releases](#releases)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+## About
+
+**WebSVN** is an online subversion repository browser.
+
 ## Installation
 
 * Download and install [Neard](https://github.com/crazy-max/neard).

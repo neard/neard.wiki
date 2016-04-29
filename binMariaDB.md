@@ -1,5 +1,20 @@
 Repository : https://github.com/crazy-max/neard-bin-mariadb
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [About](#about)
+- [Installation](#installation)
+- [Releases](#releases)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+## About
+
+**MariaDB** is a community-developed fork of the MySQL relational database management system intended to remain free under the GNU GPL.
+
+* https://mariadb.com/
+
 ## Installation
 
 * Download and install [Neard](https://github.com/crazy-max/neard).
@@ -21,7 +36,7 @@ Directory structure example :
 * Start Neard.
 * Switch to the MariaDB version you have extracted on Neard :
 
-![](img/binMariadb-switchVersion-20151214.png)
+![](img/bins/mariadb/switchVersion-20151214.png)
 
 ## Releases
 

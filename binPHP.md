@@ -1,5 +1,21 @@
 Repository : https://github.com/crazy-max/neard-bin-php
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [About](#about)
+- [Installation](#installation)
+- [Compatibility table](#compatibility table)
+- [Releases](#releases)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+## About
+
+**PHP** a server-side scripting language designed for web development including PEAR and extra extensions.
+
+* http://windows.php.net/
+
 ## Installation
 
 * Download and install [Neard](https://github.com/crazy-max/neard).
@@ -21,7 +37,7 @@ Directory structure example :
 * Start Neard.
 * Switch to the PHP version you have extracted on Neard :
 
-![](img/binPhp-switchVersion-20151214.png)
+![](img/bins/php/switchVersion-20151214.png)
 
 * If you have the [[warning icon|FAQ#warning-icon-in-apache--php-versions-menu-]] on your PHP version, **you will have to switch the Apache version first**.
 

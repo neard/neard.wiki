@@ -1,5 +1,20 @@
 Repository : https://github.com/crazy-max/neard-tool-notepad2
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [About](#about)
+- [Installation](#installation)
+- [Releases](#releases)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+## About
+
+**Notepad2** is a fast and light-weight Notepad-like text editor with syntax highlighting.
+
+* http://www.flos-freeware.ch/notepad2.html
+
 ## Installation
 
 * Download and install [Neard](https://github.com/crazy-max/neard).

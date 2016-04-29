@@ -1,5 +1,21 @@
 Repository : https://github.com/crazy-max/neard-bin-filezilla
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [About](#about)
+- [Installation](#installation)
+- [Releases](#releases)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+## About
+
+**Filezilla** is a a FTP server application.
+
+* https://filezilla-project.org/
+* https://sourceforge.net/projects/filezilla/files/FileZilla%20Server/
+
 ## Installation
 
 * Download and install [Neard](https://github.com/crazy-max/neard).
@@ -21,7 +37,7 @@ Directory structure example :
 * Start Neard.
 * Switch to the Filezilla Server version you have extracted on Neard :
 
-![](img/binFilezilla-switchVersion-20151214.png)
+![](img/bins/filezilla/switchVersion-20151214.png)
 
 ## Notes
 

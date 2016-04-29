@@ -1,5 +1,22 @@
 Repository : https://github.com/crazy-max/neard-bin-apache
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [About](#about)
+- [Installation](#installation)
+- [Compatibility table](#compatibility table)
+- [Releases](#releases)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+## About
+
+**Apache** is the world's most used web server software.
+
+* http://httpd.apache.org/
+* http://www.apachehaus.com/
+
 ## Installation
 
 * Download and install [Neard](https://github.com/crazy-max/neard).
@@ -21,7 +38,7 @@ Directory structure example :
 * Start Neard.
 * Switch to the Apache version you have extracted on Neard :
 
-![](img/binApache-switchVersion-20151214.png)
+![](img/bins/apache/switchVersion-20151214.png)
 
 * If you have the [[warning icon|FAQ#warning-icon-in-apache--php-versions-menu-]] on your Apache version, **you will have to switch the PHP version first**.
 

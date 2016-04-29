@@ -1,5 +1,20 @@
 Repository : https://github.com/crazy-max/neard-app-webgrind
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [About](#about)
+- [Installation](#installation)
+- [Releases](#releases)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+## About
+
+**Webgrind** is the Xdebug Profiling Web Frontend in PHP.
+
+* https://github.com/jokkedk/webgrind
+
 ## Installation
 
 * Download and install [Neard](https://github.com/crazy-max/neard).
