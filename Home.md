@@ -1,5 +1,20 @@
 Welcome to the Wiki!
 
+- [About](#about)
+  - [Binaries](#binaries)
+  - [Applications](#applications)
+  - [Tools](#tools)
+- [Download](#download)
+  - [Additionals downloads (binaries, tools, applications)](#additionals-downloads-binaries-tools-applications)
+  - [Get notified on new updates / releases](#get-notified-on-new-updates--releases)
+- [Installation and configuration](#installation-and-configuration)
+- [Usage](#usage)
+- [Changelog](#changelog)
+- [Found a bug?](#found-a-bug)
+- [Contribute](#contribute)
+- [Donate](#donate)
+- [License](#license)
+
 #### Binaries repos
 
 * Neard Apache repository : [neard-bin-apache](https://github.com/crazy-max/neard-bin-apache)

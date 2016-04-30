@@ -26,6 +26,7 @@
 * [[Notepad2|toolNotepad2]]
 * [[PHPUnit|toolPHPUnit]]
 * [[SVN|toolSVN]]
+* [[WP-CLI|toolWP-CLI]]
 * [[XDebugClient|toolXDebugClient]]
 
 #### [[Applications]]

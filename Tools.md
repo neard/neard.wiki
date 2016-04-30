@@ -9,6 +9,7 @@
 * [[Notepad2|toolNotepad2]], a fast and light-weight Notepad-like text editor with syntax highlighting.
 * [[PHPUnit|toolPHPUnit]], a programmer-oriented testing framework for PHP. It is an instance of the xUnit architecture for unit testing frameworks.
 * [[SVN|toolSVN]], a software versioning and revision control system.
+* [[WP-CLI|toolWP-CLI]], a command line interface for WordPress.
 * [[XDebugClient|toolXDebugClient]], a simple frontend for XDebug.
 
 ## Typical installation
@@ -17,7 +18,7 @@ To install a new version of a tool you have to :
 
 * Download and install [Neard](https://github.com/crazy-max/neard).
 * If you already have started Neard, stop it.
-* Download a bundle of the tool of your choice (download links in the tool wiki page of your choice like [Composer](https://github.com/crazy-max/neard/wiki/Composer)).
+* Download a bundle of the tool of your choice (download links in the tool wiki page of your choice like [[Composer|toolComposer]]).
 * Use a file archiver that supports [7z format](http://www.7-zip.org/7z.html) like [7zip](http://www.7-zip.org/) and extract the archive in `neard\tools\{name}\` :
 ```
 [-] neard

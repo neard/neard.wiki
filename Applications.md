@@ -12,7 +12,7 @@ To install a new version of an application you have to :
 
 * Download and install [Neard](https://github.com/crazy-max/neard).
 * If you already have started Neard, stop it.
-* Download a bundle of the application of your choice (download links in the application wiki page of your choice like [Adminer](https://github.com/crazy-max/neard/wiki/Adminer)).
+* Download a bundle of the application of your choice (download links in the application wiki page of your choice like [[Adminer|appAdminer]]).
 * Use a file archiver that supports [7z format](http://www.7-zip.org/7z.html) like [7zip](http://www.7-zip.org/) and extract the archive in `neard\apps\{name}\` :
 ```
 [-] neard

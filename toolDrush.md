@@ -17,6 +17,7 @@ Repository : https://github.com/crazy-max/neard-tool-drush
 * http://www.drush.org/
 * https://github.com/drush-ops/drush/
 * https://packagist.org/packages/drush/drush
+* http://gnuwin32.sourceforge.net/
 
 ## Installation
 
@@ -65,7 +66,7 @@ Repository : https://github.com/crazy-max/neard-tool-drush
 
 ### r1
 
-* Date: 2016/04/27
+* Date: 2016/04/30
 * Link: https://github.com/crazy-max/neard-tool-drush/releases/tag/r1
 
 | Version    | Release date | Neard compatibility | Download |

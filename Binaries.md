@@ -13,7 +13,7 @@ To install a new version of a binary you have to :
 
 * Download and install [Neard](https://github.com/crazy-max/neard).
 * If you already have started Neard, stop it.
-* Download a bundle of the binary of your choice (download links in the binary wiki page of your choice like [Apache](https://github.com/crazy-max/neard/wiki/Apache)).
+* Download a bundle of the binary of your choice (download links in the binary wiki page of your choice like [[Apache|binApache]]).
 * Use a file archiver that supports [7z format](http://www.7-zip.org/7z.html) like [7zip](http://www.7-zip.org/) and extract the archive in `neard\bin\{name}\` :
 ```
 [-] neard
