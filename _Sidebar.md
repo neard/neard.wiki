@@ -10,6 +10,7 @@
 
 * [[Apache|binApache]]
 * [[Filezilla|binFilezilla]]
+* [[MailHog|binMailHog]]
 * [[MariaDB|binMariaDB]]
 * [[MySQL|binMySQL]]
 * [[Node.js|binNode.js]]

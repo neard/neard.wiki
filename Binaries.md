@@ -2,6 +2,7 @@
 
 * [[Apache|binApache]], the world's most used web server software.
 * [[Filezilla|binFilezilla]], a FTP server application.
+* [[MailHog|binMailHog]], a Web and API based SMTP testing.
 * [[MariaDB|binMariaDB]], a community-developed fork of the MySQL relational database management system intended to remain free under the GNU GPL.
 * [[MySQL|binMySQL]], an open-source relational database management system.
 * [[Node.js|binNode.js]], an open-source, cross-platform runtime environment for developing server-side web applications.
