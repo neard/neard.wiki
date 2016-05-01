@@ -30,6 +30,10 @@ Neard uses the exe and the ini file to generate the tray menu.
 The error message explains himself why you have a warning icon when you want to switch version.<br />
 Please read [[Apache compatibility table Wiki page|binApache#compatibility-table]].
 
+### What is the default password for root user on MySQL / MariaDB ?
+
+By default, there is no password for root user.
+
 ### How to use MySQL and MariaDB simultaneously with PHP ?
 
 By default MySQL is started on port 3306 and MariaDB on port 3307.<br />

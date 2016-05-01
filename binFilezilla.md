@@ -5,6 +5,7 @@ Repository : https://github.com/crazy-max/neard-bin-filezilla
 
 - [About](#about)
 - [Installation](#installation)
+- [Notes](#notes)
 - [Releases](#releases)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->

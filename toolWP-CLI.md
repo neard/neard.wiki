@@ -27,9 +27,9 @@ Repository : https://github.com/crazy-max/neard-tool-wpcli
 [-] neard
  | [-] tools
  |  | [-] wpcli 
- |  |  | [-] wpcli4.8.24
+ |  |  | [-] wpcli0.12.1
  |  |     | neard.conf
- |  |  | [-] wpcli5.3.2
+ |  |  | [-] wpcli0.23.1
  |  |     | neard.conf
 ```
 

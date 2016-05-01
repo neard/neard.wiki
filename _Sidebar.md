@@ -24,6 +24,7 @@
 * [[HostsEditor|toolHostsEditor]]
 * [[ImageMagick|toolImageMagick]]
 * [[Notepad2|toolNotepad2]]
+* [[PhpMetrics|toolPhpMetrics]]
 * [[PHPUnit|toolPHPUnit]]
 * [[SVN|toolSVN]]
 * [[WP-CLI|toolWP-CLI]]
