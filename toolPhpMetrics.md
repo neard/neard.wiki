@@ -44,11 +44,11 @@ Repository : https://github.com/crazy-max/neard-tool-phpmetrics
 |               | PhpMetrics 1.0.x            | PhpMetrics 1.1.x            | PhpMetrics >= 1.2.x         |
 | ------------- |:---------------------------:|:---------------------------:|:---------------------------:|
 | **PHP 5.2.x** | ![NOK](img/ko-20151214.png) | ![NOK](img/ko-20151214.png) | ![NOK](img/ko-20151214.png) |
-| **PHP 5.3.x** | ![OK](img/ok-20151214.png)  | ![NOK](img/ok-20151214.png) | ![NOK](img/ok-20151214.png) |
+| **PHP 5.3.x** | ![OK](img/ok-20151214.png)  | ![NOK](img/ko-20151214.png) | ![NOK](img/ko-20151214.png) |
 | **PHP 5.4.x** | ![OK](img/ok-20151214.png)  | ![OK](img/ok-20151214.png)  | ![OK](img/ok-20151214.png)  |
-| **PHP 5.5.x** | ![NOK](img/ok-20151214.png) | ![OK](img/ok-20151214.png)  | ![OK](img/ok-20151214.png)  |
-| **PHP 5.6.x** | ![NOK](img/ok-20151214.png) | ![NOK](img/ok-20151214.png) | ![OK](img/ok-20151214.png)  |
-| **PHP 7.0.x** | ![NOK](img/ko-20151214.png) | ![NOK](img/ok-20151214.png) | ![OK](img/ok-20151214.png)  |
+| **PHP 5.5.x** | ![NOK](img/ko-20151214.png) | ![OK](img/ok-20151214.png)  | ![OK](img/ok-20151214.png)  |
+| **PHP 5.6.x** | ![NOK](img/ko-20151214.png) | ![NOK](img/ko-20151214.png) | ![OK](img/ok-20151214.png)  |
+| **PHP 7.0.x** | ![NOK](img/ko-20151214.png) | ![NOK](img/ko-20151214.png) | ![OK](img/ok-20151214.png)  |
 
 ## Releases
 
