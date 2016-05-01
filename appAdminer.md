@@ -45,8 +45,18 @@ Repository : https://github.com/crazy-max/neard-app-adminer
 
 | Version   | Release date | Neard compatibility | Download |
 | --------- |:------------:|:-------------------:|:--------:|
-| **4.1.0** | 2014/04/18 | >= 1.0.13 | [neard-adminer-4.1.0-r1.zip](https://github.com/crazy-max/neard-app-adminer/releases/download/r1/neard-adminer-4.1.0-r1.zip) |
-| **4.2.4** ![*](img/star-20151214.png) | 2016/02/06 | >= 1.0.13 | [neard-adminer-4.2.4-r1.zip](https://github.com/crazy-max/neard-app-adminer/releases/download/r1/neard-adminer-4.2.4-r1.zip) |
+| **4.1.0** | 2014/04/18 | >= 1.0.13 | [neard-adminer-4.1.0-r2.7z](https://github.com/crazy-max/neard-app-adminer/releases/download/r1/neard-adminer-4.1.0-r2.7z) |
+| **4.2.4** ![*](img/star-20151214.png) | 2016/02/06 | >= 1.0.13 | [neard-adminer-4.2.4-r2.7z](https://github.com/crazy-max/neard-app-adminer/releases/download/r1/neard-adminer-4.2.4-r2.7z) |
+
+### r2
+
+* Date: 2016/04/30
+* Link: https://github.com/crazy-max/neard-app-adminer/releases/tag/r2
+
+| Version   | Release date | Neard compatibility | Download |
+| --------- |:------------:|:-------------------:|:--------:|
+| **4.1.0** | 2014/04/18 | >= 1.0.13 | [neard-adminer-4.1.0-r2.7z](https://github.com/crazy-max/neard-app-adminer/releases/download/r1/neard-adminer-4.1.0-r2.7z) |
+| **4.2.4** ![*](img/star-20151214.png) | 2016/02/06 | >= 1.0.13 | [neard-adminer-4.2.4-r2.7z](https://github.com/crazy-max/neard-app-adminer/releases/download/r1/neard-adminer-4.2.4-r2.7z) |
 
 ### r1
 
