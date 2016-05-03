@@ -46,16 +46,34 @@ Directory structure example :
 
 | Version     | Release date | Neard compatibility | Download |
 | ----------- |:------------:|:-------------------:|:--------:|
-| **5.5.34** ![*](img/star-20151214.png) | 2013/11/21 | >= 1.0.13 | [neard-mariadb-5.5.34-r1.zip](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r1/neard-mariadb-5.5.34-r1.zip) |
-| **5.5.43**  | 2015/05/01 | >= 1.0.13 | [neard-mariadb-5.5.43-r1.zip](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r1/neard-mariadb-5.5.43-r1.zip) |
-| **5.5.46**  | 2015/10/12 | >= 1.0.13 | [neard-mariadb-5.5.46-r1.zip](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r1/neard-mariadb-5.5.46-r1.zip) |
+| **5.5.34** ![*](img/star-20151214.png) | 2013/11/21 | >= 1.0.13 | [neard-mariadb-5.5.34-r3.7z](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r3/neard-mariadb-5.5.34-r3.7z) |
+| **5.5.43**  | 2015/05/01 | >= 1.0.13 | [neard-mariadb-5.5.43-r3.7z](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r3/neard-mariadb-5.5.43-r3.7z) |
+| **5.5.46**  | 2015/10/12 | >= 1.0.13 | [neard-mariadb-5.5.46-r3.7z](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r3/neard-mariadb-5.5.46-r3.7z) |
 | **5.5.48**  | 2016/02/11 | >= 1.0.13 | [neard-mariadb-5.5.48-r2.7z](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r2/neard-mariadb-5.5.48-r2.7z) |
-| **10.0.6**  | 2013/11/18 | >= 1.0.13 | [neard-mariadb-10.0.6-r1.zip](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r1/neard-mariadb-10.0.6-r1.zip) |
-| **10.0.19** | 2015/05/09 | >= 1.0.13 | [neard-mariadb-10.0.19-r1.zip](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r1/neard-mariadb-10.0.19-r1.zip) |
-| **10.0.22** | 2015/10/29 | >= 1.0.13 | [neard-mariadb-10.0.22-r1.zip](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r1/neard-mariadb-10.0.22-r1.zip)
-| **10.0.24** | 2016/02/19 | >= 1.0.13 | [neard-mariadb-10.0.24-r2.7z](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r2/neard-mariadb-10.0.24-r2.7z) | |
-| **10.1.9**  | 2015/11/23 | >= 1.0.13 | [neard-mariadb-10.1.9-r1.zip](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r1/neard-mariadb-10.1.9-r1.zip) |
-| **10.1.13** | 2016/03/25 | >= 1.0.13 | [neard-mariadb-10.1.13-r2.7z](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r2/neard-mariadb-10.1.13-r2.7z) |
+| **10.0.6**  | 2013/11/18 | >= 1.0.13 | [neard-mariadb-10.0.6-r3.7z](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r3/neard-mariadb-10.0.6-r3.7z) |
+| **10.0.19** | 2015/05/09 | >= 1.0.13 | [neard-mariadb-10.0.19-r3.7z](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r3/neard-mariadb-10.0.19-r3.7z) |
+| **10.0.22** | 2015/10/29 | >= 1.0.13 | [neard-mariadb-10.0.22-r3.7z](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r3/neard-mariadb-10.0.22-r3.7z)
+| **10.0.24** | 2016/02/19 | >= 1.0.13 | [neard-mariadb-10.0.24-r2.7z](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r2/neard-mariadb-10.0.24-r3.7z) | |
+| **10.1.9**  | 2015/11/23 | >= 1.0.13 | [neard-mariadb-10.1.9-r3.7z](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r3/neard-mariadb-10.1.9-r3.7z) |
+| **10.1.13** | 2016/03/25 | >= 1.0.13 | [neard-mariadb-10.1.13-r3.7z](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r2/neard-mariadb-10.1.13-r3.7z) |
+
+### r3
+
+* Date: 2016/05/03
+* Link: https://github.com/crazy-max/neard-bin-mariadb/releases/tag/r3
+
+| Version     | Release date | Neard compatibility | Download |
+| ----------- |:------------:|:-------------------:|:--------:|
+| **5.5.34** ![*](img/star-20151214.png) | 2013/11/21 | >= 1.0.13 | [neard-mariadb-5.5.34-r3.7z](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r3/neard-mariadb-5.5.34-r3.7z) |
+| **5.5.43**  | 2015/05/01 | >= 1.0.13 | [neard-mariadb-5.5.43-r3.7z](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r3/neard-mariadb-5.5.43-r3.7z) |
+| **5.5.46**  | 2015/10/12 | >= 1.0.13 | [neard-mariadb-5.5.46-r3.7z](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r3/neard-mariadb-5.5.46-r3.7z) |
+| **5.5.48**  | 2016/02/11 | >= 1.0.13 | [neard-mariadb-5.5.48-r2.7z](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r2/neard-mariadb-5.5.48-r2.7z) |
+| **10.0.6**  | 2013/11/18 | >= 1.0.13 | [neard-mariadb-10.0.6-r3.7z](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r3/neard-mariadb-10.0.6-r3.7z) |
+| **10.0.19** | 2015/05/09 | >= 1.0.13 | [neard-mariadb-10.0.19-r3.7z](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r3/neard-mariadb-10.0.19-r3.7z) |
+| **10.0.22** | 2015/10/29 | >= 1.0.13 | [neard-mariadb-10.0.22-r3.7z](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r3/neard-mariadb-10.0.22-r3.7z)
+| **10.0.24** | 2016/02/19 | >= 1.0.13 | [neard-mariadb-10.0.24-r2.7z](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r2/neard-mariadb-10.0.24-r3.7z) | |
+| **10.1.9**  | 2015/11/23 | >= 1.0.13 | [neard-mariadb-10.1.9-r3.7z](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r3/neard-mariadb-10.1.9-r3.7z) |
+| **10.1.13** | 2016/03/25 | >= 1.0.13 | [neard-mariadb-10.1.13-r3.7z](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r2/neard-mariadb-10.1.13-r3.7z) |
 
 ### r2
 
