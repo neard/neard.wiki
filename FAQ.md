@@ -79,6 +79,15 @@ This error occurs because you probably have not installed the latests [Neard Vis
 
 See [http.exe missing MSVCR100.dll](#httpexe-missing-msvcr100dll)
 
+### Apache status 1
+
+![](img/faq/apache-status-1-20160503.png)
+> Apache x.x.x (neardapache) service cannot be installed :<br />
+> \- Cannot start the service : Status 1 (1 : The service is not running)<br />
+
+This problem could appear on Windows XP on the first launch of Neard.<br />
+In this case, you must restart your computer.
+
 ### Unable to load dynamic library php_imagick.dll
 
 ![](img/faq/unable-to-load-php-imagick-20160424.png)
