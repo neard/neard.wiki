@@ -45,7 +45,16 @@ Repository : https://github.com/crazy-max/neard-app-gitlist
 | Version   | Release date | Neard compatibility | Download |
 | --------- |:------------:|:-------------------:|:--------:|
 | **0.4.0** | 2013/06/01 | <= 1.0.17 | [neard-gitlist-0.4.0-r1.zip](https://github.com/crazy-max/neard-app-gitlist/releases/download/r1/neard-gitlist-0.4.0-r1.zip) |
-| **0.5.0** ![*](img/star-20151214.png) | 2014/06/30 | >= 1.0.18 | [neard-gitlist-0.5.0-r2.zip](https://github.com/crazy-max/neard-app-gitlist/releases/download/r2/neard-gitlist-0.5.0-r2.zip) |
+| **0.5.0** ![*](img/star-20151214.png) | 2014/06/30 | >= 1.0.18 | [neard-gitlist-0.5.0-r3.7z](https://github.com/crazy-max/neard-app-gitlist/releases/download/r3/neard-gitlist-0.5.0-r3.7z) |
+
+### r3
+
+* Date: 2016/05/05
+* Link: https://github.com/crazy-max/neard-app-gitlist/releases/tag/r3
+
+| Version   | Release date | Neard compatibility | Download |
+| --------- |:------------:|:-------------------:|:--------:|
+| **0.5.0** ![*](img/star-20151214.png) | 2014/06/30 | >= 1.0.18 | [neard-gitlist-0.5.0-r3.7z](https://github.com/crazy-max/neard-app-gitlist/releases/download/r3/neard-gitlist-0.5.0-r3.7z) |
 
 ### r2
 
@@ -54,7 +63,7 @@ Repository : https://github.com/crazy-max/neard-app-gitlist
 
 | Version   | Release date | Neard compatibility | Download |
 | --------- |:------------:|:-------------------:|:--------:|
-| **0.5.0** ![*](img/star-20151214.png) | 2014/06/30 | >= 1.0.18 | [neard-gitlist-0.5.0-r2.zip](https://github.com/crazy-max/neard-app-gitlist/releases/download/r2/neard-gitlist-0.5.0-r2.zip) |
+| **0.5.0** | 2014/06/30 | >= 1.0.18 | [neard-gitlist-0.5.0-r2.zip](https://github.com/crazy-max/neard-app-gitlist/releases/download/r2/neard-gitlist-0.5.0-r2.zip) |
 
 ### r1
 
