@@ -1,7 +1,7 @@
 **Tools** are useful utilities to make Neard better. Some tools are required like ImageMagick because PHP binaries included Imagick extension.
 
 * [[Composer|toolComposer]], a dependency Manager for PHP.
-* [[Console|toolConsole]], a multi command prompt with TCC/LE including MySQL / MariaDB, Git, SVN, Node.js and many others views.
+* [[Console|toolConsole]], a multi command prompt with TCC/LE and ANSICON including MySQL / MariaDB, Git, SVN, Node.js and many others views.
 * [[Drush|toolDrush]], a command line shell and scripting interface for Drupal.
 * [[Git|toolGit]], a widely used version control system for software development.
 * [[HostsEditor|toolHostsEditor]], a small application for editing windows Hosts file.
