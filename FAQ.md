@@ -29,7 +29,7 @@ Neard uses the exe and the ini file to generate the tray menu.
 ### How to upgrade from a previous release ?
 
 Neard is a portable application and does not provide a setup at this time.<br />
-To upgrade from a previous release, you have to follow the instructions **Upgrade from previous release** in the [CHANGELOG.md](../CHANGELOG.md) file.
+To upgrade from a previous release, you have to follow the instructions **Upgrade from previous release** in the [CHANGELOG.md](../blob/master/CHANGELOG.md) file.
 
 ### Warning icon in Apache / PHP versions menu ?
 
