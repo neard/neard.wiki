@@ -55,8 +55,6 @@ Directory structure example :
 
 ## Releases
 
-Atom feed : https://github.com/crazy-max/neard-bin-mariadb/releases.atom
-
 ![*](img/star-20151214.png) : Default bundle on Neard.
 
 ### Latest

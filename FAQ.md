@@ -3,11 +3,16 @@
 
 
 - [Where is the source code of neard.exe ?](#where-is-the-source-code-of-neardexe-)
+- [How to upgrade from a previous release ?](#how-to-upgrade-from-a-previous-release-)
 - [Warning icon in Apache / PHP versions menu ?](#warning-icon-in-apache--php-versions-menu-)
+- [What is the default password for root user on MySQL / MariaDB ?](#what-is-the-default-password-for-root-user-on-mysql--mariadb-)
 - [How to use MySQL and MariaDB simultaneously with PHP ?](#how-to-use-mysql-and-mariadb-simultaneously-with-php-)
+- [GitList - No repositories](#gitlist---no-repositories)
+- [WebSVN - No repositories](#websvn---no-repositories)
 - [Could not execute menu item (internal error)](#could-not-execute-menu-item-internal-error)
 - [http.exe missing MSVCR100.dll](#httpexe-missing-msvcr100dll)
 - [Apache error 41d](#apache-error-41d)
+- [Apache status 1](#apache-status-1)
 - [Unable to load dynamic library php_imagick.dll](#unable-to-load-dynamic-library-php_imagickdll)
 - [Neard has encountered a problem](#neard-has-encountered-a-problem)
 - [FileZilla Server.exe is not a valid Win32 application](#filezilla-serverexe-is-not-a-valid-win32-application)
@@ -20,6 +25,11 @@
 `neard.exe` is based on [Aestan Tray Menu 1.6.2](http://obroekma.home.xs4all.nl/aetraymenu/).<br />
 You can download the source code here : [aetraymenu_src.zip](http://obroekma.home.xs4all.nl/aetraymenu/aetraymenu_src.zip)<br />
 Neard uses the exe and the ini file to generate the tray menu.
+
+### How to upgrade from a previous release ?
+
+Neard is a portable application and does not provide a setup at this time.<br />
+To upgrade from a previous release, you have to follow the instructions **Upgrade from previous release** in the [CHANGELOG.md](../CHANGELOG.md) file.
 
 ### Warning icon in Apache / PHP versions menu ?
 

@@ -1,4 +1,4 @@
-Repository : https://github.com/crazy-max/neard-app-adminer
+# Adminer [![](img/github-20160508.png)](https://github.com/crazy-max/neard-app-adminer) [![](img/rss-20160508.png)](https://github.com/crazy-max/neard-app-adminer/releases.atom)
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
