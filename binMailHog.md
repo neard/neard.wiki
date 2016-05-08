@@ -1,4 +1,4 @@
-Repository : https://github.com/crazy-max/neard-bin-mailhog
+# MailHog [![](img/github-20160508.png)](https://github.com/crazy-max/neard-bin-mailhog) [![](img/rss-20160508.png)](https://github.com/crazy-max/neard-bin-mailhog/releases.atom)
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->

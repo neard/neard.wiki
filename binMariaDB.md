@@ -1,4 +1,4 @@
-Repository : https://github.com/crazy-max/neard-bin-mariadb
+# MariaDB [![](img/github-20160508.png)](https://github.com/crazy-max/neard-bin-mariadb) [![](img/rss-20160508.png)](https://github.com/crazy-max/neard-bin-mariadb/releases.atom)
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->

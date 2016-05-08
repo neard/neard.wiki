@@ -1,4 +1,4 @@
-Repository : https://github.com/crazy-max/neard-bin-apache
+# Apache [![](img/github-20160508.png)](https://github.com/crazy-max/neard-bin-apache) [![](img/rss-20160508.png)](https://github.com/crazy-max/neard-bin-apache/releases.atom)
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -54,6 +54,8 @@ Directory structure example :
 | **PHP 7.0.x** | ![NOK](img/ko-20151214.png) | ![OK](img/ok-20151214.png)  |
 
 ## Releases
+
+Atom feed : https://github.com/crazy-max/neard-bin-mariadb/releases.atom
 
 ![*](img/star-20151214.png) : Default bundle on Neard.
 
