@@ -1,12 +1,12 @@
 **Binaries** are the main factor of Neard. Some require to be run as a service like Apache and others are used on demand like Node.js.
 
-* [[Apache|binApache]], the world's most used web server software.
-* [[Filezilla|binFilezilla]], a FTP server application.
-* [[MailHog|binMailHog]], a Web and API based SMTP testing.
-* [[MariaDB|binMariaDB]], a community-developed fork of the MySQL relational database management system intended to remain free under the GNU GPL.
-* [[MySQL|binMySQL]], an open-source relational database management system.
-* [[Node.js|binNode.js]], an open-source, cross-platform runtime environment for developing server-side web applications.
-* [[PHP|binPHP]], a server-side scripting language designed for web development including PEAR and extra extensions.
+* [:package:](https://github.com/crazy-max/neard-bin-apache/releases) [![](img/rss-20160508.png)](https://github.com/crazy-max/neard-bin-apache/releases.atom) [[Apache|binApache]], the world's most used web server software.
+* [:package:](https://github.com/crazy-max/neard-bin-filezilla/releases) [![](img/rss-20160508.png)](https://github.com/crazy-max/neard-bin-filezilla/releases.atom) [[Filezilla|binFilezilla]], a FTP server application.
+* [:package:](https://github.com/crazy-max/neard-bin-mailhog/releases) [![](img/rss-20160508.png)](https://github.com/crazy-max/neard-bin-mailhog/releases.atom) [[MailHog|binMailHog]], a Web and API based SMTP testing.
+* [:package:](https://github.com/crazy-max/neard-bin-mariadb/releases) [![](img/rss-20160508.png)](https://github.com/crazy-max/neard-bin-mariadb/releases.atom) [[MariaDB|binMariaDB]], a community-developed fork of the MySQL relational database management system intended to remain free under the GNU GPL.
+* [:package:](https://github.com/crazy-max/neard-bin-mysql/releases) [![](img/rss-20160508.png)](https://github.com/crazy-max/neard-bin-mysql/releases.atom) [[MySQL|binMySQL]], an open-source relational database management system.
+* [:package:](https://github.com/crazy-max/neard-bin-nodejs/releases) [![](img/rss-20160508.png)](https://github.com/crazy-max/neard-bin-nodejs/releases.atom) [[Node.js|binNode.js]], an open-source, cross-platform runtime environment for developing server-side web applications.
+* [:package:](https://github.com/crazy-max/neard-bin-php/releases) [![](img/rss-20160508.png)](https://github.com/crazy-max/neard-bin-php/releases.atom) [[PHP|binPHP]], a server-side scripting language designed for web development including PEAR and extra extensions.
 
 ## Typical installation
 
