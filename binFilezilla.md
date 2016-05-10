@@ -5,7 +5,6 @@
 
 - [About](#about)
 - [Installation](#installation)
-- [Notes](#notes)
 - [Releases](#releases)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -40,13 +39,11 @@ Directory structure example :
 
 ![](img/bins/filezilla/switchVersion-20151214.png)
 
-## Notes
-
-* Filezilla drops Windows XP support since 0.9.43 version.
-
 ## Releases
 
 ![*](img/star-20151214.png) : Default bundle on Neard.
+
+![* Filezilla drops Windows XP support since 0.9.43 version.](http://messages.hellobits.com/warning.svg?message=Filezilla%20drops%20Windows%20XP%20support%20since%200.9.43%20version.)
 
 ### Latest
 
