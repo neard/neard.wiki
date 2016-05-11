@@ -55,6 +55,16 @@ Directory structure example :
 | **0.9.52.1** | 2015/06/01 | >= 1.0.13 | [neard-filezilla-0.9.52.1-r1.zip](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r1/neard-filezilla-0.9.52.1-r1.zip) |
 | **0.9.54**   | 2015/11/30 | >= 1.0.13 | [neard-filezilla-0.9.54-r1.zip](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r1/neard-filezilla-0.9.54-r1.zip) |
 | **0.9.56.1** | 2016/03/16 | >= 1.0.13 | [neard-filezilla-0.9.56.1-r2.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r2/neard-filezilla-0.9.56.1-r2.7z) |
+| **0.9.57**   | 2016/05/03 | >= 1.0.13 | [neard-filezilla-0.9.57-r3.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r3/neard-filezilla-0.9.57-r3.7z) |
+
+### r3
+
+* Date: 2016/05/12
+* Link: https://github.com/crazy-max/neard-bin-filezilla/releases/tag/r3
+
+| Version      | Release date | Neard compatibility | Download |
+| ------------ |:------------:|:-------------------:|:--------:|
+| **0.9.57**   | 2016/05/03 | >= 1.0.13 | [neard-filezilla-0.9.57-r3.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r3/neard-filezilla-0.9.57-r3.7z) |
 
 ### r2
 
