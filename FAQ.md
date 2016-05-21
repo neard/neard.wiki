@@ -7,6 +7,7 @@
 - [Warning icon in Apache / PHP versions menu ?](#warning-icon-in-apache--php-versions-menu-)
 - [What is the default password for root user on MySQL / MariaDB ?](#what-is-the-default-password-for-root-user-on-mysql--mariadb-)
 - [How to use MySQL and MariaDB simultaneously with PHP ?](#how-to-use-mysql-and-mariadb-simultaneously-with-php-)
+- [How to disable some services to launch on startup ?](#how-to-disable-some-services-to-launch-on-startup-)
 - [GitList - No repositories](#gitlist---no-repositories)
 - [WebSVN - No repositories](#websvn---no-repositories)
 - [Could not execute menu item (internal error)](#could-not-execute-menu-item-internal-error)
@@ -57,6 +58,16 @@ $mariadb = new PDO('mysql:host=127.0.0.1;port=3307;dbname=wordpress', 'root', ''
 $mariadbStmt = $mariadb->query("SELECT * FROM wp_comments");
 var_dump($mariadbStmt->fetchAll(PDO::FETCH_ASSOC));
 ```
+
+### How to disable some services to launch on startup ?
+
+There are two ways to disable some services to launch on startup.<br /><br />
+First you can edit the `neard.conf` file and change the value to `0` for keys ending with `LaunchStartup = "1"` below `BINS`.<br />
+Example: `filezillaLaunchStartup = "0"`<br /><br />
+Or you can go to the Neard menu.<br />
+Example: **Neard tray menu > FileZilla > Service > Launch on startup**
+
+![](img/faq/bin-launch-startup-20160521.png)
 
 ### GitList - No repositories
 
