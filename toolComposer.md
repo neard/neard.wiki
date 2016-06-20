@@ -52,7 +52,7 @@
 ### r3
 
 * Date: 2016/06/20
-* Link: https://github.com/crazy-max/neard-tool-composer/releases/tag/r2
+* Link: https://github.com/crazy-max/neard-tool-composer/releases/tag/r3
 
 | Version             | Release date | Neard compatibility | Download |
 | ------------------- |:------------:|:-------------------:|:--------:|
