@@ -47,7 +47,7 @@
 | **1.0-dev-edf14da** | 2015/10/01 | >= 1.0.15 | [neard-composer-1.0-dev-edf14da-r1.7z](https://github.com/crazy-max/neard-tool-composer/releases/download/r1/neard-composer-1.0-dev-edf14da-r1.7z) |
 | **1.0.0** ![*](img/star-20151214.png) | 2016/04/05 | >= 1.0.15 | [neard-composer-1.0.0-r1.7z](https://github.com/crazy-max/neard-tool-composer/releases/download/r1/neard-composer-1.0.0-r1.7z) |
 | **1.1.0**           | 2016/05/10 | >= 1.0.15 | [neard-composer-1.1.0-r2.7z](https://github.com/crazy-max/neard-tool-composer/releases/download/r2/neard-composer-1.1.0-r2.7z) |
-| **1.1.2**           | 2016/06/20 | >= 1.0.15 | [neard-composer-1.1.2-r3.7z](https://github.com/crazy-max/neard-tool-composer/releases/download/r3/neard-composer-1.1.2-r3.7z) |
+| **1.1.2**           | 2016/05/31 | >= 1.0.15 | [neard-composer-1.1.2-r3.7z](https://github.com/crazy-max/neard-tool-composer/releases/download/r3/neard-composer-1.1.2-r3.7z) |
 
 ### r3
 
@@ -56,7 +56,7 @@
 
 | Version             | Release date | Neard compatibility | Download |
 | ------------------- |:------------:|:-------------------:|:--------:|
-| **1.1.2**           | 2016/06/20 | >= 1.0.15 | [neard-composer-1.1.2-r3.7z](https://github.com/crazy-max/neard-tool-composer/releases/download/r3/neard-composer-1.1.2-r3.7z) |
+| **1.1.2**           | 2016/05/31 | >= 1.0.15 | [neard-composer-1.1.2-r3.7z](https://github.com/crazy-max/neard-tool-composer/releases/download/r3/neard-composer-1.1.2-r3.7z) |
 
 ### r2
 
