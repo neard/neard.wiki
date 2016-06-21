@@ -46,6 +46,16 @@
 | **4.0.4** | N/A | 2013/06/17 | <= 1.0.15 | [neard-phpmyadmin-4.0.4-r4.7z](https://github.com/crazy-max/neard-app-phpmyadmin/releases/download/r4/neard-phpmyadmin-4.0.4-r4.7z) |
 | **4p1**   | 4.0.10.12<br />4.4.15.2<br />4.5.3.1 | 2015/12/25<br />2015/12/25<br />2015/12/25 | = 1.0.17 | [neard-phpmyadmin-4p1-r4.7z](https://github.com/crazy-max/neard-app-phpmyadmin/releases/download/r4/neard-phpmyadmin-4p1-r4.7z) |
 | **4p2** ![*](img/star-20151214.png) | 4.0.10.15<br />4.4.15.5<br />4.6.0 | 2016/02/29<br />2016/02/29<br />2016/03/17 | >= 1.0.18 | [neard-phpmyadmin-4p2-r4.7z](https://github.com/crazy-max/neard-app-phpmyadmin/releases/download/r4/neard-phpmyadmin-4p2-r4.7z) |
+| **4p3**   | 4.0.10.15<br />4.4.15.6<br />4.6.2 | 2016/02/29<br />2016/05/25<br />2016/05/25 | = 1.0.17 | [neard-phpmyadmin-4p3-r5.7z](https://github.com/crazy-max/neard-app-phpmyadmin/releases/download/r5/neard-phpmyadmin-4p3-r5.7z) |
+
+### r5
+
+* Date: 2016/06/21
+* Link: https://github.com/crazy-max/neard-app-phpmyadmin/releases/tag/r5
+
+| Version   | Pack releases | Release date | Neard compatibility | Download |
+| --------- |:-------------:|:------------:|:-------------------:|:--------:|
+| **4p3**   | 4.0.10.15<br />4.4.15.6<br />4.6.2 | 2016/02/29<br />2016/05/25<br />2016/05/25 | = 1.0.17 | [neard-phpmyadmin-4p3-r5.7z](https://github.com/crazy-max/neard-app-phpmyadmin/releases/download/r5/neard-phpmyadmin-4p3-r5.7z) |
 
 ### r4
 
@@ -65,7 +75,7 @@
 
 | Version   | Pack releases | Release date | Neard compatibility | Download |
 | --------- |:-------------:|:------------:|:-------------------:|:--------:|
-| **4p2** ![*](img/star-20151214.png) | 4.0.10.15<br />4.4.15.5<br />4.6.0 | 2016/02/29<br />2016/02/29<br />2016/03/17 | >= 1.0.18 | [neard-phpmyadmin-4p2-r3.zip](https://github.com/crazy-max/neard-app-phpmyadmin/releases/download/r3/neard-phpmyadmin-4p2-r3.zip) |
+| **4p2**   | 4.0.10.15<br />4.4.15.5<br />4.6.0 | 2016/02/29<br />2016/02/29<br />2016/03/17 | >= 1.0.18 | [neard-phpmyadmin-4p2-r3.zip](https://github.com/crazy-max/neard-app-phpmyadmin/releases/download/r3/neard-phpmyadmin-4p2-r3.zip) |
 
 ### r2
 
