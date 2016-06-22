@@ -113,7 +113,7 @@ Directory structure example :
 
 | Version    | Release date | Neard compatibility | Download |
 | ---------- |:------------:|:-------------------:|:--------:|
-| **5.5.24** ![*](img/star-20151214.png) | 2012/05/07 | >= 1.0.13 | [neard-mysql-5.5.24-r1.zip](https://github.com/crazy-max/neard-bin-mysql/releases/download/r1/neard-mysql-5.5.24-r1.zip) |
+| **5.5.24** | 2012/05/07 | >= 1.0.13 | [neard-mysql-5.5.24-r1.zip](https://github.com/crazy-max/neard-bin-mysql/releases/download/r1/neard-mysql-5.5.24-r1.zip) |
 | **5.5.44** | 2015/05/29 | >= 1.0.13 |[neard-mysql-5.5.44-r1.zip](https://github.com/crazy-max/neard-bin-mysql/releases/download/r1/neard-mysql-5.5.44-r1.zip) |
 | **5.5.46** | 2015/09/30 | >= 1.0.13 |[neard-mysql-5.5.46-r1.zip](https://github.com/crazy-max/neard-bin-mysql/releases/download/r1/neard-mysql-5.5.46-r1.zip) |
 | **5.6.12** | 2013/06/03 | >= 1.0.13 |[neard-mysql-5.6.12-r1.zip](https://github.com/crazy-max/neard-bin-mysql/releases/download/r1/neard-mysql-5.6.12-r1.zip) |
