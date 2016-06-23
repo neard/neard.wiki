@@ -7,6 +7,8 @@
 - [Warning icon in Apache / PHP versions menu ?](#warning-icon-in-apache--php-versions-menu-)
 - [What is the default password for root user on MySQL / MariaDB ?](#what-is-the-default-password-for-root-user-on-mysql--mariadb-)
 - [How to use MySQL and MariaDB simultaneously with PHP ?](#how-to-use-mysql-and-mariadb-simultaneously-with-php-)
+- [What is the default user / password for FileZilla Server ?](#what-is-the-default-user--password-for-filezilla-server-)
+- [What is the default admin port for FileZilla Server ?](#what-is-the-default-admin-port-for-filezilla-server-)
 - [How to disable some services to launch on startup ?](#how-to-disable-some-services-to-launch-on-startup-)
 - [GitList - No repositories](#gitlist---no-repositories)
 - [WebSVN - No repositories](#websvn---no-repositories)
@@ -58,6 +60,14 @@ $mariadb = new PDO('mysql:host=127.0.0.1;port=3307;dbname=wordpress', 'root', ''
 $mariadbStmt = $mariadb->query("SELECT * FROM wp_comments");
 var_dump($mariadbStmt->fetchAll(PDO::FETCH_ASSOC));
 ```
+
+### What is the default user / password for FileZilla Server ?
+
+The user is **root** and there is no password for this user.
+
+### What is the default admin port for FileZilla Server ?
+
+14147
 
 ### How to disable some services to launch on startup ?
 
