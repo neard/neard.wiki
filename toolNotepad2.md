@@ -1,3 +1,5 @@
+![**Notepad2 is deprecated and has been migrated to [[Notepad2-mod|toolNotepad2-mod]] tool since [Neard 1.0.20](https://github.com/crazy-max/neard/releases/tag/v1.0.20) !**](http://messages.hellobits.com/warning.svg?message=Notepad2%20is%20deprecated%20and%20has%20been%20migrated%20to%20Notepad2-mod%20tool%20since%20Neard%201.0.20%20!)
+
 # Notepad2 [![](img/github-20160508.png)](https://github.com/crazy-max/neard-tool-notepad2) [![](img/rss-20160508.png)](https://github.com/crazy-max/neard-tool-notepad2/releases.atom)
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

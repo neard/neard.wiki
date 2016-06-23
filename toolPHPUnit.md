@@ -55,9 +55,9 @@
 
 | Version    | Release date | Neard compatibility | Download |
 | ---------- |:------------:|:-------------------:|:--------:|
-| **4.8.24** ![*](img/star-20151214.png) | 2016/03/14 | >= 1.0.19 | [neard-phpunit-4.8.24-r1.7z](https://github.com/crazy-max/neard-tool-phpunit/releases/download/r1/neard-phpunit-4.8.24-r1.7z) |
+| **4.8.24** | 2016/03/14 | >= 1.0.19 | [neard-phpunit-4.8.24-r1.7z](https://github.com/crazy-max/neard-tool-phpunit/releases/download/r1/neard-phpunit-4.8.24-r1.7z) |
 | **4.8.25** | 2016/05/10 | >= 1.0.19 | [neard-phpunit-4.8.25-r2.7z](https://github.com/crazy-max/neard-tool-phpunit/releases/download/r2/neard-phpunit-4.8.25-r2.7z) |
-| **4.8.26** | 2016/05/17 | >= 1.0.19 | [neard-phpunit-4.8.26-r3.7z](https://github.com/crazy-max/neard-tool-phpunit/releases/download/r3/neard-phpunit-4.8.26-r3.7z) |
+| **4.8.26** ![*](img/star-20151214.png) | 2016/05/17 | >= 1.0.19 | [neard-phpunit-4.8.26-r3.7z](https://github.com/crazy-max/neard-tool-phpunit/releases/download/r3/neard-phpunit-4.8.26-r3.7z) |
 | **5.3.2**  | 2016/04/12 | >= 1.0.19 | [neard-phpunit-5.3.2-r1.7z](https://github.com/crazy-max/neard-tool-phpunit/releases/download/r1/neard-phpunit-5.3.2-r1.7z) |
 | **5.3.4**  | 2016/05/11 | >= 1.0.19 | [neard-phpunit-5.3.4-r2.7z](https://github.com/crazy-max/neard-tool-phpunit/releases/download/r2/neard-phpunit-5.3.4-r2.7z) |
 | **5.3.5**  | 2016/06/03 | >= 1.0.19 | [neard-phpunit-5.3.5-r3.7z](https://github.com/crazy-max/neard-tool-phpunit/releases/download/r3/neard-phpunit-5.3.5-r3.7z) |
@@ -70,7 +70,7 @@
 
 | Version    | Release date | Neard compatibility | Download |
 | ---------- |:------------:|:-------------------:|:--------:|
-| **4.8.26** | 2016/05/17 | >= 1.0.19 | [neard-phpunit-4.8.26-r3.7z](https://github.com/crazy-max/neard-tool-phpunit/releases/download/r3/neard-phpunit-4.8.26-r3.7z) |
+| **4.8.26** ![*](img/star-20151214.png) | 2016/05/17 | >= 1.0.19 | [neard-phpunit-4.8.26-r3.7z](https://github.com/crazy-max/neard-tool-phpunit/releases/download/r3/neard-phpunit-4.8.26-r3.7z) |
 | **5.3.5**  | 2016/06/03 | >= 1.0.19 | [neard-phpunit-5.3.5-r3.7z](https://github.com/crazy-max/neard-tool-phpunit/releases/download/r3/neard-phpunit-5.3.5-r3.7z) |
 | **5.4.6**  | 2016/06/16 | >= 1.0.19 | [neard-phpunit-5.4.6-r3.7z](https://github.com/crazy-max/neard-tool-phpunit/releases/download/r3/neard-phpunit-5.4.6-r3.7z) |
 
@@ -91,5 +91,5 @@
 
 | Version    | Release date | Neard compatibility | Download |
 | ---------- |:------------:|:-------------------:|:--------:|
-| **4.8.24** ![*](img/star-20151214.png) | 2016/03/14 | >= 1.0.19 | [neard-phpunit-4.8.24-r1.7z](https://github.com/crazy-max/neard-tool-phpunit/releases/download/r1/neard-phpunit-4.8.24-r1.7z) |
+| **4.8.24** | 2016/03/14 | >= 1.0.19 | [neard-phpunit-4.8.24-r1.7z](https://github.com/crazy-max/neard-tool-phpunit/releases/download/r1/neard-phpunit-4.8.24-r1.7z) |
 | **5.3.2**  | 2016/04/12 | >= 1.0.19 | [neard-phpunit-5.3.2-r1.7z](https://github.com/crazy-max/neard-tool-phpunit/releases/download/r1/neard-phpunit-5.3.2-r1.7z) |

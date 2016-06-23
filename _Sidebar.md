@@ -24,7 +24,7 @@
 * [[Git|toolGit]]
 * [[HostsEditor|toolHostsEditor]]
 * [[ImageMagick|toolImageMagick]]
-* [[Notepad2|toolNotepad2]]
+* [[Notepad2-mod|toolNotepad2-mod]]
 * [[PhpMetrics|toolPhpMetrics]]
 * [[PHPUnit|toolPHPUnit]]
 * [[SVN|toolSVN]]
