@@ -56,7 +56,7 @@ Directory structure example :
 | **10.0.22** | 2015/10/29 | >= 1.0.13 | [neard-mariadb-10.0.22-r3.7z](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r3/neard-mariadb-10.0.22-r3.7z)
 | **10.0.24** | 2016/02/19 | >= 1.0.13 | [neard-mariadb-10.0.24-r2.7z](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r2/neard-mariadb-10.0.24-r3.7z) | |
 | **10.0.25** | 2016/04/30 | >= 1.0.13 | [neard-mariadb-10.0.25-r5.7z](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r5/neard-mariadb-10.0.25-r5.7z) |
-| **10.0.26** | 2016/04/30 | >= 1.0.13 | [neard-mariadb-10.0.25-r5.7z](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r5/neard-mariadb-10.0.25-r5.7z) |
+| **10.0.26** | 2016/06/24 | >= 1.0.13 | [neard-mariadb-10.0.26-r5.7z](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r5/neard-mariadb-10.0.26-r5.7z) |
 | **10.1.9**  | 2015/11/23 | >= 1.0.13 | [neard-mariadb-10.1.9-r3.7z](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r3/neard-mariadb-10.1.9-r3.7z) |
 | **10.1.13** | 2016/03/25 | >= 1.0.13 | [neard-mariadb-10.1.13-r3.7z](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r2/neard-mariadb-10.1.13-r3.7z) |
 | **10.1.14** | 2016/05/10 | >= 1.0.13 | [neard-mariadb-10.1.14-r5.7z](https://github.com/crazy-max/neard-bin-mariadb/releases/download/r5/neard-mariadb-10.1.14-r5.7z) |
