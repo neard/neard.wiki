@@ -49,7 +49,7 @@ Directory structure example :
 ### r1
 
 * Date: 2016/05/01
-* Link: https://github.com/crazy-max/neard-bin-mailhog/releases/tag/r2
+* Link: https://github.com/crazy-max/neard-bin-mailhog/releases/tag/r1
 
 | Version    | Release date | Neard compatibility | Download |
 | ---------- |:------------:|:-------------------:|:--------:|
