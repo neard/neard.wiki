@@ -12,6 +12,7 @@
 * [[Filezilla|binFilezilla]]
 * [[MailHog|binMailHog]]
 * [[MariaDB|binMariaDB]]
+* [[Memcached|binMemcached]]
 * [[MySQL|binMySQL]]
 * [[Node.js|binNode.js]]
 * [[PHP|binPHP]]

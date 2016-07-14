@@ -4,6 +4,7 @@
 * [[Filezilla|binFilezilla]], a FTP server application.
 * [[MailHog|binMailHog]], a Web and API based SMTP testing.
 * [[MariaDB|binMariaDB]], a community-developed fork of the MySQL relational database management system intended to remain free under the GNU GPL.
+* [[Memcached|binMemcached]], a distributed memory object caching system.
 * [[MySQL|binMySQL]], an open-source relational database management system.
 * [[Node.js|binNode.js]], an open-source, cross-platform runtime environment for developing server-side web applications.
 * [[PHP|binPHP]], a server-side scripting language designed for web development including PEAR and extra extensions.
