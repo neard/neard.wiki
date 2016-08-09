@@ -2,6 +2,7 @@
 
 * [[Adminer|appAdminer]] (formerly phpMinAdmin) is a full-featured database management tool written in PHP.
 * [[GitList|appGitlist]], an elegant and modern git repository viewer.
+* [[phpMemAdmin|appPhpMemAdmin]], to handle the administration of Memcached over the web.
 * [[phpMyAdmin|appPhpMyAdmin]] to handle the administration of MySQL and MariaDB over the Web.
 * [[Webgrind|appWebgrind]], the Xdebug Profiling Web Frontend in PHP.
 * [[WebSVN|appWebSVN]], an online subversion repository browser.

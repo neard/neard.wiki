@@ -36,6 +36,7 @@
 
 * [[Adminer|appAdminer]]
 * [[Gitlist|appGitlist]]
+* [[phpMemAdmin|appPhpMemAdmin]]
 * [[phpMyAdmin|appPhpMyAdmin]]
 * [[Webgrind|appWebgrind]]
 * [[WebSVN|appWebSVN]]
