@@ -3,6 +3,7 @@ Welcome to the Wiki!
 ### [[Home]]
 
 * [[FAQ]]
+* [[Contribute]]
 * [[Reporting an issue|Reporting-an-issue]]
 * [[Requirements]]
 * [[Screenshots]]
@@ -18,6 +19,7 @@ Welcome to the Wiki!
 * [[MySQL|binMySQL]]
 * [[Node.js|binNode.js]]
 * [[PHP|binPHP]]
+* [[PostgreSQL|binPostgreSQL]]
 
 ### [[Tools]]
 

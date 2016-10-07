@@ -7,6 +7,8 @@
 - [Warning icon in Apache / PHP versions menu ?](#warning-icon-in-apache--php-versions-menu-)
 - [What is the default password for root user on MySQL / MariaDB ?](#what-is-the-default-password-for-root-user-on-mysql--mariadb-)
 - [How to use MySQL and MariaDB simultaneously with PHP ?](#how-to-use-mysql-and-mariadb-simultaneously-with-php-)
+- [What is the default user / password on PostgreSQL ?](#what-is-the-default-user--password-on-postgresql-)
+- [PostgreSQL start gives FATAL: role does not exist](#postgresql-start-gives-fatal-role-does-not-exist)
 - [What is the default user / password for FileZilla Server ?](#what-is-the-default-user--password-for-filezilla-server-)
 - [What is the default admin port for FileZilla Server ?](#what-is-the-default-admin-port-for-filezilla-server-)
 - [How to disable some services to launch on startup ?](#how-to-disable-some-services-to-launch-on-startup-)
@@ -60,6 +62,26 @@ $mariadb = new PDO('mysql:host=127.0.0.1;port=3307;dbname=wordpress', 'root', ''
 $mariadbStmt = $mariadb->query("SELECT * FROM wp_comments");
 var_dump($mariadbStmt->fetchAll(PDO::FETCH_ASSOC));
 ```
+
+### What is the default user / password on PostgreSQL ?
+
+The user is **postgres** and there is no password for this user.
+
+### PostgreSQL start gives FATAL: role does not exist
+
+When PostgreSQL is started as a service, you can have this error :
+
+```
+LOG:  database system was shut down at 2013-06-13 00:54:33 UTC
+LOG:  autovacuum launcher started
+LOG:  database system is ready to accept connections
+FATAL:  role "John" does not exist
+ done
+server started
+```
+
+This happens when you run pg_ctl start with the -w (wait) option like Neard, because it will try a test connection with a user that does not exist (in your case).<br />
+But that's not really a problem (except for the confusing error message), because that proves that the server is up.
 
 ### What is the default user / password for FileZilla Server ?
 

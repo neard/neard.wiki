@@ -8,6 +8,7 @@
 * [[MySQL|binMySQL]], an open-source relational database management system.
 * [[Node.js|binNode.js]], an open-source, cross-platform runtime environment for developing server-side web applications.
 * [[PHP|binPHP]], a server-side scripting language designed for web development including PEAR and extra extensions.
+* [[PostgreSQL|binPostgreSQL]], an object-relational database management system (ORDBMS) with an emphasis on extensibility and standards-compliance.
 
 ## Typical installation
 
@@ -29,22 +30,3 @@ To install a new version of a binary you have to :
 
 * Start Neard.
 * Switch your binary to the downloaded version (Left click > {name} > Versions)
-
-## Contribute
-
-If you want to contribute to a binary bundle and create new bundles, you have to download [neard-dev](https://github.com/crazy-max/neard-dev) in the parent folder of the bundle.
-
-```
-[-] neard-dev
- | [-] build
- |  |  | build-commons.xml 
-[-] neard-bin-{name}
- |  | build.xml
-```
-
-To create a new bundle :
-* Do not forget to increment the `build.release` in the `build.properties` file.
-* If you want you can change the `build.path` (default `C:\neard-build`).
-* Open a command prompt in your bundle folder and call the Ant target `release` : `ant release`.
-* Upload your release on a file hosting system like [Sendspace](https://www.sendspace.com/).
-* Create an [issue on Neard repository](https://github.com/crazy-max/neard/issues) to integrate your release.

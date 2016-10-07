@@ -1,6 +1,7 @@
 #### [[Home]]
 
 * [[FAQ]]
+* [[Contribute]]
 * [[Reporting an issue|Reporting-an-issue]]
 * [[Requirements]]
 * [[Screenshots]]
@@ -16,6 +17,7 @@
 * [[MySQL|binMySQL]]
 * [[Node.js|binNode.js]]
 * [[PHP|binPHP]]
+* [[PostgreSQL|binPostgreSQL]]
 
 #### [[Tools]]
 
