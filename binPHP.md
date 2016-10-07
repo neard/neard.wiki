@@ -92,6 +92,7 @@ Directory structure example :
 | **5.5.35** | 2016/04/28 | >= 1.0.16 | [neard-php-5.5.35-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.5.35-r9.7z) |
 | **5.5.36** | 2016/05/25 | >= 1.0.16 | [neard-php-5.5.36-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.5.36-r9.7z) |
 | **5.5.37** | 2016/06/23 | >= 1.0.16 | [neard-php-5.5.37-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.5.37-r9.7z) |
+| **5.5.38** | 2016/07/20 | >= 1.0.16 | [neard-php-5.5.38-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.5.38-r9.7z) |
 | **5.6.0**  | 2014/08/28 | >= 1.0.16 | [neard-php-5.6.0-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.6.0-r9.7z) |
 | **5.6.8**  | 2015/04/16 | >= 1.0.16 | [neard-php-5.6.8-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.6.8-r9.7z) |
 | **5.6.14** | 2015/10/01 | >= 1.0.16 | [neard-php-5.6.14-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.6.14-r9.7z) |
@@ -102,6 +103,7 @@ Directory structure example :
 | **5.6.21** | 2016/04/28 | >= 1.0.16 | [neard-php-5.6.21-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.6.21-r9.7z) |
 | **5.6.22** | 2016/05/26 | >= 1.0.16 | [neard-php-5.6.22-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.6.22-r9.7z) |
 | **5.6.23** | 2016/06/22 | >= 1.0.16 | [neard-php-5.6.23-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.6.23-r9.7z) |
+| **5.6.26** | 2016/09/16 | >= 1.0.16 | [neard-php-5.6.26-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.6.26-r9.7z) |
 | **7.0.0**  | 2015/12/03 | >= 1.0.16 | [neard-php-7.0.0-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-7.0.0-r9.7z) |
 | **7.0.2**  | 2016/01/06 | >= 1.0.16 | [neard-php-7.0.2-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-7.0.2-r9.7z) |
 | **7.0.3**  | 2016/02/04 | >= 1.0.16 | [neard-php-7.0.3-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-7.0.3-r9.7z) |
@@ -109,10 +111,11 @@ Directory structure example :
 | **7.0.6**  | 2016/04/29 | >= 1.0.16 | [neard-php-7.0.6-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-7.0.6-r9.7z) |
 | **7.0.7**  | 2016/05/25 | >= 1.0.16 | [neard-php-7.0.7-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-7.0.7-r9.7z) |
 | **7.0.8**  | 2016/06/22 | >= 1.0.16 | [neard-php-7.0.8-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-7.0.8-r9.7z) |
+| **7.0.11** | 2016/09/14 | >= 1.0.16 | [neard-php-7.0.11-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-7.0.11-r9.7z) |
 
 ### r9
 
-* Date: 2016/07/14
+* Date: 2016/10/06
 * Link: https://github.com/crazy-max/neard-bin-php/releases/tag/r9
 
 | Version    | Release date | Neard compatibility | Download |
@@ -138,6 +141,7 @@ Directory structure example :
 | **5.5.35** | 2016/04/28 | >= 1.0.16 | [neard-php-5.5.35-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.5.35-r9.7z) |
 | **5.5.36** | 2016/05/25 | >= 1.0.16 | [neard-php-5.5.36-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.5.36-r9.7z) |
 | **5.5.37** | 2016/06/23 | >= 1.0.16 | [neard-php-5.5.37-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.5.37-r9.7z) |
+| **5.5.38** | 2016/07/20 | >= 1.0.16 | [neard-php-5.5.38-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.5.38-r9.7z) |
 | **5.6.0**  | 2014/08/28 | >= 1.0.16 | [neard-php-5.6.0-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.6.0-r9.7z) |
 | **5.6.8**  | 2015/04/16 | >= 1.0.16 | [neard-php-5.6.8-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.6.8-r9.7z) |
 | **5.6.14** | 2015/10/01 | >= 1.0.16 | [neard-php-5.6.14-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.6.14-r9.7z) |
@@ -148,6 +152,7 @@ Directory structure example :
 | **5.6.21** | 2016/04/28 | >= 1.0.16 | [neard-php-5.6.21-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.6.21-r9.7z) |
 | **5.6.22** | 2016/05/26 | >= 1.0.16 | [neard-php-5.6.22-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.6.22-r9.7z) |
 | **5.6.23** | 2016/06/22 | >= 1.0.16 | [neard-php-5.6.23-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.6.23-r9.7z) |
+| **5.6.26** | 2016/09/16 | >= 1.0.16 | [neard-php-5.6.26-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.6.26-r9.7z) |
 | **7.0.0**  | 2015/12/03 | >= 1.0.16 | [neard-php-7.0.0-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-7.0.0-r9.7z) |
 | **7.0.2**  | 2016/01/06 | >= 1.0.16 | [neard-php-7.0.2-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-7.0.2-r9.7z) |
 | **7.0.3**  | 2016/02/04 | >= 1.0.16 | [neard-php-7.0.3-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-7.0.3-r9.7z) |
@@ -155,6 +160,7 @@ Directory structure example :
 | **7.0.6**  | 2016/04/29 | >= 1.0.16 | [neard-php-7.0.6-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-7.0.6-r9.7z) |
 | **7.0.7**  | 2016/05/25 | >= 1.0.16 | [neard-php-7.0.7-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-7.0.7-r9.7z) |
 | **7.0.8**  | 2016/06/22 | >= 1.0.16 | [neard-php-7.0.8-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-7.0.8-r9.7z) |
+| **7.0.11** | 2016/09/14 | >= 1.0.16 | [neard-php-7.0.11-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-7.0.11-r9.7z) |
 
 ### r8
 
