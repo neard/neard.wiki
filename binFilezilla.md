@@ -56,6 +56,16 @@ Directory structure example :
 | **0.9.54**   | 2015/11/30 | >= 1.0.20 | [neard-filezilla-0.9.54-r4.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r4/neard-filezilla-0.9.54-r4.7z) |
 | **0.9.56.1** | 2016/03/16 | >= 1.0.20 | [neard-filezilla-0.9.56.1-r4.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r4/neard-filezilla-0.9.56.1-r4.7z) |
 | **0.9.57**   | 2016/05/03 | >= 1.0.20 | [neard-filezilla-0.9.57-r4.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r4/neard-filezilla-0.9.57-r4.7z) |
+| **0.9.59**   | 2016/09/22 | >= 1.0.20 | [neard-filezilla-0.9.59-r5.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r5/neard-filezilla-0.9.59-r5.7z) |
+
+### r5
+
+* Date: 2016/10/09
+* Link: https://github.com/crazy-max/neard-bin-filezilla/releases/tag/r5
+
+| Version      | Release date | Neard compatibility | Download |
+| ------------ |:------------:|:-------------------:|:--------:|
+| **0.9.59**   | 2016/09/22 | >= 1.0.20 | [neard-filezilla-0.9.59-r5.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r5/neard-filezilla-0.9.59-r5.7z) |
 
 ### r4
 
