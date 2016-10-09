@@ -45,6 +45,16 @@ Directory structure example :
 | Version    | Release date | Neard compatibility | Download |
 | ---------- |:------------:|:-------------------:|:--------:|
 | **0.2.0** ![*](img/star-20151214.png) | 2016/03/20 | >= 1.0.19 | [neard-mailhog-0.2.0-r1.7z](https://github.com/crazy-max/neard-bin-mailhog/releases/download/r1/neard-mailhog-0.2.0-r1.7z) |
+| **0.2.1**  | 2016/09/04 | >= 1.0.19 | [neard-mailhog-0.2.1-r2.7z](https://github.com/crazy-max/neard-bin-mailhog/releases/download/r2/neard-mailhog-0.2.1-r2.7z) |
+
+### r2
+
+* Date: 2016/10/09
+* Link: https://github.com/crazy-max/neard-bin-mailhog/releases/tag/r2
+
+| Version    | Release date | Neard compatibility | Download |
+| ---------- |:------------:|:-------------------:|:--------:|
+| **0.2.1**  | 2016/09/04 | >= 1.0.19 | [neard-mailhog-0.2.1-r2.7z](https://github.com/crazy-max/neard-bin-mailhog/releases/download/r2/neard-mailhog-0.2.1-r2.7z) |
 
 ### r1
 
