@@ -62,8 +62,20 @@
 | **5.9.0**  | 2013/04/17 | >= 1.0.19 | [neard-drush-5.9.0-r1.7z](https://github.com/crazy-max/neard-tool-drush/releases/download/r1/neard-drush-5.9.0-r1.7z) |
 | **6.7.0**  | 2015/12/02 | >= 1.0.19 | [neard-drush-6.7.0-r1.7z](https://github.com/crazy-max/neard-tool-drush/releases/download/r1/neard-drush-6.7.0-r1.7z) |
 | **7.3.0** ![*](img/star-20151214.png) | 2016/04/24 | >= 1.0.19 | [neard-drush-7.3.0-r1.7z](https://github.com/crazy-max/neard-tool-drush/releases/download/r1/neard-drush-7.3.0-r1.7z) |
+| **7.4.0**  | 2016/09/22 | >= 1.0.19 | [neard-drush-7.4.0-r3.7z](https://github.com/crazy-max/neard-tool-drush/releases/download/r3/neard-drush-7.4.0-r3.7z) |
 | **8.1.0**  | 2016/04/24 | >= 1.0.19 | [neard-drush-8.1.0-r1.7z](https://github.com/crazy-max/neard-tool-drush/releases/download/r1/neard-drush-8.1.0-r1.7z) |
 | **8.1.2**  | 2016/05/05 | >= 1.0.19 | [neard-drush-8.1.2-r2.7z](https://github.com/crazy-max/neard-tool-drush/releases/download/r2/neard-drush-8.1.2-r2.7z) |
+| **8.1.5**  | 2016/09/25 | >= 1.0.19 | [neard-drush-8.1.5-r3.7z](https://github.com/crazy-max/neard-tool-drush/releases/download/r3/neard-drush-8.1.5-r3.7z) |
+
+### r3
+
+* Date: 2016/10/11
+* Link: https://github.com/crazy-max/neard-tool-drush/releases/tag/r3
+
+| Version    | Release date | Neard compatibility | Download |
+| ---------- |:------------:|:-------------------:|:--------:|
+| **7.4.0**  | 2016/09/22 | >= 1.0.19 | [neard-drush-7.4.0-r3.7z](https://github.com/crazy-max/neard-tool-drush/releases/download/r3/neard-drush-7.4.0-r3.7z) |
+| **8.1.5**  | 2016/09/25 | >= 1.0.19 | [neard-drush-8.1.5-r3.7z](https://github.com/crazy-max/neard-tool-drush/releases/download/r3/neard-drush-8.1.5-r3.7z) |
 
 ### r2
 
