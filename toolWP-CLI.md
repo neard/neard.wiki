@@ -72,6 +72,16 @@
 | **0.21.1** | 2015/11/23 | >= 1.0.19 | [neard-wpcli-0.21.1-r1.7z](https://github.com/crazy-max/neard-tool-wpcli/releases/download/r1/neard-wpcli-0.21.1-r1.7z) |
 | **0.22.0** | 2016/01/07 | >= 1.0.19 | [neard-wpcli-0.22.0-r1.7z](https://github.com/crazy-max/neard-tool-wpcli/releases/download/r1/neard-wpcli-0.22.0-r1.7z) |
 | **0.23.1** | 2016/04/29 | >= 1.0.19 | [neard-wpcli-0.23.1-r1.7z](https://github.com/crazy-max/neard-tool-wpcli/releases/download/r1/neard-wpcli-0.23.1-r1.7z) |
+| **0.24.1** | 2016/08/09 | >= 1.0.19 | [neard-wpcli-0.24.1-r2.7z](https://github.com/crazy-max/neard-tool-wpcli/releases/download/r2/neard-wpcli-0.24.1-r2.7z) |
+
+### r2
+
+* Date: 2016/10/11
+* Link: https://github.com/crazy-max/neard-tool-wpcli/releases/tag/r2
+
+| Version    | Release date | Neard compatibility | Download |
+| ---------- |:------------:|:-------------------:|:--------:|
+| **0.24.1** | 2016/08/09 | >= 1.0.19 | [neard-wpcli-0.24.1-r2.7z](https://github.com/crazy-max/neard-tool-wpcli/releases/download/r2/neard-wpcli-0.24.1-r2.7z) |
 
 ### r1
 
