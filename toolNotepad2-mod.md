@@ -46,6 +46,16 @@ Directory structure example :
 | -------------- |:------------:|:-------------------:|:--------:|
 | **4.2.25.972** | 2016/03/28 | >= 1.0.20 | [neard-notepad2mod-4.2.25.972-r2.7z](https://github.com/crazy-max/neard-tool-notepad2mod/releases/download/r2/neard-notepad2mod-4.2.25.972-r2.7z) |
 | **4.2.25.980** ![*](img/star-20151214.png) | 2016/06/04 | >= 1.0.20 | [neard-notepad2mod-4.2.25.980-r2.7z](https://github.com/crazy-max/neard-tool-notepad2mod/releases/download/r2/neard-notepad2mod-4.2.25.980-r2.7z) |
+| **4.2.25.985** | 2016/09/05 | >= 1.0.20 | [neard-notepad2mod-4.2.25.985-r3.7z](https://github.com/crazy-max/neard-tool-notepad2mod/releases/download/r3/neard-notepad2mod-4.2.25.985-r3.7z) |
+
+### r2
+
+* Date: 2016/10/11
+* Link: https://github.com/crazy-max/neard-tool-notepad2mod/releases/tag/r3
+
+| Version        | Release date | Neard compatibility | Download |
+| -------------- |:------------:|:-------------------:|:--------:|
+| **4.2.25.985** | 2016/09/05 | >= 1.0.20 | [neard-notepad2mod-4.2.25.985-r3.7z](https://github.com/crazy-max/neard-tool-notepad2mod/releases/download/r3/neard-notepad2mod-4.2.25.985-r3.7z) |
 
 ### r2
 
