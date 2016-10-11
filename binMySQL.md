@@ -51,13 +51,27 @@ Directory structure example :
 | **5.5.46** | 2015/09/30 | >= 1.0.13 |[neard-mysql-5.5.46-r4.7z](https://github.com/crazy-max/neard-bin-mysql/releases/download/r4/neard-mysql-5.5.46-r4.7z) |
 | **5.5.49** | 2016/04/11 | >= 1.0.13 |[neard-mysql-5.5.49-r4.7z](https://github.com/crazy-max/neard-bin-mysql/releases/download/r4/neard-mysql-5.5.49-r4.7z) |
 | **5.5.50** | 2016/06/02 | >= 1.0.13 |[neard-mysql-5.5.50-r6.7z](https://github.com/crazy-max/neard-bin-mysql/releases/download/r6/neard-mysql-5.5.50-r6.7z) |
+| **5.5.52** | 2016/09/06 | >= 1.0.13 |[neard-mysql-5.5.52-r7.7z](https://github.com/crazy-max/neard-bin-mysql/releases/download/r7/neard-mysql-5.5.52-r7.7z) |
 | **5.6.12** | 2013/06/03 | >= 1.0.13 |[neard-mysql-5.6.12-r4.7z](https://github.com/crazy-max/neard-bin-mysql/releases/download/r4/neard-mysql-5.6.12-r4.7z) |
 | **5.6.25** | 2015/05/29 | >= 1.0.13 |[neard-mysql-5.6.25-r4.7z](https://github.com/crazy-max/neard-bin-mysql/releases/download/r4/neard-mysql-5.6.25-r4.7z) |
 | **5.6.27** | 2015/09/30 | >= 1.0.13 |[neard-mysql-5.6.27-r4.7z](https://github.com/crazy-max/neard-bin-mysql/releases/download/r4/neard-mysql-5.6.27-r4.7z) |
 | **5.6.30** | 2016/04/11 | >= 1.0.13 |[neard-mysql-5.6.30-r4.7z](https://github.com/crazy-max/neard-bin-mysql/releases/download/r4/neard-mysql-5.6.30-r4.7z) |
 | **5.6.31** | 2016/06/02 | >= 1.0.13 |[neard-mysql-5.6.31-r6.7z](https://github.com/crazy-max/neard-bin-mysql/releases/download/r6/neard-mysql-5.6.31-r6.7z) |
+| **5.6.33** | 2016/09/06 | >= 1.0.13 |[neard-mysql-5.6.33-r7.7z](https://github.com/crazy-max/neard-bin-mysql/releases/download/r7/neard-mysql-5.6.33-r7.7z) |
 | **5.7.12** | 2016/04/11 | >= 1.0.18 |[neard-mysql-5.7.12-r4.7z](https://github.com/crazy-max/neard-bin-mysql/releases/download/r3/neard-mysql-5.7.12-r4.7z) |
 | **5.7.13** | 2016/06/02 | >= 1.0.18 |[neard-mysql-5.7.13-r6.7z](https://github.com/crazy-max/neard-bin-mysql/releases/download/r6/neard-mysql-5.7.13-r6.7z) |
+| **5.7.15** | 2016/09/06 | >= 1.0.18 |[neard-mysql-5.7.15-r7.7z](https://github.com/crazy-max/neard-bin-mysql/releases/download/r7/neard-mysql-5.7.15-r7.7z) |
+
+### r7
+
+* Date: 2016/10/11
+* Link: https://github.com/crazy-max/neard-bin-mysql/releases/tag/r7
+
+| Version    | Release date | Neard compatibility | Download |
+| ---------- |:------------:|:-------------------:|:--------:|
+| **5.5.52** | 2016/09/06 | >= 1.0.13 |[neard-mysql-5.5.52-r7.7z](https://github.com/crazy-max/neard-bin-mysql/releases/download/r7/neard-mysql-5.5.52-r7.7z) |
+| **5.6.33** | 2016/09/06 | >= 1.0.13 |[neard-mysql-5.6.33-r7.7z](https://github.com/crazy-max/neard-bin-mysql/releases/download/r7/neard-mysql-5.6.33-r7.7z) |
+| **5.7.15** | 2016/09/06 | >= 1.0.18 |[neard-mysql-5.7.15-r7.7z](https://github.com/crazy-max/neard-bin-mysql/releases/download/r7/neard-mysql-5.7.15-r7.7z) |
 
 ### r6
 
