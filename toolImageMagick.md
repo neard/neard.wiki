@@ -49,8 +49,20 @@ Directory structure example :
 | **6.9.3-10** ![*](img/star-20151214.png) | 2016/05/03 | >= 1.0.19 | [neard-imagemagick-6.9.3-10-r4.7z](https://github.com/crazy-max/neard-tool-imagemagick/releases/download/r4/neard-imagemagick-6.9.3-10-r4.7z) |
 | **6.9.4-0**  | 2016/05/05 | >= 1.0.19 | [neard-imagemagick-6.9.4-0-r4.7z](https://github.com/crazy-max/neard-tool-imagemagick/releases/download/r4/neard-imagemagick-6.9.4-0-r4.7z) |
 | **6.9.4-9**  | 2016/06/12 | >= 1.0.19 | [neard-imagemagick-6.9.4-9-r5.7z](https://github.com/crazy-max/neard-tool-imagemagick/releases/download/r5/neard-imagemagick-6.9.4-9-r5.7z) |
+| **6.9.6-1**  | 2016/10/08 | >= 1.0.19 | [neard-imagemagick-6.9.6-1-r6.7z](https://github.com/crazy-max/neard-tool-imagemagick/releases/download/r6/neard-imagemagick-6.9.6-1-r6.7z) |
 | **7.0.1-2**  | 2016/05/06 | >= 1.0.19 | [neard-imagemagick-7.0.1-2-r4.7z](https://github.com/crazy-max/neard-tool-imagemagick/releases/download/r4/neard-imagemagick-7.0.1-2-r4.7z) |
 | **7.0.2-0**  | 2016/06/12 | >= 1.0.19 | [neard-imagemagick-7.0.2-0-r5.7z](https://github.com/crazy-max/neard-tool-imagemagick/releases/download/r5/neard-imagemagick-7.0.2-0-r5.7z) |
+| **7.0.3-3**  | 2016/10/08 | >= 1.0.19 | [neard-imagemagick-7.0.3-3-r6.7z](https://github.com/crazy-max/neard-tool-imagemagick/releases/download/r6/neard-imagemagick-7.0.3-3-r6.7z) |
+
+### r6
+
+* Date: 2016/10/11
+* Link: https://github.com/crazy-max/neard-tool-imagemagick/releases/tag/r6
+
+| Version      | Release date | Neard compatibility | Download |
+| ------------ |:------------:|:-------------------:|:--------:|
+| **6.9.6-1**  | 2016/10/08 | >= 1.0.19 | [neard-imagemagick-6.9.6-1-r6.7z](https://github.com/crazy-max/neard-tool-imagemagick/releases/download/r6/neard-imagemagick-6.9.6-1-r6.7z) |
+| **7.0.3-3**  | 2016/10/08 | >= 1.0.19 | [neard-imagemagick-7.0.3-3-r6.7z](https://github.com/crazy-max/neard-tool-imagemagick/releases/download/r6/neard-imagemagick-7.0.3-3-r6.7z) |
 
 ### r5
 
