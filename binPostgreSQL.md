@@ -46,11 +46,11 @@ Directory structure example :
 
 | Version    | Release date | Neard compatibility | Download |
 | ---------- |:------------:|:-------------------:|:--------:|
-| **9.1.22** | 2015/05/12 | >= 1.0.21 |[neard-postgresql-9.1.22-r1.7z](https://github.com/crazy-max/neard-bin-postgresql/releases/download/r1/neard-postgresql-9.1.22-r1.7z) |
-| **9.2.17** | 2015/05/12 | >= 1.0.21 |[neard-postgresql-9.2.17-r1.7z](https://github.com/crazy-max/neard-bin-postgresql/releases/download/r1/neard-postgresql-9.2.17-r1.7z) |
-| **9.3.13** | 2013/05/12 | >= 1.0.21 |[neard-postgresql-9.3.13-r1.7z](https://github.com/crazy-max/neard-bin-postgresql/releases/download/r1/neard-postgresql-9.3.13-r1.7z) |
-| **9.4.8** ![*](img/star-20151214.png) | 2015/05/12 | >= 1.0.21 |[neard-postgresql-9.4.8-r1.7z](https://github.com/crazy-max/neard-bin-postgresql/releases/download/r1/neard-postgresql-9.4.8-r1.7z) |
-| **9.5.3**  | 2015/05/12 | >= 1.0.21 |[neard-postgresql-9.5.3-r1.7z](https://github.com/crazy-max/neard-bin-postgresql/releases/download/r1/neard-postgresql-9.5.3-r1.7z) |
+| **9.1.22** | 2016/05/12 | >= 1.0.21 |[neard-postgresql-9.1.22-r1.7z](https://github.com/crazy-max/neard-bin-postgresql/releases/download/r1/neard-postgresql-9.1.22-r1.7z) |
+| **9.2.17** | 2016/05/12 | >= 1.0.21 |[neard-postgresql-9.2.17-r1.7z](https://github.com/crazy-max/neard-bin-postgresql/releases/download/r1/neard-postgresql-9.2.17-r1.7z) |
+| **9.3.13** | 2016/05/12 | >= 1.0.21 |[neard-postgresql-9.3.13-r1.7z](https://github.com/crazy-max/neard-bin-postgresql/releases/download/r1/neard-postgresql-9.3.13-r1.7z) |
+| **9.4.8** ![*](img/star-20151214.png) | 2016/05/12 | >= 1.0.21 |[neard-postgresql-9.4.8-r1.7z](https://github.com/crazy-max/neard-bin-postgresql/releases/download/r1/neard-postgresql-9.4.8-r1.7z) |
+| **9.5.3**  | 2016/05/12 | >= 1.0.21 |[neard-postgresql-9.5.3-r1.7z](https://github.com/crazy-max/neard-bin-postgresql/releases/download/r1/neard-postgresql-9.5.3-r1.7z) |
 | **9.6.0**  | 2016/09/29 | >= 1.0.21 |[neard-postgresql-9.6.0-r1.7z](https://github.com/crazy-max/neard-bin-postgresql/releases/download/r1/neard-postgresql-9.6.0-r1.7z) |
 
 ### r1
@@ -60,9 +60,9 @@ Directory structure example :
 
 | Version    | Release date | Neard compatibility | Download |
 | ---------- |:------------:|:-------------------:|:--------:|
-| **9.1.22** | 2015/05/12 | >= 1.0.21 |[neard-postgresql-9.1.22-r1.7z](https://github.com/crazy-max/neard-bin-postgresql/releases/download/r1/neard-postgresql-9.1.22-r1.7z) |
-| **9.2.17** | 2015/05/12 | >= 1.0.21 |[neard-postgresql-9.2.17-r1.7z](https://github.com/crazy-max/neard-bin-postgresql/releases/download/r1/neard-postgresql-9.2.17-r1.7z) |
-| **9.3.13** | 2013/05/12 | >= 1.0.21 |[neard-postgresql-9.3.13-r1.7z](https://github.com/crazy-max/neard-bin-postgresql/releases/download/r1/neard-postgresql-9.3.13-r1.7z) |
-| **9.4.8** ![*](img/star-20151214.png) | 2015/05/12 | >= 1.0.21 |[neard-postgresql-9.4.8-r1.7z](https://github.com/crazy-max/neard-bin-postgresql/releases/download/r1/neard-postgresql-9.4.8-r1.7z) |
-| **9.5.3**  | 2015/05/12 | >= 1.0.21 |[neard-postgresql-9.5.3-r1.7z](https://github.com/crazy-max/neard-bin-postgresql/releases/download/r1/neard-postgresql-9.5.3-r1.7z) |
+| **9.1.22** | 2016/05/12 | >= 1.0.21 |[neard-postgresql-9.1.22-r1.7z](https://github.com/crazy-max/neard-bin-postgresql/releases/download/r1/neard-postgresql-9.1.22-r1.7z) |
+| **9.2.17** | 2016/05/12 | >= 1.0.21 |[neard-postgresql-9.2.17-r1.7z](https://github.com/crazy-max/neard-bin-postgresql/releases/download/r1/neard-postgresql-9.2.17-r1.7z) |
+| **9.3.13** | 2016/05/12 | >= 1.0.21 |[neard-postgresql-9.3.13-r1.7z](https://github.com/crazy-max/neard-bin-postgresql/releases/download/r1/neard-postgresql-9.3.13-r1.7z) |
+| **9.4.8** ![*](img/star-20151214.png) | 2016/05/12 | >= 1.0.21 |[neard-postgresql-9.4.8-r1.7z](https://github.com/crazy-max/neard-bin-postgresql/releases/download/r1/neard-postgresql-9.4.8-r1.7z) |
+| **9.5.3**  | 2016/05/12 | >= 1.0.21 |[neard-postgresql-9.5.3-r1.7z](https://github.com/crazy-max/neard-bin-postgresql/releases/download/r1/neard-postgresql-9.5.3-r1.7z) |
 | **9.6.0**  | 2016/09/29 | >= 1.0.21 |[neard-postgresql-9.6.0-r1.7z](https://github.com/crazy-max/neard-bin-postgresql/releases/download/r1/neard-postgresql-9.6.0-r1.7z) |
