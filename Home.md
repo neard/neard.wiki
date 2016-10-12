@@ -42,5 +42,6 @@ Welcome to the Wiki!
 * [[Gitlist|appGitlist]]
 * [[phpMemAdmin|appPhpMemAdmin]]
 * [[phpMyAdmin|appPhpMyAdmin]]
+* [[phpPgAdmin|appPhpPgAdmin]]
 * [[Webgrind|appWebgrind]]
 * [[WebSVN|appWebSVN]]
