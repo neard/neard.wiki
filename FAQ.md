@@ -12,6 +12,7 @@
 - [What is the default user / password for FileZilla Server ?](#what-is-the-default-user--password-for-filezilla-server-)
 - [What is the default admin port for FileZilla Server ?](#what-is-the-default-admin-port-for-filezilla-server-)
 - [How to disable some services to launch on startup ?](#how-to-disable-some-services-to-launch-on-startup-)
+- [A service will not start and does not display error via the menu](#a-service-will-not-start-and-does-not-display-error-via-the-menu)
 - [GitList - No repositories](#gitlist---no-repositories)
 - [WebSVN - No repositories](#websvn---no-repositories)
 - [Could not execute menu item (internal error)](#could-not-execute-menu-item-internal-error)
@@ -94,12 +95,20 @@ The user is **root** and there is no password for this user.
 ### How to disable some services to launch on startup ?
 
 There are two ways to disable some services to launch on startup.<br /><br />
-First you can edit the `neard.conf` file and change the value to `0` for keys ending with `LaunchStartup = "1"` below `BINS`.<br />
-Example: `filezillaLaunchStartup = "0"`<br /><br />
+First you can edit the `neard.conf` file and change the value to `0` for keys ending with `enable = "1"` below `BINS`.<br />
+Example: `filezillaEnable = "0"`<br /><br />
 Or you can go to the Neard menu.<br />
-Example: **Neard tray menu > FileZilla > Service > Launch on startup**
+Example: **Neard tray menu > FileZilla > Enable / Disable**
 
-![](img/faq/bin-launch-startup-20160521.png)
+![](img/faq/bin-enable-20161018.png)
+
+### A service will not start and does not display error via the menu
+
+Aestan Tray Menu built in service manager is not handled by Neard in the Service menu :
+
+![](img/faq/not-start-no-error-20161017.png)
+
+You can take look to the Windows Event Log to find out where the error occurred or use the Debug menu of the service (like Apache, MySQL or MariaDB).
 
 ### GitList - No repositories
 
