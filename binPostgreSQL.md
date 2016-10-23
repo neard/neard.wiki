@@ -36,7 +36,7 @@ Directory structure example :
 * Start Neard.
 * Switch to the PostgreSQL version you have extracted on Neard :
 
-![](img/bins/postgresql/switchVersion-20151214.png)
+![](img/bins/postgresql/switchVersion-20161018.png)
 
 ## Releases
 

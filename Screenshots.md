@@ -2,10 +2,10 @@
 ![](screenshots/neard-startup-min-20160421.png)
 
 ### Menu Left and Right
-![](screenshots/neard-menu1-20160505.png)  ![](screenshots/neard-menu2-20160505.png)
+![](screenshots/neard-menu1-20161018.png)  ![](screenshots/neard-menu2-20160505.png)
 
 ### Homepage
-![](screenshots/neard-homepage-20160505.png)
+![](screenshots/neard-homepage-20161018.png)
 
 ### Console
 ![](screenshots/neard-console-20160505.png)
