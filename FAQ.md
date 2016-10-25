@@ -4,6 +4,7 @@
 
 - [Where is the source code of neard.exe ?](#where-is-the-source-code-of-neardexe-)
 - [How to upgrade from a previous release ?](#how-to-upgrade-from-a-previous-release-)
+- [Why Neard icon in the system tray is yellow or red ?](#why-neard-icon-in-the-system-tray-is-yellow-or-red-)
 - [Warning icon in Apache / PHP versions menu ?](#warning-icon-in-apache--php-versions-menu-)
 - [What is the default password for root user on MySQL / MariaDB ?](#what-is-the-default-password-for-root-user-on-mysql--mariadb-)
 - [How to use MySQL and MariaDB simultaneously with PHP ?](#how-to-use-mysql-and-mariadb-simultaneously-with-php-)
