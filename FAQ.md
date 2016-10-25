@@ -37,6 +37,16 @@ Neard uses the exe and the ini file to generate the tray menu.
 Neard is a portable application and does not provide a setup at this time.<br />
 To upgrade from a previous release, you have to follow the instructions **Upgrade from previous release** in the [CHANGELOG.md](../blob/master/CHANGELOG.md) file.
 
+### Why Neard icon in the system tray is yellow or red ?
+
+Neard icon has 3 states.
+* ![](img/faq/neard-icon-green-20161025.png) : All enabled services are started
+* ![](img/faq/neard-icon-yellow-20161025.png) : One or more enabled services are stopped
+* ![](img/faq/neard-icon-red-20161025.png) : All enabled services are stopped
+
+To check from the Services Manager, click Start > Run and type `services.msc` and check the status of Neard* services :
+![](img/faq/windows-services-20161025.png)
+
 ### Warning icon in Apache / PHP versions menu ?
 
 ![](img/faq/warning-icon-switch-version-20160425.png)<br />
@@ -209,3 +219,5 @@ You have to download the 0.9.42 version. See [[Filezilla page|binFilezilla]].
 
 Most often reason to happen such error is you trying to set not tread safe extension in your PHP installation.<br />
 On Neard **PHP is installed as Thread Safe**.
+
+
