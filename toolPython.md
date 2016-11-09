@@ -41,6 +41,8 @@ Neard uses a portable distribution of Python for Windows via WinPython.
 
 ![*](img/star-20151214.png) : Default bundle on Neard.
 
+![* Python drops Windows XP support since 3.4.3 version.](http://messages.hellobits.com/warning.svg?message=Python%20drops%20Windows%20XP%20support%20since%203.4.3%20version.)
+
 ### Latest
 
 | Version    | Release date | Neard compatibility | Download |
