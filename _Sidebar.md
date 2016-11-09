@@ -30,6 +30,7 @@
 * [[Notepad2-mod|toolNotepad2-mod]]
 * [[PhpMetrics|toolPhpMetrics]]
 * [[PHPUnit|toolPHPUnit]]
+* [[Python|toolPython]]
 * [[SVN|toolSVN]]
 * [[WP-CLI|toolWP-CLI]]
 * [[XDebugClient|toolXDebugClient]]
