@@ -181,7 +181,7 @@ Directory structure example :
 
 | Version    | Release date | Neard compatibility | Download |
 | ---------- |:------------:|:-------------------:|:--------:|
-| **5.3.13** ![*](img/star-20151214.png) | 2012/05/08 | >= 1.0.16 | [neard-php-5.3.13-r7.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r7/neard-php-5.3.13-r7.7z) |
+| **5.3.13** | 2012/05/08 | >= 1.0.16 | [neard-php-5.3.13-r7.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r7/neard-php-5.3.13-r7.7z) |
 | **5.3.28** | 2013/12/12 | >= 1.0.16 | [neard-php-5.3.28-r7.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r7/neard-php-5.3.28-r7.7z) |
 | **5.3.29** | 2014/08/14 | >= 1.0.16 | [neard-php-5.3.29-r7.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r7/neard-php-5.3.29-r7.7z) |
 | **5.4.16** | 2013/06/06 | >= 1.0.16 | [neard-php-5.4.16-r7.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r7/neard-php-5.4.16-r7.7z) |

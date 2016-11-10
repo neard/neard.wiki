@@ -67,7 +67,7 @@
 
 | Version   | Release date | Neard compatibility | Download |
 | --------- |:------------:|:-------------------:|:--------:|
-| **4.2.5** ![*](img/star-20151214.png) | 2016/06/01 | >= 1.0.13 | [neard-adminer-4.2.5-r3.7z](https://github.com/crazy-max/neard-app-adminer/releases/download/r3/neard-adminer-4.2.5-r3.7z) |
+| **4.2.5** | 2016/06/01 | >= 1.0.13 | [neard-adminer-4.2.5-r3.7z](https://github.com/crazy-max/neard-app-adminer/releases/download/r3/neard-adminer-4.2.5-r3.7z) |
 
 ### r2
 
