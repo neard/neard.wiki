@@ -33,6 +33,7 @@ Welcome to the Wiki!
 * [[PhpMetrics|toolPhpMetrics]]
 * [[PHPUnit|toolPHPUnit]]
 * [[Python|toolPython]]
+* [[Ruby|toolRuby]]
 * [[SVN|toolSVN]]
 * [[WP-CLI|toolWP-CLI]]
 * [[XDebugClient|toolXDebugClient]]

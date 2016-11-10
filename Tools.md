@@ -10,6 +10,7 @@
 * [[PhpMetrics|toolPhpMetrics]], gives metrics about PHP project and classes.
 * [[PHPUnit|toolPHPUnit]], a programmer-oriented testing framework for PHP. It is an instance of the xUnit architecture for unit testing frameworks.
 * [[Python|toolPython]], a widely used high-level, general-purpose, interpreted, dynamic programming language.
+* [[Ruby|toolRuby]], a dynamic, reflective, object-oriented, general-purpose programming language.
 * [[SVN|toolSVN]], a software versioning and revision control system.
 * [[WP-CLI|toolWP-CLI]], a command line interface for WordPress.
 * [[XDebugClient|toolXDebugClient]], a simple frontend for XDebug.
