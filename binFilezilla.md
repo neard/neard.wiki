@@ -49,14 +49,30 @@ Directory structure example :
 
 | Version      | Release date | Neard compatibility | Download |
 | ------------ |:------------:|:-------------------:|:--------:|
-| **0.9.42**   | 2013/12/16 | >= 1.0.20 | [neard-filezilla-0.9.42-r4.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r4/neard-filezilla-0.9.42-r4.7z) |
-| **0.9.46**   | 2014/08/03 | >= 1.0.20 | [neard-filezilla-0.9.46-r4.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r4/neard-filezilla-0.9.46-r4.7z) |
-| **0.9.47** ![*](img/star-20151214.png) | 2014/09/19 | >= 1.0.20 | [neard-filezilla-0.9.47-r4.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r4/neard-filezilla-0.9.47-r4.7z) |
-| **0.9.52.1** | 2015/06/01 | >= 1.0.20 | [neard-filezilla-0.9.52.1-r4.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r4/neard-filezilla-0.9.52.1-r4.7z) |
-| **0.9.54**   | 2015/11/30 | >= 1.0.20 | [neard-filezilla-0.9.54-r4.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r4/neard-filezilla-0.9.54-r4.7z) |
-| **0.9.56.1** | 2016/03/16 | >= 1.0.20 | [neard-filezilla-0.9.56.1-r4.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r4/neard-filezilla-0.9.56.1-r4.7z) |
-| **0.9.57**   | 2016/05/03 | >= 1.0.20 | [neard-filezilla-0.9.57-r4.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r4/neard-filezilla-0.9.57-r4.7z) |
-| **0.9.59**   | 2016/09/22 | >= 1.0.20 | [neard-filezilla-0.9.59-r5.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r5/neard-filezilla-0.9.59-r5.7z) |
+| **0.9.42**   | 2013/12/16 | >= 1.0.20 | [neard-filezilla-0.9.42-r6.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r6/neard-filezilla-0.9.42-r6.7z) |
+| **0.9.46**   | 2014/08/03 | >= 1.0.20 | [neard-filezilla-0.9.46-r6.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r6/neard-filezilla-0.9.46-r6.7z) |
+| **0.9.47** ![*](img/star-20151214.png) | 2014/09/19 | >= 1.0.20 | [neard-filezilla-0.9.47-r6.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r6/neard-filezilla-0.9.47-r6.7z) |
+| **0.9.52.1** | 2015/06/01 | >= 1.0.20 | [neard-filezilla-0.9.52.1-r6.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r6/neard-filezilla-0.9.52.1-r6.7z) |
+| **0.9.54**   | 2015/11/30 | >= 1.0.20 | [neard-filezilla-0.9.54-r6.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r6/neard-filezilla-0.9.54-r6.7z) |
+| **0.9.56.1** | 2016/03/16 | >= 1.0.20 | [neard-filezilla-0.9.56.1-r6.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r6/neard-filezilla-0.9.56.1-r6.7z) |
+| **0.9.57**   | 2016/05/03 | >= 1.0.20 | [neard-filezilla-0.9.57-r6.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r6/neard-filezilla-0.9.57-r6.7z) |
+| **0.9.59**   | 2016/09/22 | >= 1.0.20 | [neard-filezilla-0.9.59-r6.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r6/neard-filezilla-0.9.59-r6.7z) |
+
+### r6
+
+* Date: 2016/11/12
+* Link: https://github.com/crazy-max/neard-bin-filezilla/releases/tag/r6
+
+| Version      | Release date | Neard compatibility | Download |
+| ------------ |:------------:|:-------------------:|:--------:|
+| **0.9.42**   | 2013/12/16 | >= 1.0.20 | [neard-filezilla-0.9.42-r6.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r6/neard-filezilla-0.9.42-r6.7z) |
+| **0.9.46**   | 2014/08/03 | >= 1.0.20 | [neard-filezilla-0.9.46-r6.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r6/neard-filezilla-0.9.46-r6.7z) |
+| **0.9.47** ![*](img/star-20151214.png) | 2014/09/19 | >= 1.0.20 | [neard-filezilla-0.9.47-r6.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r6/neard-filezilla-0.9.47-r6.7z) |
+| **0.9.52.1** | 2015/06/01 | >= 1.0.20 | [neard-filezilla-0.9.52.1-r6.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r6/neard-filezilla-0.9.52.1-r6.7z) |
+| **0.9.54**   | 2015/11/30 | >= 1.0.20 | [neard-filezilla-0.9.54-r6.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r6/neard-filezilla-0.9.54-r6.7z) |
+| **0.9.56.1** | 2016/03/16 | >= 1.0.20 | [neard-filezilla-0.9.56.1-r6.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r6/neard-filezilla-0.9.56.1-r6.7z) |
+| **0.9.57**   | 2016/05/03 | >= 1.0.20 | [neard-filezilla-0.9.57-r6.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r6/neard-filezilla-0.9.57-r6.7z) |
+| **0.9.59**   | 2016/09/22 | >= 1.0.20 | [neard-filezilla-0.9.59-r6.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r6/neard-filezilla-0.9.59-r6.7z) |
 
 ### r5
 
@@ -76,7 +92,7 @@ Directory structure example :
 | ------------ |:------------:|:-------------------:|:--------:|
 | **0.9.42**   | 2013/12/16 | >= 1.0.20 | [neard-filezilla-0.9.42-r4.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r4/neard-filezilla-0.9.42-r4.7z) |
 | **0.9.46**   | 2014/08/03 | >= 1.0.20 | [neard-filezilla-0.9.46-r4.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r4/neard-filezilla-0.9.46-r4.7z) |
-| **0.9.47** ![*](img/star-20151214.png) | 2014/09/19 | >= 1.0.20 | [neard-filezilla-0.9.47-r4.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r4/neard-filezilla-0.9.47-r4.7z) |
+| **0.9.47**   | 2014/09/19 | >= 1.0.20 | [neard-filezilla-0.9.47-r4.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r4/neard-filezilla-0.9.47-r4.7z) |
 | **0.9.52.1** | 2015/06/01 | >= 1.0.20 | [neard-filezilla-0.9.52.1-r4.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r4/neard-filezilla-0.9.52.1-r4.7z) |
 | **0.9.54**   | 2015/11/30 | >= 1.0.20 | [neard-filezilla-0.9.54-r4.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r4/neard-filezilla-0.9.54-r4.7z) |
 | **0.9.56.1** | 2016/03/16 | >= 1.0.20 | [neard-filezilla-0.9.56.1-r4.7z](https://github.com/crazy-max/neard-bin-filezilla/releases/download/r4/neard-filezilla-0.9.56.1-r4.7z) |
