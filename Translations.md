@@ -1,9 +1,9 @@
 ### Create a new language file
 
 * Edit one of the language files like the english one in [neard\core\langs\english.lng](https://github.com/crazy-max/neard/blob/master/core/langs/english.lng).
-* **%s** character is a mixed arg.
-* **@nl@** character is a carriage return.
-* If the value starts with a **#** character, it's a new string to translate.
+* `%s` character is a mixed arg.
+* `@nl@` character is a carriage return.
+* If the value starts with a `#` character, it's a new string to translate.
 * The language's file have to be encoding in **UTF-8 (without BOM)**.
 * Create a pull request or attach the file to [a new issue](https://github.com/crazy-max/neard/issues/new).
 * Of course your name will be mentionned in the application for your contribution.
