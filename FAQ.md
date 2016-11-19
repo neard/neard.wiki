@@ -141,13 +141,8 @@ When you go to [WebSVN](http://localhost/websvn/) you probably get this message 
 
 > Please set up a repository in include/config.php using $config->parentPath or $config->addRepository. See the installation guide for more details.
 
-By default Neard seek repositories in :
-* `www` directory
-* `C:\svnRepos`
-
-If you have others folders to scan for repositories, you have to edit the file `tools\svn\svnx.x.x\repos.dat` then refresh repositories :
-
-![](img/faq/svn-refresh-20160505.png)
+By default Neard seek repositories in your SVN binary folder.<br />
+Example : `C:\neard\bin\svn\svn1.7.19\repos`
 
 ### Could not execute menu item (internal error)
 

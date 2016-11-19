@@ -9,6 +9,7 @@
 * [[Node.js|binNode.js]], an open-source, cross-platform runtime environment for developing server-side web applications.
 * [[PHP|binPHP]], a server-side scripting language designed for web development including PEAR and extra extensions.
 * [[PostgreSQL|binPostgreSQL]], an object-relational database management system (ORDBMS) with an emphasis on extensibility and standards-compliance.
+* [[SVN|binSVN]], a software versioning and revision control system.
 
 ## Typical installation
 

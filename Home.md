@@ -20,6 +20,7 @@ Welcome to the Wiki!
 * [[Node.js|binNode.js]]
 * [[PHP|binPHP]]
 * [[PostgreSQL|binPostgreSQL]]
+* [[SVN|binSVN]]
 
 ### [[Tools]]
 
@@ -34,7 +35,6 @@ Welcome to the Wiki!
 * [[PHPUnit|toolPHPUnit]]
 * [[Python|toolPython]]
 * [[Ruby|toolRuby]]
-* [[SVN|toolSVN]]
 * [[WP-CLI|toolWP-CLI]]
 * [[XDebugClient|toolXDebugClient]]
 

@@ -1,3 +1,5 @@
+![**SVN is now part of [neard-bin-svn repository](https://github.com/crazy-max/neard-bin-svn) repository since [Neard 1.0.22](https://github.com/crazy-max/neard/releases/tag/v1.0.22) !**](http://messages.hellobits.com/warning.svg?message=SVN%20is%20now%20part%20of%20neard-bin-svn%20repository%20since%20Neard%201.0.22%20!)
+
 # SVN [![](img/github-20160508.png)](https://github.com/crazy-max/neard-tool-svn) [![](img/rss-20160508.png)](https://github.com/crazy-max/neard-tool-svn/releases.atom)
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
