@@ -69,7 +69,7 @@
 | --------- |:------------:|:-------------------:|:--------:|
 | **4.1.0** | 2014/04/18 | >= 1.0.21 | [neard-adminer-4.1.0-r4.7z](https://github.com/crazy-max/neard-app-adminer/releases/download/r4/neard-adminer-4.1.0-r4.7z) |
 | **4.2.4** | 2016/02/06 | >= 1.0.21 | [neard-adminer-4.2.4-r4.7z](https://github.com/crazy-max/neard-app-adminer/releases/download/r4/neard-adminer-4.2.4-r4.7z) |
-| **4.2.5** ![*](img/star-20151214.png) | 2016/06/01 | >= 1.0.21 | [neard-adminer-4.2.5-r4.7z](https://github.com/crazy-max/neard-app-adminer/releases/download/r4/neard-adminer-4.2.5-r4.7z) |
+| **4.2.5** | 2016/06/01 | >= 1.0.21 | [neard-adminer-4.2.5-r4.7z](https://github.com/crazy-max/neard-app-adminer/releases/download/r4/neard-adminer-4.2.5-r4.7z) |
 
 ### r3
 
