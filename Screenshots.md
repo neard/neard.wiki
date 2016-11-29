@@ -2,13 +2,16 @@
 ![](screenshots/neard-startup-min-20160421.png)
 
 ### Menu Left and Right
-![](screenshots/neard-menu1-20161018.png)  ![](screenshots/neard-menu2-20160505.png)
+![](screenshots/neard-menu1-20161129.png)  ![](screenshots/neard-menu2-20160505.png)
+
+### Menu Tools
+![](screenshots/neard-menu-tools-20161129.png)
 
 ### Homepage
 ![](screenshots/neard-homepage-20161018.png)
 
 ### Console
-![](screenshots/neard-console-20160505.png)
+![](screenshots/neard-console-20161129.png)
 
 ### Generate SSL certificate
 ![](screenshots/neard-gen-ssl-20160421.png)  ![](screenshots/neard-gen-ssl-files-20160421.png)
