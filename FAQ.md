@@ -36,7 +36,7 @@ Neard uses the exe and the ini file to generate the tray menu.
 ### How to upgrade from a previous release ?
 
 Neard is a portable application and does not provide a setup at this time.<br />
-To upgrade from a previous release, you have to follow the instructions **Upgrade from previous release** in the [CHANGELOG.md](../blob/master/CHANGELOG.md) file.
+To upgrade from a previous release, you have to follow the instructions in the [UPGRADE.md](../blob/master/UPGRADE.md) file.
 
 ### Why Neard icon in the system tray is yellow or red ?
 
