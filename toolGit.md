@@ -50,6 +50,16 @@ Directory structure example :
 | **2.8.2**  | 2016/05/03 | >= 1.0.18 | [neard-git-2.8.2-r3.7z](https://github.com/crazy-max/neard-tool-git/releases/download/r3/neard-git-2.8.2-r3.7z) |
 | **2.9.0** ![*](img/star-20151214.png) | 2016/06/14 | >= 1.0.18 | [neard-git-2.9.0-r4.7z](https://github.com/crazy-max/neard-tool-git/releases/download/r4/neard-git-2.9.0-r4.7z) |
 | **2.10.1** | 2016/10/04 | >= 1.0.18 | [neard-git-2.10.1-r5.7z](https://github.com/crazy-max/neard-tool-git/releases/download/r5/neard-git-2.10.1-r5.7z) |
+| **2.11.0** | 2016/12/01 | >= 1.0.18 | [neard-git-2.11.0-r6.7z](https://github.com/crazy-max/neard-tool-git/releases/download/r6/neard-git-2.11.0-r6.7z) |
+
+### r6
+
+* Date: 2016/12/02
+* Link: https://github.com/crazy-max/neard-tool-git/releases/tag/r6
+
+| Version   | Release date | Neard compatibility | Download |
+| --------- |:------------:|:-------------------:|:--------:|
+| **2.11.0** | 2016/12/01 | >= 1.0.18 | [neard-git-2.11.0-r6.7z](https://github.com/crazy-max/neard-tool-git/releases/download/r6/neard-git-2.11.0-r6.7z) |
 
 ### r5
 
