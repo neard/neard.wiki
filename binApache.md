@@ -61,13 +61,13 @@ Directory structure example :
 
 | Version    | Release date | Neard compatibility | Download |
 | ---------- |:------------:|:-------------------:|:--------:|
-| **2.2.22** ![*](img/star-20151214.png) | 2012/01/31 | >= 1.0.22 | [neard-apache-2.2.22-r4.zip](https://github.com/crazy-max/neard-bin-apache/releases/download/r4/neard-apache-2.2.22-r4.zip) |
-| **2.2.27** | 2014/03/18 | >= 1.0.22 | [neard-apache-2.2.27-r4.zip](https://github.com/crazy-max/neard-bin-apache/releases/download/r4/neard-apache-2.2.27-r4.zip) |
-| **2.2.29** | 2014/09/01 | >= 1.0.22 | [neard-apache-2.2.29-r4.zip](https://github.com/crazy-max/neard-bin-apache/releases/download/r4/neard-apache-2.2.29-r4.zip) |
+| **2.2.22** ![*](img/star-20151214.png) | 2012/01/31 | >= 1.0.22 | [neard-apache-2.2.22-r4.7z](https://github.com/crazy-max/neard-bin-apache/releases/download/r4/neard-apache-2.2.22-r4.7z) |
+| **2.2.27** | 2014/03/18 | >= 1.0.22 | [neard-apache-2.2.27-r4.7z](https://github.com/crazy-max/neard-bin-apache/releases/download/r4/neard-apache-2.2.27-r4.7z) |
+| **2.2.29** | 2014/09/01 | >= 1.0.22 | [neard-apache-2.2.29-r4.7z](https://github.com/crazy-max/neard-bin-apache/releases/download/r4/neard-apache-2.2.29-r4.7z) |
 | **2.2.31** | 2015/07/16 | >= 1.0.22 | [neard-apache-2.2.31-r4.7z](https://github.com/crazy-max/neard-bin-apache/releases/download/r4/neard-apache-2.2.31-r4.7z) |
-| **2.4.4**  | 2013/02/25 | >= 1.0.22 | [neard-apache-2.4.4-r4.zip](https://github.com/crazy-max/neard-bin-apache/releases/download/r4/neard-apache-2.4.4-r4.zip) |
-| **2.4.12** | 2015/01/27 | >= 1.0.22 | [neard-apache-2.4.12-r4.zip](https://github.com/crazy-max/neard-bin-apache/releases/download/r4/neard-apache-2.4.12-r4.zip) |
-| **2.4.17** | 2015/10/13 | >= 1.0.22 | [neard-apache-2.4.17-r4.zip](https://github.com/crazy-max/neard-bin-apache/releases/download/r4/neard-apache-2.4.17-r4.zip) |
+| **2.4.4**  | 2013/02/25 | >= 1.0.22 | [neard-apache-2.4.4-r4.7z](https://github.com/crazy-max/neard-bin-apache/releases/download/r4/neard-apache-2.4.4-r4.7z) |
+| **2.4.12** | 2015/01/27 | >= 1.0.22 | [neard-apache-2.4.12-r4.7z](https://github.com/crazy-max/neard-bin-apache/releases/download/r4/neard-apache-2.4.12-r4.7z) |
+| **2.4.17** | 2015/10/13 | >= 1.0.22 | [neard-apache-2.4.17-r4.7z](https://github.com/crazy-max/neard-bin-apache/releases/download/r4/neard-apache-2.4.17-r4.7z) |
 | **2.4.20** | 2016/04/08 | >= 1.0.22 | [neard-apache-2.4.20-r4.7z](https://github.com/crazy-max/neard-bin-apache/releases/download/r4/neard-apache-2.4.20-r4.7z) |
 | **2.4.23** | 2016/07/04 | >= 1.0.22 | [neard-apache-2.4.23-r4.7z](https://github.com/crazy-max/neard-bin-apache/releases/download/r4/neard-apache-2.4.23-r4.7z) |
 
@@ -78,13 +78,13 @@ Directory structure example :
 
 | Version    | Release date | Neard compatibility | Download |
 | ---------- |:------------:|:-------------------:|:--------:|
-| **2.2.22** ![*](img/star-20151214.png) | 2012/01/31 | >= 1.0.22 | [neard-apache-2.2.22-r4.zip](https://github.com/crazy-max/neard-bin-apache/releases/download/r4/neard-apache-2.2.22-r4.zip) |
-| **2.2.27** | 2014/03/18 | >= 1.0.22 | [neard-apache-2.2.27-r4.zip](https://github.com/crazy-max/neard-bin-apache/releases/download/r4/neard-apache-2.2.27-r4.zip) |
-| **2.2.29** | 2014/09/01 | >= 1.0.22 | [neard-apache-2.2.29-r4.zip](https://github.com/crazy-max/neard-bin-apache/releases/download/r4/neard-apache-2.2.29-r4.zip) |
+| **2.2.22** ![*](img/star-20151214.png) | 2012/01/31 | >= 1.0.22 | [neard-apache-2.2.22-r4.7z](https://github.com/crazy-max/neard-bin-apache/releases/download/r4/neard-apache-2.2.22-r4.7z) |
+| **2.2.27** | 2014/03/18 | >= 1.0.22 | [neard-apache-2.2.27-r4.7z](https://github.com/crazy-max/neard-bin-apache/releases/download/r4/neard-apache-2.2.27-r4.7z) |
+| **2.2.29** | 2014/09/01 | >= 1.0.22 | [neard-apache-2.2.29-r4.7z](https://github.com/crazy-max/neard-bin-apache/releases/download/r4/neard-apache-2.2.29-r4.7z) |
 | **2.2.31** | 2015/07/16 | >= 1.0.22 | [neard-apache-2.2.31-r4.7z](https://github.com/crazy-max/neard-bin-apache/releases/download/r4/neard-apache-2.2.31-r4.7z) |
-| **2.4.4**  | 2013/02/25 | >= 1.0.22 | [neard-apache-2.4.4-r4.zip](https://github.com/crazy-max/neard-bin-apache/releases/download/r4/neard-apache-2.4.4-r4.zip) |
-| **2.4.12** | 2015/01/27 | >= 1.0.22 | [neard-apache-2.4.12-r4.zip](https://github.com/crazy-max/neard-bin-apache/releases/download/r4/neard-apache-2.4.12-r4.zip) |
-| **2.4.17** | 2015/10/13 | >= 1.0.22 | [neard-apache-2.4.17-r4.zip](https://github.com/crazy-max/neard-bin-apache/releases/download/r4/neard-apache-2.4.17-r4.zip) |
+| **2.4.4**  | 2013/02/25 | >= 1.0.22 | [neard-apache-2.4.4-r4.7z](https://github.com/crazy-max/neard-bin-apache/releases/download/r4/neard-apache-2.4.4-r4.7z) |
+| **2.4.12** | 2015/01/27 | >= 1.0.22 | [neard-apache-2.4.12-r4.7z](https://github.com/crazy-max/neard-bin-apache/releases/download/r4/neard-apache-2.4.12-r4.7z) |
+| **2.4.17** | 2015/10/13 | >= 1.0.22 | [neard-apache-2.4.17-r4.7z](https://github.com/crazy-max/neard-bin-apache/releases/download/r4/neard-apache-2.4.17-r4.7z) |
 | **2.4.20** | 2016/04/08 | >= 1.0.22 | [neard-apache-2.4.20-r4.7z](https://github.com/crazy-max/neard-bin-apache/releases/download/r4/neard-apache-2.4.20-r4.7z) |
 | **2.4.23** | 2016/07/04 | >= 1.0.22 | [neard-apache-2.4.23-r4.7z](https://github.com/crazy-max/neard-bin-apache/releases/download/r4/neard-apache-2.4.23-r4.7z) |
 
