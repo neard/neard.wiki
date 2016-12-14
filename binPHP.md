@@ -52,15 +52,16 @@ Directory structure example :
 | **PHP 5.5.x** | ![NOK](img/ko-20151214.png) | ![OK](img/ok-20151214.png)  |
 | **PHP 5.6.x** | ![NOK](img/ko-20151214.png) | ![OK](img/ok-20151214.png)  |
 | **PHP 7.0.x** | ![NOK](img/ko-20151214.png) | ![OK](img/ok-20151214.png)  |
+| **PHP 7.1.x** | ![NOK](img/ko-20151214.png) | ![OK](img/ok-20151214.png)  |
 
 ## Additionnal extensions
 
-|                  | PHP 5.2.x                   | PHP 5.3.x                   | PHP 5.4.x                   | PHP 5.5.x                   | PHP 5.6.x                   | PHP 7.0.x                   |
+|                  | PHP 5.2.x                   | PHP 5.3.x                   | PHP 5.4.x                   | PHP 5.5.x                   | PHP 5.6.x                   | PHP 7.x.x                   |
 | ---------------- |:---------------------------:|:---------------------------:|:---------------------------:|:---------------------------:|:---------------------------:|:---------------------------:|
 | **php_apc**      | ![NO](img/ko-20151214.png)  | ![YES](img/ok-20151214.png) | ![YES](img/ok-20151214.png) | ![NO](img/ko-20151214.png)  | ![NO](img/ko-20151214.png)  | ![NO](img/ko-20151214.png)  |
 | **php_imagick**  | ![NO](img/ko-20151214.png)  | ![YES](img/ok-20151214.png) | ![YES](img/ok-20151214.png) | ![YES](img/ok-20151214.png) | ![YES](img/ok-20151214.png) | ![YES](img/ok-20151214.png) |
 | **php_memcache** | ![YES](img/ok-20151214.png) | ![YES](img/ok-20151214.png) | ![YES](img/ok-20151214.png) | ![YES](img/ok-20151214.png) | ![YES](img/ok-20151214.png) | ![YES](img/ok-20151214.png) |
-| **php_ssh2**     | ![NO](img/ko-20151214.png)  | ![YES](img/ok-20151214.png) | ![YES](img/ok-20151214.png) | ![YES](img/ok-20151214.png) | ![NO](img/ko-20151214.png)  | ![NO](img/ko-20151214.png)  |
+| **php_ssh2**     | ![NO](img/ko-20151214.png)  | ![YES](img/ok-20151214.png) | ![YES](img/ok-20151214.png) | ![YES](img/ok-20151214.png) | ![YES](img/ok-20151214.png) | ![YES](img/ok-20151214.png) |
 | **php_vld**      | ![NO](img/ko-20151214.png)  | ![YES](img/ok-20151214.png) | ![YES](img/ok-20151214.png) | ![YES](img/ok-20151214.png) | ![YES](img/ok-20151214.png) | ![NO](img/ko-20151214.png)  |
 
 ## Releases
@@ -71,49 +72,100 @@ Directory structure example :
 
 | Version    | Release date | Neard compatibility | Download |
 | ---------- |:------------:|:-------------------:|:--------:|
-| **5.2.17** | 2011/01/06 | >= 1.0.16 | [neard-php-5.2.17-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.2.17-r9.7z) |
-| **5.3.13** ![*](img/star-20151214.png) | 2012/05/08 | >= 1.0.16 | [neard-php-5.3.13-r7.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r7/neard-php-5.3.13-r7.7z) |
-| **5.3.28** | 2013/12/12 | >= 1.0.16 | [neard-php-5.3.28-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.3.28-r9.7z) |
-| **5.3.29** | 2014/08/14 | >= 1.0.16 | [neard-php-5.3.29-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.3.29-r9.7z) |
-| **5.4.16** | 2013/06/06 | >= 1.0.16 | [neard-php-5.4.16-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.4.16-r9.7z) |
-| **5.4.26** | 2014/03/06 | >= 1.0.16 | [neard-php-5.4.26-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.4.26-r9.7z) |
-| **5.4.30** | 2014/06/26 | >= 1.0.16 | [neard-php-5.4.30-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.4.30-r9.7z) |
-| **5.4.31** | 2014/07/24 | >= 1.0.16 | [neard-php-5.4.31-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.4.31-r9.7z) |
-| **5.4.40** | 2015/04/16 | >= 1.0.16 | [neard-php-5.4.40-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.4.40-r9.7z) |
-| **5.4.45** | 2015/09/03 | >= 1.0.16 | [neard-php-5.4.45-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.4.45-r9.7z) |
-| **5.5.10** | 2014/03/06 | >= 1.0.16 | [neard-php-5.5.10-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.5.10-r9.7z) |
-| **5.5.14** | 2014/06/26 | >= 1.0.16 | [neard-php-5.5.14-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.5.14-r9.7z) |
-| **5.5.16** | 2014/08/21 | >= 1.0.16 | [neard-php-5.5.16-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.5.16-r9.7z) |
-| **5.5.24** | 2015/04/16 | >= 1.0.16 | [neard-php-5.5.24-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.5.24-r9.7z) |
-| **5.5.30** | 2015/10/01 | >= 1.0.16 | [neard-php-5.5.30-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.5.30-r9.7z) |
-| **5.5.31** | 2016/01/06 | >= 1.0.16 | [neard-php-5.5.31-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.5.31-r9.7z) |
-| **5.5.32** | 2016/02/04 | >= 1.0.16 | [neard-php-5.5.32-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.5.32-r9.7z) |
-| **5.5.34** | 2016/03/30 | >= 1.0.16 | [neard-php-5.5.34-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.5.34-r9.7z) |
-| **5.5.35** | 2016/04/28 | >= 1.0.16 | [neard-php-5.5.35-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.5.35-r9.7z) |
-| **5.5.36** | 2016/05/25 | >= 1.0.16 | [neard-php-5.5.36-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.5.36-r9.7z) |
-| **5.5.37** | 2016/06/23 | >= 1.0.16 | [neard-php-5.5.37-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.5.37-r9.7z) |
-| **5.5.38** | 2016/07/20 | >= 1.0.16 | [neard-php-5.5.38-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.5.38-r9.7z) |
-| **5.6.0**  | 2014/08/28 | >= 1.0.16 | [neard-php-5.6.0-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.6.0-r9.7z) |
-| **5.6.8**  | 2015/04/16 | >= 1.0.16 | [neard-php-5.6.8-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.6.8-r9.7z) |
-| **5.6.14** | 2015/10/01 | >= 1.0.16 | [neard-php-5.6.14-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.6.14-r9.7z) |
-| **5.6.16** | 2015/11/26 | >= 1.0.16 | [neard-php-5.6.16-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.6.16-r9.7z) |
-| **5.6.17** | 2016/01/06 | >= 1.0.16 | [neard-php-5.6.17-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.6.17-r9.7z) |
-| **5.6.18** | 2016/02/04 | >= 1.0.16 | [neard-php-5.6.18-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.6.18-r9.7z) |
-| **5.6.20** | 2016/04/01 | >= 1.0.16 | [neard-php-5.6.20-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.6.20-r9.7z) |
-| **5.6.21** | 2016/04/28 | >= 1.0.16 | [neard-php-5.6.21-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.6.21-r9.7z) |
-| **5.6.22** | 2016/05/26 | >= 1.0.16 | [neard-php-5.6.22-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.6.22-r9.7z) |
-| **5.6.23** | 2016/06/22 | >= 1.0.16 | [neard-php-5.6.23-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.6.23-r9.7z) |
-| **5.6.26** | 2016/09/16 | >= 1.0.16 | [neard-php-5.6.26-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-5.6.26-r9.7z) |
-| **5.6.28** | 2016/11/09 | >= 1.0.16 | [neard-php-5.6.28-r10.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r10/neard-php-5.6.28-r10.7z) |
-| **7.0.0**  | 2015/12/03 | >= 1.0.16 | [neard-php-7.0.0-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-7.0.0-r9.7z) |
-| **7.0.2**  | 2016/01/06 | >= 1.0.16 | [neard-php-7.0.2-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-7.0.2-r9.7z) |
-| **7.0.3**  | 2016/02/04 | >= 1.0.16 | [neard-php-7.0.3-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-7.0.3-r9.7z) |
-| **7.0.5**  | 2016/03/30 | >= 1.0.16 | [neard-php-7.0.5-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-7.0.5-r9.7z) |
-| **7.0.6**  | 2016/04/29 | >= 1.0.16 | [neard-php-7.0.6-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-7.0.6-r9.7z) |
-| **7.0.7**  | 2016/05/25 | >= 1.0.16 | [neard-php-7.0.7-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-7.0.7-r9.7z) |
-| **7.0.8**  | 2016/06/22 | >= 1.0.16 | [neard-php-7.0.8-r9.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r9/neard-php-7.0.8-r9.7z) |
-| **7.0.11** | 2016/09/14 | >= 1.0.16 | [neard-php-7.0.11-r10.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r10/neard-php-7.0.11-r10.7z) |
-| **7.0.13** | 2016/11/09 | >= 1.0.16 | [neard-php-7.0.13-r10.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r10/neard-php-7.0.13-r10.7z) |
+| **5.2.17** | 2011/01/06 | >= 1.0.16 | [neard-php-5.2.17-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.2.17-r11.7z) |
+| **5.3.13** ![*](img/star-20151214.png) | 2012/05/08 | >= 1.0.16 | [neard-php-5.3.13-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.3.13-r11.7z) |
+| **5.3.28** | 2013/12/12 | >= 1.0.16 | [neard-php-5.3.28-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.3.28-r11.7z) |
+| **5.3.29** | 2014/08/14 | >= 1.0.16 | [neard-php-5.3.29-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.3.29-r11.7z) |
+| **5.4.16** | 2013/06/06 | >= 1.0.16 | [neard-php-5.4.16-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.4.16-r11.7z) |
+| **5.4.26** | 2014/03/06 | >= 1.0.16 | [neard-php-5.4.26-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.4.26-r11.7z) |
+| **5.4.30** | 2014/06/26 | >= 1.0.16 | [neard-php-5.4.30-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.4.30-r11.7z) |
+| **5.4.31** | 2014/07/24 | >= 1.0.16 | [neard-php-5.4.31-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.4.31-r11.7z) |
+| **5.4.40** | 2015/04/16 | >= 1.0.16 | [neard-php-5.4.40-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.4.40-r11.7z) |
+| **5.4.45** | 2015/09/03 | >= 1.0.16 | [neard-php-5.4.45-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.4.45-r11.7z) |
+| **5.5.10** | 2014/03/06 | >= 1.0.16 | [neard-php-5.5.10-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.5.10-r11.7z) |
+| **5.5.14** | 2014/06/26 | >= 1.0.16 | [neard-php-5.5.14-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.5.14-r11.7z) |
+| **5.5.16** | 2014/08/21 | >= 1.0.16 | [neard-php-5.5.16-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.5.16-r11.7z) |
+| **5.5.24** | 2015/04/16 | >= 1.0.16 | [neard-php-5.5.24-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.5.24-r11.7z) |
+| **5.5.30** | 2015/10/01 | >= 1.0.16 | [neard-php-5.5.30-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.5.30-r11.7z) |
+| **5.5.31** | 2016/01/06 | >= 1.0.16 | [neard-php-5.5.31-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.5.31-r11.7z) |
+| **5.5.32** | 2016/02/04 | >= 1.0.16 | [neard-php-5.5.32-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.5.32-r11.7z) |
+| **5.5.34** | 2016/03/30 | >= 1.0.16 | [neard-php-5.5.34-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.5.34-r11.7z) |
+| **5.5.35** | 2016/04/28 | >= 1.0.16 | [neard-php-5.5.35-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.5.35-r11.7z) |
+| **5.5.36** | 2016/05/25 | >= 1.0.16 | [neard-php-5.5.36-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.5.36-r11.7z) |
+| **5.5.37** | 2016/06/23 | >= 1.0.16 | [neard-php-5.5.37-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.5.37-r11.7z) |
+| **5.5.38** | 2016/07/20 | >= 1.0.16 | [neard-php-5.5.38-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.5.38-r11.7z) |
+| **5.6.0**  | 2014/08/28 | >= 1.0.16 | [neard-php-5.6.0-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.6.0-r11.7z) |
+| **5.6.8**  | 2015/04/16 | >= 1.0.16 | [neard-php-5.6.8-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.6.8-r11.7z) |
+| **5.6.14** | 2015/10/01 | >= 1.0.16 | [neard-php-5.6.14-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.6.14-r11.7z) |
+| **5.6.16** | 2015/11/26 | >= 1.0.16 | [neard-php-5.6.16-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.6.16-r11.7z) |
+| **5.6.17** | 2016/01/06 | >= 1.0.16 | [neard-php-5.6.17-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.6.17-r11.7z) |
+| **5.6.18** | 2016/02/04 | >= 1.0.16 | [neard-php-5.6.18-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.6.18-r11.7z) |
+| **5.6.20** | 2016/04/01 | >= 1.0.16 | [neard-php-5.6.20-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.6.20-r11.7z) |
+| **5.6.21** | 2016/04/28 | >= 1.0.16 | [neard-php-5.6.21-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.6.21-r11.7z) |
+| **5.6.22** | 2016/05/26 | >= 1.0.16 | [neard-php-5.6.22-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.6.22-r11.7z) |
+| **5.6.23** | 2016/06/22 | >= 1.0.16 | [neard-php-5.6.23-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.6.23-r11.7z) |
+| **5.6.26** | 2016/09/16 | >= 1.0.16 | [neard-php-5.6.26-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.6.26-r11.7z) |
+| **5.6.28** | 2016/11/09 | >= 1.0.16 | [neard-php-5.6.28-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.6.28-r11.7z) |
+| **7.0.0**  | 2015/12/03 | >= 1.0.16 | [neard-php-7.0.0-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-7.0.0-r11.7z) |
+| **7.0.2**  | 2016/01/06 | >= 1.0.16 | [neard-php-7.0.2-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-7.0.2-r11.7z) |
+| **7.0.3**  | 2016/02/04 | >= 1.0.16 | [neard-php-7.0.3-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-7.0.3-r11.7z) |
+| **7.0.5**  | 2016/03/30 | >= 1.0.16 | [neard-php-7.0.5-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-7.0.5-r11.7z) |
+| **7.0.6**  | 2016/04/29 | >= 1.0.16 | [neard-php-7.0.6-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-7.0.6-r11.7z) |
+| **7.0.7**  | 2016/05/25 | >= 1.0.16 | [neard-php-7.0.7-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-7.0.7-r11.7z) |
+| **7.0.8**  | 2016/06/22 | >= 1.0.16 | [neard-php-7.0.8-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-7.0.8-r11.7z) |
+| **7.0.11** | 2016/09/14 | >= 1.0.16 | [neard-php-7.0.11-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-7.0.11-r11.7z) |
+| **7.0.13** | 2016/11/09 | >= 1.0.16 | [neard-php-7.0.13-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-7.0.13-r11.7z) |
+| **7.1.0**  | 2016/12/02 | >= 1.0.16 | [neard-php-7.1.0-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-7.1.0-r11.7z) |
+
+### r11
+
+* Date: 2016/12/15
+* Link: https://github.com/crazy-max/neard-bin-php/releases/tag/r11
+
+| **5.2.17** | 2011/01/06 | >= 1.0.16 | [neard-php-5.2.17-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.2.17-r11.7z) |
+| **5.3.13** ![*](img/star-20151214.png) | 2012/05/08 | >= 1.0.16 | [neard-php-5.3.13-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.3.13-r11.7z) |
+| **5.3.28** | 2013/12/12 | >= 1.0.16 | [neard-php-5.3.28-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.3.28-r11.7z) |
+| **5.3.29** | 2014/08/14 | >= 1.0.16 | [neard-php-5.3.29-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.3.29-r11.7z) |
+| **5.4.16** | 2013/06/06 | >= 1.0.16 | [neard-php-5.4.16-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.4.16-r11.7z) |
+| **5.4.26** | 2014/03/06 | >= 1.0.16 | [neard-php-5.4.26-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.4.26-r11.7z) |
+| **5.4.30** | 2014/06/26 | >= 1.0.16 | [neard-php-5.4.30-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.4.30-r11.7z) |
+| **5.4.31** | 2014/07/24 | >= 1.0.16 | [neard-php-5.4.31-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.4.31-r11.7z) |
+| **5.4.40** | 2015/04/16 | >= 1.0.16 | [neard-php-5.4.40-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.4.40-r11.7z) |
+| **5.4.45** | 2015/09/03 | >= 1.0.16 | [neard-php-5.4.45-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.4.45-r11.7z) |
+| **5.5.10** | 2014/03/06 | >= 1.0.16 | [neard-php-5.5.10-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.5.10-r11.7z) |
+| **5.5.14** | 2014/06/26 | >= 1.0.16 | [neard-php-5.5.14-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.5.14-r11.7z) |
+| **5.5.16** | 2014/08/21 | >= 1.0.16 | [neard-php-5.5.16-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.5.16-r11.7z) |
+| **5.5.24** | 2015/04/16 | >= 1.0.16 | [neard-php-5.5.24-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.5.24-r11.7z) |
+| **5.5.30** | 2015/10/01 | >= 1.0.16 | [neard-php-5.5.30-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.5.30-r11.7z) |
+| **5.5.31** | 2016/01/06 | >= 1.0.16 | [neard-php-5.5.31-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.5.31-r11.7z) |
+| **5.5.32** | 2016/02/04 | >= 1.0.16 | [neard-php-5.5.32-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.5.32-r11.7z) |
+| **5.5.34** | 2016/03/30 | >= 1.0.16 | [neard-php-5.5.34-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.5.34-r11.7z) |
+| **5.5.35** | 2016/04/28 | >= 1.0.16 | [neard-php-5.5.35-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.5.35-r11.7z) |
+| **5.5.36** | 2016/05/25 | >= 1.0.16 | [neard-php-5.5.36-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.5.36-r11.7z) |
+| **5.5.37** | 2016/06/23 | >= 1.0.16 | [neard-php-5.5.37-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.5.37-r11.7z) |
+| **5.5.38** | 2016/07/20 | >= 1.0.16 | [neard-php-5.5.38-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.5.38-r11.7z) |
+| **5.6.0**  | 2014/08/28 | >= 1.0.16 | [neard-php-5.6.0-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.6.0-r11.7z) |
+| **5.6.8**  | 2015/04/16 | >= 1.0.16 | [neard-php-5.6.8-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.6.8-r11.7z) |
+| **5.6.14** | 2015/10/01 | >= 1.0.16 | [neard-php-5.6.14-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.6.14-r11.7z) |
+| **5.6.16** | 2015/11/26 | >= 1.0.16 | [neard-php-5.6.16-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.6.16-r11.7z) |
+| **5.6.17** | 2016/01/06 | >= 1.0.16 | [neard-php-5.6.17-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.6.17-r11.7z) |
+| **5.6.18** | 2016/02/04 | >= 1.0.16 | [neard-php-5.6.18-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.6.18-r11.7z) |
+| **5.6.20** | 2016/04/01 | >= 1.0.16 | [neard-php-5.6.20-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.6.20-r11.7z) |
+| **5.6.21** | 2016/04/28 | >= 1.0.16 | [neard-php-5.6.21-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.6.21-r11.7z) |
+| **5.6.22** | 2016/05/26 | >= 1.0.16 | [neard-php-5.6.22-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.6.22-r11.7z) |
+| **5.6.23** | 2016/06/22 | >= 1.0.16 | [neard-php-5.6.23-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.6.23-r11.7z) |
+| **5.6.26** | 2016/09/16 | >= 1.0.16 | [neard-php-5.6.26-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.6.26-r11.7z) |
+| **5.6.28** | 2016/11/09 | >= 1.0.16 | [neard-php-5.6.28-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.6.28-r11.7z) |
+| **7.0.0**  | 2015/12/03 | >= 1.0.16 | [neard-php-7.0.0-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-7.0.0-r11.7z) |
+| **7.0.2**  | 2016/01/06 | >= 1.0.16 | [neard-php-7.0.2-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-7.0.2-r11.7z) |
+| **7.0.3**  | 2016/02/04 | >= 1.0.16 | [neard-php-7.0.3-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-7.0.3-r11.7z) |
+| **7.0.5**  | 2016/03/30 | >= 1.0.16 | [neard-php-7.0.5-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-7.0.5-r11.7z) |
+| **7.0.6**  | 2016/04/29 | >= 1.0.16 | [neard-php-7.0.6-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-7.0.6-r11.7z) |
+| **7.0.7**  | 2016/05/25 | >= 1.0.16 | [neard-php-7.0.7-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-7.0.7-r11.7z) |
+| **7.0.8**  | 2016/06/22 | >= 1.0.16 | [neard-php-7.0.8-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-7.0.8-r11.7z) |
+| **7.0.11** | 2016/09/14 | >= 1.0.16 | [neard-php-7.0.11-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-7.0.11-r11.7z) |
+| **7.0.13** | 2016/11/09 | >= 1.0.16 | [neard-php-7.0.13-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-7.0.13-r11.7z) |
+| **7.1.0**  | 2016/12/02 | >= 1.0.16 | [neard-php-7.1.0-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-7.1.0-r11.7z) |
 
 ### r10
 
