@@ -122,6 +122,8 @@ Directory structure example :
 * Date: 2016/12/15
 * Link: https://github.com/crazy-max/neard-bin-php/releases/tag/r11
 
+| Version    | Release date | Neard compatibility | Download |
+| ---------- |:------------:|:-------------------:|:--------:|
 | **5.2.17** | 2011/01/06 | >= 1.0.16 | [neard-php-5.2.17-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.2.17-r11.7z) |
 | **5.3.13** ![*](img/star-20151214.png) | 2012/05/08 | >= 1.0.16 | [neard-php-5.3.13-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.3.13-r11.7z) |
 | **5.3.28** | 2013/12/12 | >= 1.0.16 | [neard-php-5.3.28-r11.7z](https://github.com/crazy-max/neard-bin-php/releases/download/r11/neard-php-5.3.28-r11.7z) |
