@@ -73,7 +73,7 @@ Directory structure example :
 
 ### r4
 
-* Date: 2016/11/28
+* Date: 2016/12/18
 * Link: https://github.com/crazy-max/neard-bin-apache/releases/tag/r4
 
 | Version    | Release date | Neard compatibility | Download |
