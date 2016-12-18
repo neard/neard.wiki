@@ -9,7 +9,7 @@ Then before [reporting an issue](https://github.com/crazy-max/neard/issues/new),
 * Change the `logsVerbose` variable to the value `2` in the `neard.conf` file.
 * Launch Neard and reproduce your problem.
 * Close Neard.
-* Zip the `logs` folder, the `core/tmp` folder.
+* Zip the `logs` folder and the `core/tmp` folder.
 * Upload the zip file on a file hosting system like [Sendspace](https://www.sendspace.com/).
 * Optionally attach a revelant screenshot of your issue.
 * Add the link of the uploaded file to the issue.
