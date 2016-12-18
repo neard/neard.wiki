@@ -11,5 +11,5 @@ Then before [reporting an issue](https://github.com/crazy-max/neard/issues/new),
 * Close Neard.
 * Zip the `logs` folder, the `core/tmp` folder.
 * Upload the zip file on a file hosting system like [Sendspace](https://www.sendspace.com/).
-* Optionally a revelant screenshot of your issue.
+* Optionally attach a revelant screenshot of your issue.
 * Add the link of the uploaded file to the issue.
