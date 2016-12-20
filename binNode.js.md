@@ -69,6 +69,7 @@ Directory structure example :
 | **4.4.5**   | 2016/05/24 | >= 1.0.13 | [neard-nodejs-4.4.5-r5.7z](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r5/neard-nodejs-4.4.5-r5.7z) |
 | **4.6.0**   | 2016/09/28 | >= 1.0.13 | [neard-nodejs-4.6.0-r6.7z](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r6/neard-nodejs-4.6.0-r6.7z) |
 | **4.6.2**   | 2016/11/08 | >= 1.0.13 | [neard-nodejs-4.6.2-r7.7z](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r7/neard-nodejs-4.6.2-r7.7z) |
+| **4.7.0**   | 2016/12/06 | >= 1.0.13 | [neard-nodejs-4.7.0-r8.7z](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r8/neard-nodejs-4.7.0-r8.7z) |
 | **5.1.1**   | 2015/12/03 | >= 1.0.13 | [neard-nodejs-5.1.1-r2.zip](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r2/neard-nodejs-5.1.1-r2.zip) |
 | **5.5.0**   | 2016/01/21 | >= 1.0.13 | [neard-nodejs-5.5.0-r2.zip](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r2/neard-nodejs-5.5.0-r2.zip) |
 | **5.10.1**  | 2016/04/05 | >= 1.0.13 | [neard-nodejs-5.10.1-r3.7z](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r3/neard-nodejs-5.10.1-r3.7z) |
@@ -78,20 +79,20 @@ Directory structure example :
 | **6.2.2**   | 2016/06/17 | >= 1.0.13 | [neard-nodejs-6.2.2-r5.7z](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r5/neard-nodejs-6.2.2-r5.7z) |
 | **6.7.0**   | 2016/09/27 | >= 1.0.13 | [neard-nodejs-6.7.0-r6.7z](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r6/neard-nodejs-6.7.0-r6.7z) |
 | **6.9.1**   | 2016/10/19 | >= 1.0.13 | [neard-nodejs-6.9.1-r7.7z](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r7/neard-nodejs-6.9.1-r7.7z) |
+| **6.9.2**   | 2016/12/06 | >= 1.0.13 | [neard-nodejs-6.9.2-r8.7z](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r8/neard-nodejs-6.9.2-r8.7z) |
 | **7.2.0**   | 2016/11/22 | >= 1.0.13 | [neard-nodejs-7.2.0-r7.7z](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r7/neard-nodejs-7.2.0-r7.7z) |
+| **7.2.1**   | 2016/12/06 | >= 1.0.13 | [neard-nodejs-7.2.1-r8.7z](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r8/neard-nodejs-7.2.1-r8.7z) |
 
-### r7
+### r8
 
-* Date: 2016/11/29
-* Link: https://github.com/crazy-max/neard-bin-nodejs/releases/tag/r7
+* Date: 2016/12/20
+* Link: https://github.com/crazy-max/neard-bin-nodejs/releases/tag/r8
 
 | Version     | Release date | Neard compatibility | Download |
 | ----------- |:------------:|:-------------------:|:--------:|
-| **0.10.48** | 2016/10/18 | >= 1.0.13 | [neard-nodejs-0.10.48-r7.7z](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r7/neard-nodejs-0.10.48-r7.7z) |
-| **0.12.17** | 2016/10/18 | >= 1.0.13 | [neard-nodejs-0.12.17-r7.7z](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r7/neard-nodejs-0.12.17-r7.7z) |
-| **4.6.2**   | 2016/11/08 | >= 1.0.13 | [neard-nodejs-4.6.2-r7.7z](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r7/neard-nodejs-4.6.2-r7.7z) |
-| **6.9.1**   | 2016/10/19 | >= 1.0.13 | [neard-nodejs-6.9.1-r7.7z](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r7/neard-nodejs-6.9.1-r7.7z) |
-| **7.2.0**   | 2016/11/22 | >= 1.0.13 | [neard-nodejs-7.2.0-r7.7z](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r7/neard-nodejs-7.2.0-r7.7z) |
+| **4.7.0**   | 2016/12/06 | >= 1.0.13 | [neard-nodejs-4.7.0-r8.7z](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r8/neard-nodejs-4.7.0-r8.7z) |
+| **6.9.2**   | 2016/12/06 | >= 1.0.13 | [neard-nodejs-6.9.2-r8.7z](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r8/neard-nodejs-6.9.2-r8.7z) |
+| **7.2.1**   | 2016/12/06 | >= 1.0.13 | [neard-nodejs-7.2.1-r8.7z](https://github.com/crazy-max/neard-bin-nodejs/releases/download/r8/neard-nodejs-7.2.1-r8.7z) |
 
 ### r6
 
